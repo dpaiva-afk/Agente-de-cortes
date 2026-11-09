@@ -1,0 +1,2057 @@
+[
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/00_COMECE_AQUI.txt",
+    "bytes": 2728,
+    "sha256": "d61ce00f3d3746e984fc05f1a3034b7442538b4eebf1b70f60f9879a144e9d48"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/01_PROMPT_PARA_INICIAR.txt",
+    "bytes": 1244,
+    "sha256": "7b7c1bb03af4b53081539c7db09fbea27d18682487a3441ba900399aee101b35"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/AGENTS.md",
+    "bytes": 1598,
+    "sha256": "59c81b9080176c4a11412581818a3f56e12b6c2a0ded5e028f3d916cb4bba2c3"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/assets/fontes/LICENCA_E_ORIGEM.txt",
+    "bytes": 325,
+    "sha256": "ef5c68a700a07bb1ddab6f36140ec201ecbdf9c45083439f0c51e9678d68b89f"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/assets/fontes/Montserrat-Bold.ttf",
+    "bytes": 374616,
+    "sha256": "d7755c8a5d41ab0cad2896ff5112d255298a3ceb292cb60fe50b9f932f56911b"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/assets/fontes/OFL.txt",
+    "bytes": 4400,
+    "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/assets/logo_longevidade_branca.png",
+    "bytes": 101639,
+    "sha256": "f79324e690b813d8d0be34cf07586e728750e61a3ab1b1231640788b74e748fd"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/controle/trechos_usados.csv",
+    "bytes": 106,
+    "sha256": "6a04fe0d945ea060fb961de25b9ea2251f311e9d76740a11e519aceb84a82144"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/entrada/COLOQUE_O_BRUTO_AQUI.txt",
+    "bytes": 78,
+    "sha256": "1c47e72d7afc315cccee406e7b48bca74ac35979ec041b00c8fe9ca25297d617"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/entregas/ESTRUTURA.txt",
+    "bytes": 149,
+    "sha256": "27b19094c9c19ef1b5961a136b9309fc5212cd15c40710ac7715818aad64ef6d"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/ferramentas/srt_para_ass.py",
+    "bytes": 1455,
+    "sha256": "5bd250064fb337945b93ba8b8f475db05c6643181892110d504def00ae13f2a1"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/01_PADRAO_APROVADO.txt",
+    "bytes": 2606,
+    "sha256": "b8c7dbb17d2d6f7a1a776e16e9ee118b61dd1c98392ff22d8e5a01a06c2718f6"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/02_FLUXO_E_REVISAO.txt",
+    "bytes": 2962,
+    "sha256": "e50723bddf46ad761d99f1b9b1ad0fb3acf578f9092eb3f01adf8580f7e1bcff"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/03_CAPA_E_PROMPT.txt",
+    "bytes": 1886,
+    "sha256": "048203130e3c5bc5bcc184b04e41319462d81b749987f04f15fbb89c0b2409ba"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/04_TECNICO_PORTATIL.txt",
+    "bytes": 1827,
+    "sha256": "cb9d660bdb934a8fba0b04c050d8d3e50feee36fd85c4209f6bb2d16c5338d58"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/manifesto_sha256.json",
+    "bytes": 2471,
+    "sha256": "b877560f387ef59d87333f0c6d4bf7fe3195c5eab04f556d20ed0003812cb04f"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/musicas/COLOQUE_AS_MUSICAS_AQUI.txt",
+    "bytes": 112,
+    "sha256": "5ed1424f48a477552818932972dc712d8c48616799178d2aa434e57feb217f88"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/capa_identidade_original.png",
+    "bytes": 1801469,
+    "sha256": "08c06a492db1a27fd35273e47a2a831465106edadf6a478758782e346394d56e"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/capa_reels.png",
+    "bytes": 3383018,
+    "sha256": "81cfa05070b8101aad6f8cee2854376d1f927c57c534ee1a9b63a0d19e4cee3b"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/frame_video_original.jpg",
+    "bytes": 50126,
+    "sha256": "fd55dbcf5d863a92cd7f6d8527574fe4d1de6ecbd62b506eade4d01e4708e1ae"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/legendas.srt",
+    "bytes": 4456,
+    "sha256": "1ca613f9d49e9233262e9832c683dc8ebf3f77746cdbf77b02794982add4f952"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/legendas_aprovadas.ass",
+    "bytes": 16781,
+    "sha256": "6b8afe7b9f23900e905a64f3d463656b5b0322b17744bc85201e290bde9c911d"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/piloto_formato_6.mp4",
+    "bytes": 133672663,
+    "sha256": "4624b002abe604dd2f998219be9bc89ebdc1980d0d0c6c6aa03e2c0585f354b4"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/referencias/transcricao.txt",
+    "bytes": 1722,
+    "sha256": "e59522e23e0dd7255e448869f7deff85f2f7930a0c8fd8d39ef7cdc24852403e"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/Ver_referencias.html",
+    "bytes": 598,
+    "sha256": "a65c99208035884272990fb5d9a4d1658953182bcd1de534c20b9ae188690706"
+  },
+  {
+    "arquivo": "AGENTS.md",
+    "bytes": 8155,
+    "sha256": "dab6dd2adaefe20c575290cc98318ca2c47da93169ac4d5fdf46f6d4798476df"
+  },
+  {
+    "arquivo": "COMECE_AQUI.txt",
+    "bytes": 1815,
+    "sha256": "54b8f1579274b8d4a53c19bd6a3dead71faa7df1c5be2e5ab91ef8b7b202e4e9"
+  },
+  {
+    "arquivo": "entrada/LEIA.txt",
+    "bytes": 49,
+    "sha256": "77996fff6fa4e2093093fd774205b0fdc778c2758a8d4478039c0f945760890a"
+  },
+  {
+    "arquivo": "entregas/LEIA.txt",
+    "bytes": 49,
+    "sha256": "77996fff6fa4e2093093fd774205b0fdc778c2758a8d4478039c0f945760890a"
+  },
+  {
+    "arquivo": "Ferramentas/ffmpeg.exe",
+    "bytes": 87638016,
+    "sha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/AGENTS.md",
+    "bytes": 3066,
+    "sha256": "bbe136a766e8b92cd2ac6f47b4152618c07fede712899653e11eba87c02b6d5d"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_1/capa_reels.png",
+    "bytes": 3941536,
+    "sha256": "295535ebacbe3de8e2d3206cecaa8d7a2fa8123c87c69aafda661c61a47cc6ea"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_1/corte_editado.mp4",
+    "bytes": 64456200,
+    "sha256": "ade767a6264969395f1b2af706a0c2f7ccf3abe807cfaa43fe8385fa81af0c86"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_1/legendas.srt",
+    "bytes": 2526,
+    "sha256": "0c9c0435eda7c917806ef93a68a4a5acb5084900a29e4f1643b7682b71466b8f"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_1/transcricao.txt",
+    "bytes": 973,
+    "sha256": "a8e669a22681f39116e204959bbf6b995b935f9f27f00d9b6b7d554a6068b5db"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_2/capa_reels.png",
+    "bytes": 3456527,
+    "sha256": "2d5ad21c2adfa9ba4f3295a1280af493f9bbe015d11d4505efce9a30b79038a0"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_2/corte_editado.mp4",
+    "bytes": 36082285,
+    "sha256": "03386d8bf1ddbcb8d32054ed5701e11a344b282084dfad8a21f6b153cfdcdc31"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_2/legendas.srt",
+    "bytes": 1845,
+    "sha256": "0ada40b7b6269ccb3ee8356c48ae77f6bd76c30bfcf51346c930f5cc5afb1fc5"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_2/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_3_Minimal/capa_reels.png",
+    "bytes": 3456527,
+    "sha256": "2d5ad21c2adfa9ba4f3295a1280af493f9bbe015d11d4505efce9a30b79038a0"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_3_Minimal/legendas.srt",
+    "bytes": 1845,
+    "sha256": "0ada40b7b6269ccb3ee8356c48ae77f6bd76c30bfcf51346c930f5cc5afb1fc5"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_3_Minimal/piloto_minimal.mp4",
+    "bytes": 34744272,
+    "sha256": "16ba3ec8a2c45016ecceb1425c200c2cc2df847fca524551132499dc1fb54ea8"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_3_Minimal/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_4_Express/capa_reels.png",
+    "bytes": 3456527,
+    "sha256": "2d5ad21c2adfa9ba4f3295a1280af493f9bbe015d11d4505efce9a30b79038a0"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_4_Express/legendas.srt",
+    "bytes": 1845,
+    "sha256": "0ada40b7b6269ccb3ee8356c48ae77f6bd76c30bfcf51346c930f5cc5afb1fc5"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_4_Express/piloto_express.mp4",
+    "bytes": 34681972,
+    "sha256": "c3d679c939b8f09ebc0afab8540c0d9780224dc2bfe02979f05163e2cb541299"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_4_Express/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_5_Allu/capa_reels.png",
+    "bytes": 3456527,
+    "sha256": "2d5ad21c2adfa9ba4f3295a1280af493f9bbe015d11d4505efce9a30b79038a0"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_5_Allu/legendas.srt",
+    "bytes": 1845,
+    "sha256": "0ada40b7b6269ccb3ee8356c48ae77f6bd76c30bfcf51346c930f5cc5afb1fc5"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_5_Allu/piloto_allu.mp4",
+    "bytes": 34670444,
+    "sha256": "f32061b2b2a84327ae3c503adebd6ff3c713f73a613eb58c98a45533fd10f884"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/exemplos/formato_5_Allu/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/fontes/Helvetica-Bold.ttf",
+    "bytes": 308628,
+    "sha256": "05291f9de00325c3a3f1acdf9a35a8ce4b4fd7d32394482ebb1699ba7ac73ed5"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/fontes/helvetica-compressed-5871d14b6903a.otf",
+    "bytes": 24240,
+    "sha256": "82ea6f657f060b5483fb567c13937eb2ae6237df839c4f77b2a6984c774f1384"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/fontes/Montserrat-Bold.ttf",
+    "bytes": 374616,
+    "sha256": "d7755c8a5d41ab0cad2896ff5112d255298a3ceb292cb60fe50b9f932f56911b"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 1 - CHORA NO BANHO.txt",
+    "bytes": 5741,
+    "sha256": "e8bfc1f2288a70d91895fc1c68960fe4329d2dc900d3afff92464640b8f7e9e6"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 2 - CAFÉ COM FERRI.txt",
+    "bytes": 6589,
+    "sha256": "aa3e40e541fd0bffec31f66f6f94e987328a77f685de245ef196824e38206af3"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 3 - Minimal.txt",
+    "bytes": 1982,
+    "sha256": "8478b80a9a4b0f67c419ddbebcb80d3cee84000508325ae79f9b56121f742221"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 4 - Express.txt",
+    "bytes": 1480,
+    "sha256": "7a18223c8d742d0af013d6eb5fde657c8ec224c175f960ea039006053b48706c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 5 - Allu.txt",
+    "bytes": 1546,
+    "sha256": "404443c9b04eddd713f8d9c0735077574611d21600b2375dcac21db239a419f1"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/INDICE.txt",
+    "bytes": 1380,
+    "sha256": "2a05fca88d178041085600a4abe1ca15ae4402c092a57aaa94d75adf4368952b"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/legendas_modelo/formato_1.ass",
+    "bytes": 10362,
+    "sha256": "08684828d8f77cc1d95b4de5126d9c9f8f2b454ba654c6f51aad256d7dcd99fe"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/legendas_modelo/formato_2_a_5.ass",
+    "bytes": 4377,
+    "sha256": "1eb05c0d5928b85dcc787a3a2fc13480241b9d85bd2d7656b51ecc3b5dfc43f7"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/LEIA-ME_PRIMEIRO.txt",
+    "bytes": 5176,
+    "sha256": "6132d62d5c7a7fd39bd445bcdc3607f9d4a550401fd67b0a5e29af23cd1099d1"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/logos/chora_no_banho_original.png",
+    "bytes": 988649,
+    "sha256": "279375f6631ae8539a8e44ab147219f793c567a22c8d7dc7aea40c8028883ee9"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/logos/chora_no_banho_video.png",
+    "bytes": 42108,
+    "sha256": "95a137793a92f4af11db5a6c32fd5276afb6b4c1c8977b9eeee13caa0e40fb6b"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/logos/formato_3_Minimal.png",
+    "bytes": 37855,
+    "sha256": "fd8b1d65af0038a9aac26d5a8c260f070f4a71c530521340f4295bd7084755fe"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/logos/formato_4_Express.png",
+    "bytes": 56593,
+    "sha256": "340837eceb5932e26473292a8631a8b46d59260f155b4640838ea93ddba28966"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/logos/formato_5_Allu.png",
+    "bytes": 7208,
+    "sha256": "c184e7554b947b9812b5d8b7294e7ede6e5375e17ff5f0dbeef6e6e240c79b16"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/referencias/capa_formato_1.jpg",
+    "bytes": 374914,
+    "sha256": "5efa39ad9a50cdb1dc78a9d3bb829f3e7759cd907345ea3b81a38a64aaeb031c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/referencias/capa_formatos_2_a_5.jpg",
+    "bytes": 360196,
+    "sha256": "96c70b396895c3fd5f779749959abbeadeb0ac2fd933091a0b18487063b6ed2e"
+  },
+  {
+    "arquivo": "FORMATOS_VIGENTES.txt",
+    "bytes": 2792,
+    "sha256": "a366f82fd980e2525a575065e7c83d95f9b8ee67d88c977d347fe6e22d2e1fbd"
+  },
+  {
+    "arquivo": "FORMULA_EDITORIAL_2026-11-09.txt",
+    "bytes": 7049,
+    "sha256": "c0ff3c758a82831babefab588134b79efe3202556bc09f61c6f0881f010abb8e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/01_Formato_2/transcricao.txt",
+    "bytes": 405,
+    "sha256": "4441214f0da06447b8a097ead808d7e29e5ce8d078badd8415de58098d80313f"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/02_Formato_3/transcricao.txt",
+    "bytes": 450,
+    "sha256": "f8e5b4ec11b5d0a5199cec79e7bfede637d205145a9695264ae410842cf3018e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/03_Formato_4/transcricao.txt",
+    "bytes": 608,
+    "sha256": "4350b31ed95e24ef458145afc5153c2937c14d5fb28b258615749a3880ce8790"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/04_Formato_5/transcricao.txt",
+    "bytes": 378,
+    "sha256": "09912025412181c97fb771c80f7a5e26c99f5bbe0c6827805931943a8adeca16"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/05_Formato_3/transcricao.txt",
+    "bytes": 508,
+    "sha256": "6a451b10da0f1ef98e4608006d0b331144c6638e3a23df0cdcdd4e1567fa27a0"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/06_Formato_4/transcricao.txt",
+    "bytes": 553,
+    "sha256": "17862d8706d1846a736bed52b6c855fb94d452a154c237ec146d99ccda0f6a7e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Andrea_Vermont_Novembro_7/07_Formato_5/transcricao.txt",
+    "bytes": 805,
+    "sha256": "d13bd68a729e3fcf6f9bd8b72b0bfa7df7ab9acfd8748630336d62835cf77ebb"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cafe_com_Ferri_6_referencias_TikTok/01_Daniel_Lopes_Formato_2/transcricao.txt",
+    "bytes": 1247,
+    "sha256": "5e78b91af078fd9621512a24b89260aba4915b8690b69f7b633ddb52c7c588d3"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cafe_com_Ferri_6_referencias_TikTok/02_Fabricio_Carpinejar_Formato_3/transcricao.txt",
+    "bytes": 253,
+    "sha256": "0c3df5744b6ddee9fa08f0bb2e920f76490e76ec4175b685462887d269a83c21"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cafe_com_Ferri_6_referencias_TikTok/03_Natalia_Beauty_Formato_4/transcricao.txt",
+    "bytes": 424,
+    "sha256": "2d155c95472244004ca7c4561812ce88faaf42e7a817603eb676eb053aa9db13"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cafe_com_Ferri_6_referencias_TikTok/04_Kaka_Diniz_Formato_5/transcricao.txt",
+    "bytes": 512,
+    "sha256": "ead49ca5efc8c19e16be71eb5f6b17b43600b33fac0a3917413b07ab3016057f"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cafe_com_Ferri_6_referencias_TikTok/05_Kaka_Diniz_Formato_3/transcricao.txt",
+    "bytes": 674,
+    "sha256": "17a4a2d95bd9830591d33c169b7b9ab4968ab551b242cd35b457255401598388"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cafe_com_Ferri_6_referencias_TikTok/06_Guto_Formato_2/transcricao.txt",
+    "bytes": 677,
+    "sha256": "e765ae639bd1791027a4428c6a92bf2744a6aeeb8841b6ddcd9867b48913735b"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Carioca_5_Novembro/01_Carioca_Formato_2/transcricao.txt",
+    "bytes": 508,
+    "sha256": "f3f7779a1439869628548baf6e07c39a0f269f01ccc9ccba889b9e976a95e72b"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Carioca_5_Novembro/02_Carioca_Formato_3/transcricao.txt",
+    "bytes": 879,
+    "sha256": "db6f55c5274af1540521ac0db7e8d4ea66bd5b738bff769ebcaff3e79b7f3d35"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Carioca_5_Novembro/03_Carioca_Formato_4/transcricao.txt",
+    "bytes": 946,
+    "sha256": "c8f1d88cb31645be77db6beb74cc1bec79503e0ab9c0b65a97d8a8ae332c0ee0"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Carioca_5_Novembro/04_Carioca_Formato_5/transcricao.txt",
+    "bytes": 546,
+    "sha256": "ab37bc8a063d34ff56c33e4c70988a73efd0b21cda6e2259a1d7a34ab2b55398"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Carioca_5_Novembro/05_Carioca_Formato_2/transcricao.txt",
+    "bytes": 328,
+    "sha256": "42a6ecf8f556ac2310c71c777b33ced50bbc75a5f196043d100ddc8a5b9283d5"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/01_Andrea_Sentido_da_vida/transcricao.txt",
+    "bytes": 1316,
+    "sha256": "7eebb463470fcaf557e380241c56bca2c64ffe641d832f8eb860351cc30d120d"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/02_Andrea_Nomear_sentimentos/transcricao.txt",
+    "bytes": 2746,
+    "sha256": "092e701d10ed39b84ea89f4944982dd1900fe4190e06f51935c6875b075588f5"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/03_Andrea_Luto/transcricao.txt",
+    "bytes": 3550,
+    "sha256": "7abfa7507f67cd507648568146b32b4a61f039a45a685c8de66ee9f9c16f9195"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/04_Andrea_Afastamento/transcricao.txt",
+    "bytes": 1448,
+    "sha256": "c870100e675e2150561eb4d6b12c6510bd31e3db3e32d2c5ae360d31b74e8724"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/05_Andrea_Desejos/transcricao.txt",
+    "bytes": 1738,
+    "sha256": "aa1abc52138395e5f21c5ade2ac636b3b5ccca0de2ae54055ead35a704010215"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/06_Andrea_Causas_e_sintomas/transcricao.txt",
+    "bytes": 1516,
+    "sha256": "f0abefda151ca888c3fc25efd5750e96fbb92d95268266255bad2bcb294c0782"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/07_Andrea_Consciencia/transcricao.txt",
+    "bytes": 1181,
+    "sha256": "ab60aadeb92eea6840da76f4289b01886eb8ea6fdcbc9ccc69cd302bdc7420fd"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/08_Carioca_Humor/transcricao.txt",
+    "bytes": 609,
+    "sha256": "718dbd1f8a3883aff550393b31c96a3e142f214b5b6f251e3cbe62c4e8d4c6f2"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/09_Guto_Limites/transcricao.txt",
+    "bytes": 544,
+    "sha256": "f6bebb6e92045bca4bc69584f1a4c0310b922c6a53608b5674918bb8174cc130"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Andrea_Carioca_Guto_10_Formato_2/10_Guto_Autoconhecimento/transcricao.txt",
+    "bytes": 302,
+    "sha256": "2916ac6f5f2afe1d6c5ef6dc7cdb36a3efead52e4d4819a19cf3b3be285c5202"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/01_Kaka_Seguidores_Minimal/transcricao.txt",
+    "bytes": 984,
+    "sha256": "303ee7a4dd2f836518970dec1620de2769a2f6f442a884e773367c0fc69fee0c"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/02_Kaka_Erro_no_negocio_Formato_2/transcricao.txt",
+    "bytes": 2293,
+    "sha256": "9be0ba95cdf2813a4b02a416f4ad018fb719f68bf9ee9151f127f8df0e0b6c82"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/03_Kaka_Jato_Allu/transcricao.txt",
+    "bytes": 934,
+    "sha256": "be8d677b4a044e6af6ec8d8cc3a3d34888b38596843c9bbe9bcfd511f26675fd"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/04_Kaka_Origem_Minimal/transcricao.txt",
+    "bytes": 1335,
+    "sha256": "a9bbb3461d1d2e8d897bcdc080432a3df4f978075a24fd0a92a756bd2c913967"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/05_Kaka_Sucesso_Formato_2/transcricao.txt",
+    "bytes": 724,
+    "sha256": "81f23ee64258026785902d7e82fe338b1a31f1afc5e077291683e0467d4a1e34"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/06_Alfredo_Bruno_Processos_Minimal/transcricao.txt",
+    "bytes": 1174,
+    "sha256": "c0a4534d273c91c61aada74beb04ccb1b73d34aa1e29eb6ddbea0c61a165815e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/07_Alfredo_Bruno_IA_Allu/transcricao.txt",
+    "bytes": 1427,
+    "sha256": "482e9db509eb050d448b81ca573430ed91a24dac180d5b31dacbdfc7ee0ebf5f"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/08_Alfredo_Bruno_Cliente_Express/transcricao.txt",
+    "bytes": 784,
+    "sha256": "0bb5bb61186ce04cff8be4324b5552e175cc37d2fdccb268824378f2995a5e3c"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/09_Alfredo_Bruno_Relevancia_Formato_2/transcricao.txt",
+    "bytes": 386,
+    "sha256": "01fc854232e1b486eb8cf0bbdebeee47fbdd4d18daa746f53e092839fe4c6a05"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/10_Alfredo_Bruno_Time_Formato_2/transcricao.txt",
+    "bytes": 1197,
+    "sha256": "7b48128e6102461072294bb678680241bf9b9e97b756521c4d43b483b0778f83"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Kaka_Alfredo_Bruno_10/11_Edit_Alfredo_Nardon/transcricao.txt",
+    "bytes": 213,
+    "sha256": "a2f301d61bf83defa22c8536bdad6744f92e3efde18c6afdefa8ff3dc12f9032"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Roberto_Silveira_Formato_1/01_Psicologo_tambem_faz_terapia/transcricao.txt",
+    "bytes": 617,
+    "sha256": "2ea5c43ccbfec2ec1efc9e15a7e2203499f5c189883b3d5b129aa1c02a86f59b"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Roberto_Silveira_Formato_1/02_So_mais_um_video/transcricao.txt",
+    "bytes": 1812,
+    "sha256": "f7ea3e74289436d20d59a0fc53d1716f987d3d4700b08a80f0bda1b960022485"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Roberto_Silveira_Formato_1/03_Cuide_de_voce_tambem/transcricao.txt",
+    "bytes": 450,
+    "sha256": "76c5cda41fec3e2b489aa39e3bacdd5b974b36e05feaea27768025c0431eda5a"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Roberto_Silveira_Formato_1/04_O_que_me_faz_chorar/transcricao.txt",
+    "bytes": 861,
+    "sha256": "ed4351ef678dcb8a0fca41b11461f9476acd04b2a34a2f1f1a6ca8c2e5c4876e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Toguro_TCar_Boris_11/05_Toguro_Ego/transcricao.txt",
+    "bytes": 1006,
+    "sha256": "cbaf6382c30db9577e38918035b5b0f9799fadc887e5c338314c82e6644ac983"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Toguro_TCar_Boris_11/07_Carro_Investimento/transcricao.txt",
+    "bytes": 1221,
+    "sha256": "e2170f326c4b9a9e002cc019aab298f2ab3959c201fae243b415d8f55412458f"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Toguro_TCar_Boris_11/08_Autonomia/transcricao.txt",
+    "bytes": 1547,
+    "sha256": "e831eaa27d8742097c5a67bb55c54e3eabc60dd0a4393559b65e589b78796abe"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Toguro_TCar_Boris_11/10_Luxo_Usado/transcricao.txt",
+    "bytes": 774,
+    "sha256": "98c76a72c1f17cbef25136998cbbfba8298a4728e3fc0a5055693d808bf5af1c"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Cortes_Toguro_TCar_Boris_11/11_Toguro_Edit/transcricao.txt",
+    "bytes": 695,
+    "sha256": "4c0f1763e560278c91f913a4ba1892b829aacb788043ee44d551a36b65fad01c"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/01_Formato_2/transcricao.txt",
+    "bytes": 877,
+    "sha256": "13c5532c07497bde453a003126591229330bff766ecd5cd200a547a52a195a63"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/02_Formato_3/transcricao.txt",
+    "bytes": 1273,
+    "sha256": "e65b0ca3c6f42ce9395c631c60f48ee85c2bf426c488ed46c66a0214af8756e2"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/03_Formato_4/transcricao.txt",
+    "bytes": 1218,
+    "sha256": "782a6522a0604803baede17faff12313d38b902acdd51b030923f9ddd4be510f"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/04_Formato_5/transcricao.txt",
+    "bytes": 839,
+    "sha256": "096ab5c5e53a18a6ccb518f6a406ce8589c48f234db4d8dd131e673fc73d5d86"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/05_Formato_3/transcricao.txt",
+    "bytes": 970,
+    "sha256": "cbe49cea2b098a64adad6c0da86967f2702f501d487dfac38b37852f10886eae"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/06_Formato_2/transcricao.txt",
+    "bytes": 1259,
+    "sha256": "f460d23b183390e8fe9a58d05956d0d7e28422aa31c9dd29765a703a4669a5b4"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/07_Meme_Testo/transcricao.txt",
+    "bytes": 199,
+    "sha256": "55719a5c7fe150090282eb7659924879e456b9fef65ab3275ffc55769b10a851"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Lazaro_do_Carmo_6/08_Meme_Devolucao/transcricao.txt",
+    "bytes": 98,
+    "sha256": "557454d80fe54d23335984f257958d27227dc68639a280c9d496ea2f611d6894"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/01_IA_sem_freio/transcricao.txt",
+    "bytes": 1161,
+    "sha256": "5143ba36cc2453464b601f7976ddfd34b423308fcdf5a8a451a1dc96d24eeda4"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/02_Voz_clonada/transcricao.txt",
+    "bytes": 1249,
+    "sha256": "b2a088ecbb43f6de0450ac01ad463dae4449950f4dd338370894c6774526cc18"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/03_Fornecedores/transcricao.txt",
+    "bytes": 1382,
+    "sha256": "1b7ecf2f819e9f4b295a71763e612ab2e4dfb584b6163f488eade4fc6cc811be"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/04_Instrucoes_IA/transcricao.txt",
+    "bytes": 809,
+    "sha256": "3e1c6c3aabdb3b4384244fd252e273b6931d0597ac9e264ee6fa184441be5690"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/05_Basico_ignorado/transcricao.txt",
+    "bytes": 1165,
+    "sha256": "3127a7ca937e11862ca8372110295bd15e72666a75f5a5159a403272678bea5e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/06_Rotina_exposta/transcricao.txt",
+    "bytes": 1576,
+    "sha256": "bfff5b615b24eb0f5d2443289b09455720986d1aa745438c89fa3c87041039e5"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/07_Protecao_sem_uso/transcricao.txt",
+    "bytes": 1190,
+    "sha256": "247afb13448f48db4ace743f1ec3360a7abd0073f71101ba935169dda9f15c23"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_8_Cortes_Novembro/08_Causa_ou_efeito/transcricao.txt",
+    "bytes": 1910,
+    "sha256": "db45f5d5164a2e7c097ee935e50bf566a17ceaa3c4e5c48428d8909e5668ebe3"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/transcricao.txt",
+    "bytes": 765,
+    "sha256": "800d096cfc49b75ffa1a208acffa076cc6ca5a74dbfe427892176aef892a36f6"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/transcricao.txt",
+    "bytes": 1405,
+    "sha256": "5c186506caf57295ace8fb7c587bcb26f21c3cd2c8d4e0c02458bde80eb5bab7"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_Talk_Formato_8_Piloto/03_Cripto_Lazarus/transcricao.txt",
+    "bytes": 682,
+    "sha256": "f1f451ed3ed69c7b058e25b7ef59b84be8a659799e2178806d217c0bc43696d5"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Nexus_Talk_Formato_8_Piloto/04_Gabriel_Bitcoin_e_IA/transcricao.txt",
+    "bytes": 1020,
+    "sha256": "e3831492f0705bbeb6e0e7f1174f89f02c1ef532847448a04b20ba7eb64d3afa"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Piloto_Formato_6_Longevidade/transcricao.txt",
+    "bytes": 1722,
+    "sha256": "e59522e23e0dd7255e448869f7deff85f2f7930a0c8fd8d39ef7cdc24852403e"
+  },
+  {
+    "arquivo": "Historico/Atualizado_2026-11-09/Piloto_Formato_7_Tela_Dividida/transcricao.txt",
+    "bytes": 1197,
+    "sha256": "7b48128e6102461072294bb678680241bf9b9e97b756521c4d43b483b0778f83"
+  },
+  {
+    "arquivo": "Historico/Carioca_5_Novembro/01_Carioca_Formato_2/transcricao.txt",
+    "bytes": 508,
+    "sha256": "f3f7779a1439869628548baf6e07c39a0f269f01ccc9ccba889b9e976a95e72b"
+  },
+  {
+    "arquivo": "Historico/Carioca_5_Novembro/02_Carioca_Formato_3/transcricao.txt",
+    "bytes": 879,
+    "sha256": "db6f55c5274af1540521ac0db7e8d4ea66bd5b738bff769ebcaff3e79b7f3d35"
+  },
+  {
+    "arquivo": "Historico/Carioca_5_Novembro/03_Carioca_Formato_4/transcricao.txt",
+    "bytes": 946,
+    "sha256": "c8f1d88cb31645be77db6beb74cc1bec79503e0ab9c0b65a97d8a8ae332c0ee0"
+  },
+  {
+    "arquivo": "Historico/Carioca_5_Novembro/04_Carioca_Formato_5/transcricao.txt",
+    "bytes": 546,
+    "sha256": "ab37bc8a063d34ff56c33e4c70988a73efd0b21cda6e2259a1d7a34ab2b55398"
+  },
+  {
+    "arquivo": "Historico/Carioca_5_Novembro/05_Carioca_Formato_2/transcricao.txt",
+    "bytes": 328,
+    "sha256": "42a6ecf8f556ac2310c71c777b33ced50bbc75a5f196043d100ddc8a5b9283d5"
+  },
+  {
+    "arquivo": "Historico/cha/Cortes_Andrea_Outubro_Lote_1/01_Filhos_economicos_Minimal/transcricao.txt",
+    "bytes": 1226,
+    "sha256": "14b45c7152a948b093701e07e595c881a042ca77441485ee22c0b3e5a26a2bfc"
+  },
+  {
+    "arquivo": "Historico/cha/Cortes_Andrea_Outubro_Lote_1/02_Depois_da_fama_Allu/transcricao.txt",
+    "bytes": 1722,
+    "sha256": "e59522e23e0dd7255e448869f7deff85f2f7930a0c8fd8d39ef7cdc24852403e"
+  },
+  {
+    "arquivo": "Historico/cha/Cortes_Andrea_Outubro_Lote_1/03_Bullying_nao_e_critica_Express/transcricao.txt",
+    "bytes": 631,
+    "sha256": "f3c0386394a27b7cf55c8fa2388525293455966d77767a77d05b64e9e39f95d9"
+  },
+  {
+    "arquivo": "Historico/cha/Cortes_Andrea_Outubro_Lote_1/04_Pessoa_e_metodo_Minimal/transcricao.txt",
+    "bytes": 1842,
+    "sha256": "a5e77fd0d8abbd5afa3689609b1caffdbb800e4f98d9617e2bdba89b93f8139d"
+  },
+  {
+    "arquivo": "Historico/cha/Piloto_Formato_2_Cafe_com_Ferri/transcricao.txt",
+    "bytes": 973,
+    "sha256": "a8e669a22681f39116e204959bbf6b995b935f9f27f00d9b6b7d554a6068b5db"
+  },
+  {
+    "arquivo": "Historico/cha/Piloto_Formato_3_Minimal/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Historico/cha/Piloto_Formato_4_Express/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Historico/cha/Piloto_Formato_5_Allu/transcricao.txt",
+    "bytes": 660,
+    "sha256": "e73baf738ad7b2d9d487f89db027f0aac759fc479cd85a7efbb18d327b55382c"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/01_Andrea_Sentido_da_vida/transcricao.txt",
+    "bytes": 1316,
+    "sha256": "7eebb463470fcaf557e380241c56bca2c64ffe641d832f8eb860351cc30d120d"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/02_Andrea_Nomear_sentimentos/transcricao.txt",
+    "bytes": 2746,
+    "sha256": "092e701d10ed39b84ea89f4944982dd1900fe4190e06f51935c6875b075588f5"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/03_Andrea_Luto/transcricao.txt",
+    "bytes": 3550,
+    "sha256": "7abfa7507f67cd507648568146b32b4a61f039a45a685c8de66ee9f9c16f9195"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/04_Andrea_Afastamento/transcricao.txt",
+    "bytes": 1448,
+    "sha256": "c870100e675e2150561eb4d6b12c6510bd31e3db3e32d2c5ae360d31b74e8724"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/05_Andrea_Desejos/transcricao.txt",
+    "bytes": 1738,
+    "sha256": "aa1abc52138395e5f21c5ade2ac636b3b5ccca0de2ae54055ead35a704010215"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/06_Andrea_Causas_e_sintomas/transcricao.txt",
+    "bytes": 1516,
+    "sha256": "f0abefda151ca888c3fc25efd5750e96fbb92d95268266255bad2bcb294c0782"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/07_Andrea_Consciencia/transcricao.txt",
+    "bytes": 1181,
+    "sha256": "ab60aadeb92eea6840da76f4289b01886eb8ea6fdcbc9ccc69cd302bdc7420fd"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/08_Carioca_Humor/transcricao.txt",
+    "bytes": 609,
+    "sha256": "718dbd1f8a3883aff550393b31c96a3e142f214b5b6f251e3cbe62c4e8d4c6f2"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/09_Guto_Limites/transcricao.txt",
+    "bytes": 544,
+    "sha256": "f6bebb6e92045bca4bc69584f1a4c0310b922c6a53608b5674918bb8174cc130"
+  },
+  {
+    "arquivo": "Historico/Cortes_Andrea_Carioca_Guto_10_Formato_2/10_Guto_Autoconhecimento/transcricao.txt",
+    "bytes": 302,
+    "sha256": "2916ac6f5f2afe1d6c5ef6dc7cdb36a3efead52e4d4819a19cf3b3be285c5202"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/01_Kaka_Seguidores_Minimal/transcricao.txt",
+    "bytes": 984,
+    "sha256": "303ee7a4dd2f836518970dec1620de2769a2f6f442a884e773367c0fc69fee0c"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/02_Kaka_Erro_no_negocio_Formato_2/transcricao.txt",
+    "bytes": 2293,
+    "sha256": "9be0ba95cdf2813a4b02a416f4ad018fb719f68bf9ee9151f127f8df0e0b6c82"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/03_Kaka_Jato_Allu/transcricao.txt",
+    "bytes": 934,
+    "sha256": "be8d677b4a044e6af6ec8d8cc3a3d34888b38596843c9bbe9bcfd511f26675fd"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/04_Kaka_Origem_Minimal/transcricao.txt",
+    "bytes": 1335,
+    "sha256": "a9bbb3461d1d2e8d897bcdc080432a3df4f978075a24fd0a92a756bd2c913967"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/05_Kaka_Sucesso_Formato_2/transcricao.txt",
+    "bytes": 724,
+    "sha256": "81f23ee64258026785902d7e82fe338b1a31f1afc5e077291683e0467d4a1e34"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/06_Alfredo_Bruno_Processos_Minimal/transcricao.txt",
+    "bytes": 1174,
+    "sha256": "c0a4534d273c91c61aada74beb04ccb1b73d34aa1e29eb6ddbea0c61a165815e"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/07_Alfredo_Bruno_IA_Allu/transcricao.txt",
+    "bytes": 1427,
+    "sha256": "482e9db509eb050d448b81ca573430ed91a24dac180d5b31dacbdfc7ee0ebf5f"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/08_Alfredo_Bruno_Cliente_Express/transcricao.txt",
+    "bytes": 784,
+    "sha256": "0bb5bb61186ce04cff8be4324b5552e175cc37d2fdccb268824378f2995a5e3c"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/09_Alfredo_Bruno_Relevancia_Formato_2/transcricao.txt",
+    "bytes": 386,
+    "sha256": "01fc854232e1b486eb8cf0bbdebeee47fbdd4d18daa746f53e092839fe4c6a05"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/10_Alfredo_Bruno_Time_Formato_2/transcricao.txt",
+    "bytes": 1197,
+    "sha256": "7b48128e6102461072294bb678680241bf9b9e97b756521c4d43b483b0778f83"
+  },
+  {
+    "arquivo": "Historico/Cortes_Kaka_Alfredo_Bruno_10/11_Edit_Alfredo_Nardon/transcricao.txt",
+    "bytes": 213,
+    "sha256": "a2f301d61bf83defa22c8536bdad6744f92e3efde18c6afdefa8ff3dc12f9032"
+  },
+  {
+    "arquivo": "Historico/Cortes_Roberto_Silveira_Formato_1/01_Psicologo_tambem_faz_terapia/transcricao.txt",
+    "bytes": 617,
+    "sha256": "2ea5c43ccbfec2ec1efc9e15a7e2203499f5c189883b3d5b129aa1c02a86f59b"
+  },
+  {
+    "arquivo": "Historico/Cortes_Roberto_Silveira_Formato_1/02_So_mais_um_video/transcricao.txt",
+    "bytes": 1812,
+    "sha256": "f7ea3e74289436d20d59a0fc53d1716f987d3d4700b08a80f0bda1b960022485"
+  },
+  {
+    "arquivo": "Historico/Cortes_Roberto_Silveira_Formato_1/03_Cuide_de_voce_tambem/transcricao.txt",
+    "bytes": 450,
+    "sha256": "76c5cda41fec3e2b489aa39e3bacdd5b974b36e05feaea27768025c0431eda5a"
+  },
+  {
+    "arquivo": "Historico/Cortes_Roberto_Silveira_Formato_1/04_O_que_me_faz_chorar/transcricao.txt",
+    "bytes": 861,
+    "sha256": "ed4351ef678dcb8a0fca41b11461f9476acd04b2a34a2f1f1a6ca8c2e5c4876e"
+  },
+  {
+    "arquivo": "Historico/Cortes_Toguro_TCar_Boris_11/05_Toguro_Ego/transcricao.txt",
+    "bytes": 1006,
+    "sha256": "cbaf6382c30db9577e38918035b5b0f9799fadc887e5c338314c82e6644ac983"
+  },
+  {
+    "arquivo": "Historico/Cortes_Toguro_TCar_Boris_11/07_Carro_Investimento/transcricao.txt",
+    "bytes": 1221,
+    "sha256": "e2170f326c4b9a9e002cc019aab298f2ab3959c201fae243b415d8f55412458f"
+  },
+  {
+    "arquivo": "Historico/Cortes_Toguro_TCar_Boris_11/08_Autonomia/transcricao.txt",
+    "bytes": 1547,
+    "sha256": "e831eaa27d8742097c5a67bb55c54e3eabc60dd0a4393559b65e589b78796abe"
+  },
+  {
+    "arquivo": "Historico/Cortes_Toguro_TCar_Boris_11/10_Luxo_Usado/transcricao.txt",
+    "bytes": 774,
+    "sha256": "98c76a72c1f17cbef25136998cbbfba8298a4728e3fc0a5055693d808bf5af1c"
+  },
+  {
+    "arquivo": "Historico/Cortes_Toguro_TCar_Boris_11/11_Toguro_Edit/transcricao.txt",
+    "bytes": 695,
+    "sha256": "4c0f1763e560278c91f913a4ba1892b829aacb788043ee44d551a36b65fad01c"
+  },
+  {
+    "arquivo": "Historico/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/transcricao.txt",
+    "bytes": 765,
+    "sha256": "800d096cfc49b75ffa1a208acffa076cc6ca5a74dbfe427892176aef892a36f6"
+  },
+  {
+    "arquivo": "Historico/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/transcricao.txt",
+    "bytes": 1405,
+    "sha256": "5c186506caf57295ace8fb7c587bcb26f21c3cd2c8d4e0c02458bde80eb5bab7"
+  },
+  {
+    "arquivo": "Historico/Piloto_Formato_6_Longevidade/transcricao.txt",
+    "bytes": 1722,
+    "sha256": "e59522e23e0dd7255e448869f7deff85f2f7930a0c8fd8d39ef7cdc24852403e"
+  },
+  {
+    "arquivo": "Historico/Piloto_Formato_7_Tela_Dividida/transcricao.txt",
+    "bytes": 1197,
+    "sha256": "7b48128e6102461072294bb678680241bf9b9e97b756521c4d43b483b0778f83"
+  },
+  {
+    "arquivo": "Modelos/whisper-turbo/config.json",
+    "bytes": 2263,
+    "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e"
+  },
+  {
+    "arquivo": "Modelos/whisper-turbo/model.bin",
+    "bytes": 1617884929,
+    "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da"
+  },
+  {
+    "arquivo": "Modelos/whisper-turbo/preprocessor_config.json",
+    "bytes": 340,
+    "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+  },
+  {
+    "arquivo": "Modelos/whisper-turbo/tokenizer.json",
+    "bytes": 2710337,
+    "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd"
+  },
+  {
+    "arquivo": "Modelos/whisper-turbo/vocabulary.json",
+    "bytes": 1068114,
+    "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/candidatos.csv",
+    "bytes": 199,
+    "sha256": "98b95b8a8f093f927f82034700f4e5f8ec4e8a01c142c72a608afaf8c424abd1"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/edl.json",
+    "bytes": 383,
+    "sha256": "dc737f52140cc9afd5c8497ba9c20b18afe5dd9a751ec2ac88977bb32f3406f3"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/resultados.csv",
+    "bytes": 173,
+    "sha256": "9b0900bf58ee50545efa63e0aead612d40228bc32f2b0638ae0c92f07c896f68"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/revisao.txt",
+    "bytes": 512,
+    "sha256": "c0cf883c5131e30101dcb1317299357733c227640a85fc3b85eeeaf7ba56e8c6"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/482. Reverse whoosh - sound effect.mp3",
+    "bytes": 281523,
+    "sha256": "0d3b49962247102ec9f5d524a4fcc75a38371cd7c62637c9b78681368965a977"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/_Wonder Where You Are_ (Nasheed Background) Vocals & Drum #HalalBeats VIRAL TIKTOK BEAT - Halal Beats (youtube).mp3",
+    "bytes": 6569273,
+    "sha256": "a848aa900e4394cb88cdbafb0b963c3d8a2052db29a71510636d0ce566ced5e2"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Ace of Base - Happy Nation (Official Music Video).mp3",
+    "bytes": 8498797,
+    "sha256": "0b6580f308383828a92c21741fa2b264c737b2f6d0690fcc2025e6bfeefafa7f"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Adam Dodson – Gifts To Your Future Self - Adam Dodson (youtube).mp3",
+    "bytes": 4808620,
+    "sha256": "d82c236b4925dcc2c6591f823bd4dc79235929b1dadcb0e113d6ee884bb6158c"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Adele - Easy On Me (Instrumental) - MusicEBD (youtube).mp3",
+    "bytes": 9000751,
+    "sha256": "b17b57f6ff727db9e747be431530a36498158b1e908a7f021019759bbe47f20e"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/AlbumArtSmall.jpg",
+    "bytes": 4120,
+    "sha256": "9498b7b08e7688bd143689fe59729527739b075900fa2db881702978c3e62728"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Aloboi - Want To Love (Just Raw).mp3",
+    "bytes": 3298822,
+    "sha256": "35431e709c97f09cdff85beb2fbab5cbf39eb3802f696b180ff5ff7c09056bbb"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Alter Ego.mp3",
+    "bytes": 6609327,
+    "sha256": "a1fc4cfdaa0747d3f8ff32c8c4a4eb38955abe995b0befc4af6db42f2fc689cb"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/AVENGERS - END GAME - trailer music (Epic version).mp3",
+    "bytes": 13330452,
+    "sha256": "647fa37f5f26a0bc56fb2a4bb81f3879ff6337787cbfd175c1fc4b42202ad7f7"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Aviso sonoro de censura_ piii.mp3",
+    "bytes": 202847,
+    "sha256": "b616d0312437fb19e2eb3f572a7a6deb25d646481bc339850efee7ab8dc83bd3"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Bad Bunny - DtMF (Letra).mp3",
+    "bytes": 9696445,
+    "sha256": "9f0d157f68027167704826dcba818522768a1547c3d8bb6ac1c45af1647a99a0"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Beyoncé - Halo (Instrumental) - Official Instrumentals (youtube).mp3",
+    "bytes": 10485551,
+    "sha256": "d18d721ebe67b4f1a3ecdab989f7c79915aca33d16f574bf66a2899d7bd067b6"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Billboard - Killa West (youtube).mp3",
+    "bytes": 8484571,
+    "sha256": "65c06a2f7a0997a3d9e97f426927ca955d427b9dd58884f2c2d523f3eda90bed"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Billie Eilish - When The Party_s Over (Dolby Atmos Backing Vocals) - eilishstems (youtube).mp3",
+    "bytes": 8007053,
+    "sha256": "12ea2143a6b0fdcc4ab551e9bda3eab435b9d61271d994a4728aeb14dacb8d52"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Birdy - People Help The People (Official Music Video).mp3",
+    "bytes": 10379214,
+    "sha256": "6ebc61f52098bba4989cf5135c86d3c7e2b2383aefe0fb84a42147eda5e413b7"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Caleb Arredondo - Feeling Blue.mp3",
+    "bytes": 4306573,
+    "sha256": "8c08bce35ea734a12873f8f562e4f01a0074854a0ea892f31e53cd5ae457a746"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Call Me (Slowed).mp3",
+    "bytes": 6810125,
+    "sha256": "641daebc3ad2db390f6df857924334e693d93c6e8c6c30c13b67d8ec36b8f8d7"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Cardigan (TikTok Best Part) - Luke Willies (youtube).mp3",
+    "bytes": 9561861,
+    "sha256": "149e8c6736149726ee7a9049073b3ca6238487e46154a9c673122ca4a4146112"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Cinematic Inspiring Dramatic Epic Orchestra by Cold Cinema [No Copyright Music] ⧸ String Rhapsody.mp3",
+    "bytes": 6148673,
+    "sha256": "5594ffd1bbc5d199b9a3c6d67e8a8bf5b37f4f3a52080b7f0b822cd2afe660d4"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Cinematic Pulse.mp3",
+    "bytes": 9242841,
+    "sha256": "59e374cb2a668b6789bc6f5c480b698ab2891a07cdef7354e704b33cd701f79f"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Cinematic Trailer Epic Dramatic by Infraction [No Copyright Music] ⧸ Humans.mp3",
+    "bytes": 7811234,
+    "sha256": "adece6a226fed329f8b84bb538e4657b850a0795ccb31a7c15fc704cdb7ef0c9"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Class Act ｜ Class Act.mp3",
+    "bytes": 6435169,
+    "sha256": "76bbff42493ab56b885ca2df19ccd4b9e4c640b6555c05ef262e18d68b67c84e"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Classical Cello Solo.mp3",
+    "bytes": 1548994,
+    "sha256": "d3bc376a88c64c8559d6171dad758b8ac38c5e173d840ef89300d84ef4d11f43"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Comptine d_un autre été, l_après-midi.mp3",
+    "bytes": 5632399,
+    "sha256": "7763f1cb3091566acae1a2f27788fbcbf0cccfa22a10175f906bf6d797d4e4fb"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/creepy and simple horror background music tiktok music.mp3",
+    "bytes": 4279047,
+    "sha256": "086a1da5825b833ee6d241df0186b8545cd4787e8c72e760e6d504e1012fa7f2"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Crystal Castles - Transgender ( slowed reverb).mp3",
+    "bytes": 9719471,
+    "sha256": "53a6cf42180d3498c403b2f904a59771f55fd3113ac3529a0718e5220c96843c"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Cuando se te moja la tarea 2 (Super Slowed).mp3",
+    "bytes": 4415426,
+    "sha256": "31cadbe2c4f4e5fb8e11122905578699bb89975087b29afadf5f4cb74f872c0d"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Dana and Alden - Dragonfly (Slowed + Reverb) - Sig (youtube).mp3",
+    "bytes": 4782497,
+    "sha256": "6afd4f12987b2061178aada5b3d4dd4d8d7fdfa9bdfc0b38122af7fde0d17384"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Danilo Stankovic - Stories.mp3",
+    "bytes": 4251528,
+    "sha256": "94b2f0b3d78d6036f83b906786a13f627df3846d3fa055324923ed26194b522c"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Dark Piano - Migraine.mp3",
+    "bytes": 10821707,
+    "sha256": "bd55f199d1dc1e9643958537cf96f68eda3cb12585b058b72d36980f0db5b015"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/desktop.ini",
+    "bytes": 216,
+    "sha256": "9cc245f6ff8eef4a08105782f48aa7bbf0ec1385558aac4e62a73c2229d39bc5"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/DJ Oliver Mendes - Brutal Infernal Funk (Ultra Slowed) - EUPHXRIA (youtube).mp3",
+    "bytes": 10548244,
+    "sha256": "ca8ae72ef679d2d299a8ccc561a88df3ff8ec2171a1746d5b5705bf762d8f2c7"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Echo Sax End -  [Looped] - by Caleb Arredondo (2).mp3",
+    "bytes": 12236937,
+    "sha256": "45b35dd876f55bdb73ac074f1bccffb4a09d02e6da0584f92ed9f2759accee10"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Einaudi - Experience (Cover).mp3",
+    "bytes": 15997137,
+    "sha256": "bc1ae43ae768107beb3a14a2e53a94ee4160ec6aff3580c3dbd0ad9ff4377128"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/El Gigante De Hierro - Grupo Soñador (youtube).mp3",
+    "bytes": 8658024,
+    "sha256": "dd6eb11680c8287ad4552e8725240b496979a7fc0efe4a42f41cd92267fed866"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Enchan - Very Sad (Official Audio).mp3",
+    "bytes": 8733059,
+    "sha256": "03192225cb3462a1760077380f006aa1a8b71c208e3cea5c7a429fe83e1ccaff"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Ethereal - Txmy (youtube).mp3",
+    "bytes": 6723918,
+    "sha256": "8a471660816d6b5f14b513748b2fae1af4ee60405f358a408976e1d34a529619"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Eu Elevo os Meus Olhos Para os Montes ｜ Felipe Salvaon (COM LETRAS) Lyrics.mp3",
+    "bytes": 7025860,
+    "sha256": "b368ce80d2247781ae79e12bcb8b60a478d87d772163e5c51c4e4d6a0394bcf9"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/everything works out in the end - Luke Willies (youtube).mp3",
+    "bytes": 8216032,
+    "sha256": "dda0efefaf244c1e4d0da789913d556efa86b1a10bdecf5c26ae8c9a402cd320"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/FICA DE QUATÃO - ( Super Slowed ) - Ikeraus 🎼 (youtube).mp3",
+    "bytes": 5377044,
+    "sha256": "834ad2b861d95ccafdb48e054918a917d3088e10f9bf78614a85f349d1cab77d"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Fighter (Instrumental).mp3",
+    "bytes": 3003184,
+    "sha256": "f38f6c0807cea10e0d4525e6c839e49feccaf3c43d486bc1394c42a6abb6bdb7"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Folder.jpg",
+    "bytes": 17383,
+    "sha256": "46d4ac9c7eb2ac2ac90b5bfcffea704d4efde8528eced1e67545e317f9ba20e5"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/FUNK ESTRANHO (Super Slowed).mp3",
+    "bytes": 6095026,
+    "sha256": "a3cc48e12bb86f777c89707220274de2187605189c14a136d3fd82631c83ece0"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Funny.mp3",
+    "bytes": 4024299,
+    "sha256": "2700510bad3ed3cd50c1d6ad9ffe13da53bc043532d2c7da46997351acb76321"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Gibran Alcocer - All ideas playlist (Slowed & Reverb Relax Playlist).mp3",
+    "bytes": 20890543,
+    "sha256": "df197dd644074a844be63aa93829e5f0e84930d9fdb8c034a9ed367a70c64cad"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Gibran Alcocer - Idea 10.mp3",
+    "bytes": 5046994,
+    "sha256": "3811b19a37be24f808bf640c5f2b88daa9f37b1f1f7a9107de5723ba5d4004f0"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Gigi Perez - Sailor Song.mp3",
+    "bytes": 3442501,
+    "sha256": "b7a1f36934c741a448fef7a8ea3a890bd1142e24464b2f2d02ce01e957ba6c09"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Gone, Gone ⧸ Thank You (Instrumental) - Tyler, The Creator.mp3",
+    "bytes": 15246468,
+    "sha256": "88aac9626193665916bc75bb22a5be8071603c894fc8c1b0b94928c15439e1d9"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Goth (Slowed + Reverb) - Sidewalks and Skeletons (youtube).mp3",
+    "bytes": 10109387,
+    "sha256": "c254210e094270b6df60a32f81ddd123c49dbbcfef36e2c121d8223e9a61329c"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Gravitational Forces (Slowed + Reverb).mp3",
+    "bytes": 5144670,
+    "sha256": "c7d62415f3ed865ae202ab19fa30726f09f35f13d3b65b14dfaaa73e8a4c7b31"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Hayden Folker - Cloud Nine.mp3",
+    "bytes": 8669770,
+    "sha256": "2cca965e00812c3bab9915d317a7d2dd411def360841fb86d4ecf45d4e252ddc"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Heartfelt - Xuan (Official Audio) - Xuan (youtube).mp3",
+    "bytes": 4784587,
+    "sha256": "d116972a112065274c8b456248fa260f968e1514ffe26526e60034e44027826a"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Human (Acoustic) - Rag_n_Bone Man (youtube).mp3",
+    "bytes": 9195102,
+    "sha256": "b6164e74e79dda1e6442a5698dec4025c23dba72ac18093a043f8f18b2ce3f76"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/i was only temporary.mp3",
+    "bytes": 3979531,
+    "sha256": "97d8393c0fd97a035abba8bf905f9dd1a1cd4387bef36177eb6aa48c0de9ce8a"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/In The Presence Of Angels (Roy Fields) - PodEkklesia (youtube).mp3",
+    "bytes": 46390334,
+    "sha256": "c70f719d5bc3fb076d4b9d64f4174500cdd86a03b0e6294369ed2c6584533a76"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/In This Shirt.mp3",
+    "bytes": 13404088,
+    "sha256": "9eb5f5f5e75adf45d446d99ea5b24391952d62ece8fce1a72a3f9f7b25bab305"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Infinite.mp3",
+    "bytes": 13560822,
+    "sha256": "9962e54f25a6eed8a35f946485a59d46095b71d0c1068c9b11f65eb7a97c9b0f"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/initShutdown.mp3",
+    "bytes": 6333263,
+    "sha256": "1ebeef5222d4d1dce569a5e3c44888068b10915d86096dc40c64dafc29e65072"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Insane Asylum.mp3",
+    "bytes": 6870624,
+    "sha256": "ee9f85619788f5782abc16205622555ac09fe2c210e92ebb60374ae7125cd72c"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Interworld - Metamorphosis   __ Slowed + Reverb  [ Extentded ].mp3",
+    "bytes": 10167830,
+    "sha256": "f674d3ec7f6d9d101224ca3a4de69c5386091bb063a3429870698f485db7f062"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/iñigo quintero - Si No Estás (Speed Up) - iñigo quintero (youtube).mp3",
+    "bytes": 5593338,
+    "sha256": "446cce7b6bbacfc96dc91391fc83ea261d05cc7efac642f36442e934953e3b29"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/JMSN - Love Me (Official Video) - JMSN (youtube).mp3",
+    "bytes": 10770808,
+    "sha256": "95e2025ca82d2fbf1feb1ec5df6baf3bcdf0c9fd1dba291c2eea415a563129ff"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/joel sunny - luminary (official music video) (2).mp3",
+    "bytes": 7734471,
+    "sha256": "4bb50e2349fb2c13fcf26b726d6be7f94d6e6deace0299fccee8d53d21242c2d"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/JORGE E MATEUS - DUAS METADES ( KARAOKE ) - Karaokê Club (youtube).mp3",
+    "bytes": 9063444,
+    "sha256": "06c12bf830c605757b78e9d526611bc427478d2ba3c2cbdd508960f8cd6e5399"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Ka$tro - In Essence.mp3",
+    "bytes": 4186881,
+    "sha256": "a00619287cde396a7aeaa8d27f0174099e943a9299a5df6ff4df50ab64fcafa8"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Kanye West - Runaway ft. Pusha T [Legendado Tradução] - ツDeyvson (youtube).mp3",
+    "bytes": 13585763,
+    "sha256": "c3217078f8557e32db1ed2f314ee0ce85610f3009df4c57a5f2801e97888d245"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/L.E.S. instrumental  bset part + slowed reverb - Release (youtube).mp3",
+    "bytes": 10405093,
+    "sha256": "97762a4a9526c4b40e915bee91b8779428acb38cbd91d7b7031665b23f58f4b3"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Leanin (Slowed).mp3",
+    "bytes": 2471101,
+    "sha256": "2663c8f4708efb5aa242228dea45773c43bc23493255d8d630eb726dd0d858e1"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Let It All Work Out.mp3",
+    "bytes": 5511936,
+    "sha256": "28bcdb2b2b286e83ca085e00719a86cf33224e5172e5c8e889d1f2e0edd5fead"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/LIFE  - tanshu.mp3",
+    "bytes": 7710004,
+    "sha256": "7ae45bfc1ee65f3f540ded277616f09a0bdf41875414ebd0658a708f97838df6"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Lord Huron - The Night We Met (Official Audio).mp3",
+    "bytes": 2990655,
+    "sha256": "6013d1501c491c9c87cd7dda449f7d782970f8025a0c6b3f8f92ab52888bf456"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/lovely - Billie Eilish & Khalid (Karaoke Instrumental) - Karaoke Hub (youtube).mp3",
+    "bytes": 7937044,
+    "sha256": "d39b3d994203b7aa4f38e594bd899dd33b40dfad9bc088d6b9168d08389f010b"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Ludovico Einaudi - Experience (Official Visualizer) - LudovicoEinaudiVEVO (youtube).mp3",
+    "bytes": 12626546,
+    "sha256": "d1ac40f1e007bd13eb3682df71cac2e96e6e59f82d1eaec1aea5cdb4972f19aa"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/m83 - solitude (slowed down).mp3",
+    "bytes": 9808819,
+    "sha256": "16bc09763d6336e89144c1e7c43d5b8ccc123c58f4075e9ab51fe6539eec6bcf"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Maktoub (Edit).mp3",
+    "bytes": 9769933,
+    "sha256": "5e75791cb83640820fe8b3904fb932405aa8d3303d06429332e4713154172ce0"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Mountain Climbing.mp3",
+    "bytes": 6187500,
+    "sha256": "8d8e10f6d504bd1bc36a72516f26e9439fb7eb3723d972c9462771b3f12ee005"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Mozart - Rondo Alla Turca (Turkish March).mp3",
+    "bytes": 8477394,
+    "sha256": "b86f3d6551ec549244a8ab2700147a5cc196f26ee284e1732a49ae240dee3b59"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/myguardianangel (Instrumental) - Cleo_s Trademark (youtube).mp3",
+    "bytes": 7122024,
+    "sha256": "e6d8f495b286266c5288f25b87d91f7815781e68f295099a9296b65849f275cd"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Mysterious and Sad.mp3",
+    "bytes": 14225513,
+    "sha256": "31dbc7df7c7d241b161d5bb240f8ecf27a47c9e024fad007e4e24a6ea525fa1e"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Natalie Taylor - Surrender (Lyrics) - 7clouds (youtube).mp3",
+    "bytes": 7332048,
+    "sha256": "f148a8a30f6bf5168813627ebf861f3069e90b909c3803cbc114ba84b3a7c19b"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Neoni - Avah Marar.mp3",
+    "bytes": 9360112,
+    "sha256": "3eea03aea2fb78fb23275becd9e46f34f46782cc625d8f730456498c9879124b"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Nicholas Britell - Adagio in C Minor  Succession Season 1 (HBO Original Series Soundtrack) - SonySoundtracksVEVO (youtube).mp3",
+    "bytes": 3665502,
+    "sha256": "271d456a26f5c5248333a5eea7de763e71a53a55d21d8db7792d627636242409"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Nothing Can Stop Me - Cissy Houston (youtube).mp3",
+    "bytes": 11599412,
+    "sha256": "0b28d5167f8e4d52d8b994a62b828ff022674f9d12f12d54af2526a4c51a9e3f"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Oasis - Stop Crying Your Heart Out (Official Video).mp3",
+    "bytes": 11811377,
+    "sha256": "095bc9cd36fedae64b3f258bfbb41b123c7ae619bfe2b961d5b7a9384bf693ac"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Ogryzek - AURA (Official Visualiser).mp3",
+    "bytes": 4641573,
+    "sha256": "260d14787527173b4e6206cb1df009149fbed9d209a5734198e786ffd0151211"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/One More Light (Instrumental) - Linkin Park - Linkin Park (youtube).mp3",
+    "bytes": 10224326,
+    "sha256": "6ba48da3048c87d665c7c48ff6017799fcdfb8aeb735e2eaaa9fdf0cb596c3bb"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Oppenheimer X Interstellar _ EMOTIONAL VERSION (Can You Hear the Music X Cornfield Chase).mp3",
+    "bytes": 14040431,
+    "sha256": "a37c606f9c78e132511fed04eb4d053db4337c9a35560f960841d4663ca504a1"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Peaky Blinder Music Motivational - Polozhenie Guitar Slowed.mp3",
+    "bytes": 11845731,
+    "sha256": "36493b686ec64badb228277872465c306727935429b2f88fefebcb5ab6af1999"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/PULSE (Extremly Slowed).mp3",
+    "bytes": 7335996,
+    "sha256": "ea6805d3e8a8c0a694cd994c4414d15f5aa9db44f9720c96ff8d4a91da0960e2"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Rain ｜ Immaterial.mp3",
+    "bytes": 5615087,
+    "sha256": "d9b89d0e0edc93a7a7914807a298079e4f034ff622090f7c47d4a3d0ca324dc0"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Rihanna - Where Have You Been (TikTok Orchestra Remix) - Chill Nation (youtube).mp3",
+    "bytes": 9836669,
+    "sha256": "b9288eb8daafc696146ef018ad5f75e3459872957d89b2fdf495adc7aac951b5"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Riser Sound Effects #shorts #sfx #shortvideo #sound #soundeffect #soundeffect [Hawsql4aGCw].mp3",
+    "bytes": 88544,
+    "sha256": "aacb850be3dbfbed6d4bcbc493e7a6c73164a2f82aff463e38d0f65cc2b8b335"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Shadow Passage.mp3",
+    "bytes": 7311111,
+    "sha256": "a7907e82c09aaa03a9c036a935287ce87b7ae651746e37d935ed93f711766648"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Skylark.mp3",
+    "bytes": 1373968,
+    "sha256": "899a1b3acbf342e4f84c8263a40d55e661f013ca08c6f1c1281d6a9db59362ff"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Soap&Skin - Me And The Devil (SLOWED + ECO Remix).mp3",
+    "bytes": 7826787,
+    "sha256": "ddec04d725dc83ed758d5ffbfea2a36d4292c70a16fd8832851cfd62936d2989"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Stargazing (Slowed + Reverb) - E R I K K U N (youtube).mp3",
+    "bytes": 8404114,
+    "sha256": "09430e4bec645800261c7cb9783f8936ab710fe40abde27500f00830e8097a35"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Still D.R.E. (Instrumental).mp3",
+    "bytes": 10726014,
+    "sha256": "28a06ba9e925b15274af4a0a9c6b898317a6f8a790a190ad393db153db271031"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/summertime sadness slowed and reverb.mp3",
+    "bytes": 12530267,
+    "sha256": "366e49417d757d6be9704ddd1ef7d8d0a87cfb550cfa40a26c305271bd8226c0"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Superman (Instrumental).mp3",
+    "bytes": 14215272,
+    "sha256": "84c5f123dc2d68efe7c5662117403736dafb7a81a138b79902e46cd809569abc"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Suspense music box full version.mp3",
+    "bytes": 7661390,
+    "sha256": "583cfb9e99054968fe986b7ab253af14e574d83dfd7699b12ced956793a4a4e4"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/synthwave goose - blade runner 2049 - dreamscape (youtube).mp3",
+    "bytes": 9126138,
+    "sha256": "07dc5656f0119f6b9e46fc8dd8ff6df83180551c1e79ac06564a34e3ba9d857a"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Tak Tak Funk (Slowed).mp3",
+    "bytes": 3779136,
+    "sha256": "249dea3a39b9f7b999e279a8506b922c2b243c5ef252dbed7f2887ddf5cd8961"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Tessa - Steve Jablonsky (Extended Version).mp3",
+    "bytes": 18819450,
+    "sha256": "f72f8321f513b83767166b0eb4be34a848ac3770f8981c9113e6f3b6f2c28876"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/The Chase.mp3",
+    "bytes": 6398855,
+    "sha256": "0aca24863c43589c4e0f3c97b77faf8121e10f8e15001555e6519ca9079ff0e4"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/the cinematic orchestra - to build a home (slowed & reverb) [with lyrics] - lustry. (youtube).mp3",
+    "bytes": 17308734,
+    "sha256": "5596c013959e598e69eaaa4e09dd4cfedf970a62674830d9f9f6ffb2f866e2ca"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/The Godfather Theme Song.mp3",
+    "bytes": 6730324,
+    "sha256": "e70d39491d1b0dcf5f525e50b0b2b72ea1694e3f0ee4b88359ddeb869b3be8b3"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Thiago Brava - 180 180 360 - O Arrocha do Poder (Karaokê) - Viguiba Karaokê (youtube).mp3",
+    "bytes": 6290285,
+    "sha256": "fe5f10a70b6134f34249fe751ab5b1defcbfcb2ac1a4be98b95a6d9cc6480151"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Tom Odell - Another Love (Lyrics).mp3",
+    "bytes": 9664398,
+    "sha256": "73f702ab640ce03c26bb2bcd483d47a0c03f4c54b54f8b291e8ad0ad9c838db8"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Tom Odell - another love instrumental (slowed + reverb).mp3",
+    "bytes": 9089615,
+    "sha256": "adb700f3fe0a666fba37ba317cdfa9d7e60ece57d8fd89c2cab5adf1c4657bf7"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Trevor Morris - Hvitserk_s choice _ The Vikings Final Season (Music from the TV Series).mp3",
+    "bytes": 3308733,
+    "sha256": "9ce9fcd9757ab6f957b94b6a61217d2d45727a26415faf966c07e1696c65ae70"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Trippie Redd, Diplo - Wish-Audiomack Trap Symphony Version beat (Official Instrumental) - emir (youtube).mp3",
+    "bytes": 7406236,
+    "sha256": "06a81c0b96308e074ece0c3877bd5200fadbd4047871c09f049c202a8bc4ae3a"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Twenty one pilots - Hometown (Slowed) (Sad Part).mp3",
+    "bytes": 4090892,
+    "sha256": "3076f3225d303000708d3f398614fb1b0f83e609aa8ee777b108dac7b1099237"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Tyler, the creator - THANK YOU [TRADUÇÃO⧸LEGENDADO].mp3",
+    "bytes": 4177373,
+    "sha256": "78d5cc636c7d0817f9558fba4e02928f587266101cabaaa89eba383360f4eb69"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Untitled #13 (Super Slowed).mp3",
+    "bytes": 7684316,
+    "sha256": "ed84f320ff3a39759af781821eddb3791cde959ca03b6ed00d9ce02ec574592a"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Way down We Go (Slowed Down Version) - slowed down audioss (youtube).mp3",
+    "bytes": 9762481,
+    "sha256": "aa6c6b77527df7bd76bdc5b9bccd1909307e7bdce5209b9c44b386c78f506967"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/Where Have You Been (Orchestra) - mikeeysmind (youtube).mp3",
+    "bytes": 6854530,
+    "sha256": "193d2633d3549c5059749abf85c2449d59a03cf46fb2ed93f17d9ba0a42de35a"
+  },
+  {
+    "arquivo": "Musicas/Músicas de fundo/World Burn.mp3",
+    "bytes": 4825070,
+    "sha256": "f57c6a69a50c2b14b203d296c7b9d152f285387a2db31bb5aa8ebbebca329ef8"
+  },
+  {
+    "arquivo": "Nexus_assets/cores nexus.png",
+    "bytes": 25389,
+    "sha256": "487d24b126409260e811d8e172938606323744407c2167dc50fd4e47b9762b60"
+  },
+  {
+    "arquivo": "Nexus_assets/Inter_18pt-SemiBold.ttf",
+    "bytes": 343828,
+    "sha256": "a8b276e25bb13dfa39cface35cc92aff9a7d5f1b96143f0df8c66351ccfed2a4"
+  },
+  {
+    "arquivo": "Nexus_assets/legendas.ass",
+    "bytes": 8484,
+    "sha256": "3ce9797aea4cacc443d75cb289143f72cab93611c17183f0d891e71337537eac"
+  },
+  {
+    "arquivo": "Nexus_assets/nexus.png",
+    "bytes": 24466,
+    "sha256": "f1aedcd5a7fd2fef308c5d9657b92a7907b10117a9d1e979d998c8bef4d0ffbf"
+  },
+  {
+    "arquivo": "Nexus_assets/Surgena-Bold.otf",
+    "bytes": 44584,
+    "sha256": "6a25dc63e31a2466bfa0fc804cfa7a38f6ea93f6de5db280cf0009e13745b8ad"
+  },
+  {
+    "arquivo": "outputs/Cortes_Andrea_Carioca_Guto_10_Formato_2/01_Andrea_Sentido_da_vida/capa_reels.png",
+    "bytes": 2309403,
+    "sha256": "bc2773dfbb1dec2e02364ac749b8d1de8c307db48c2bdd14a26c58d8c1937fd0"
+  },
+  {
+    "arquivo": "outputs/Formato 6 - Longevidade.txt",
+    "bytes": 2606,
+    "sha256": "b8c7dbb17d2d6f7a1a776e16e9ee118b61dd1c98392ff22d8e5a01a06c2718f6"
+  },
+  {
+    "arquivo": "outputs/Formato 7 - Tela Dividida.txt",
+    "bytes": 2291,
+    "sha256": "53811c722aca4b268da40fdedbde9fdae655a024117f3b58f93307d1fb16461b"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/capa_editorial.png",
+    "bytes": 1631315,
+    "sha256": "d4ca0004bfe53a3ee553e223369ae60d61f86e257549e8b04761da24c564cdf9"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/capa_reels.png",
+    "bytes": 1631315,
+    "sha256": "d4ca0004bfe53a3ee553e223369ae60d61f86e257549e8b04761da24c564cdf9"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/legendas.srt",
+    "bytes": 2088,
+    "sha256": "27719a362958cbce35a1f14d83d47d0d432d742a5c0a1d8204707c806525a4b1"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/Nexus_BLOXtrade_233.mp4",
+    "bytes": 96299805,
+    "sha256": "cf7e5c5adbf9e024cc7894369ddba9ae1870b7231802a8a89b5010a7fba2b68d"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/01_IA_nas_empresas/transcricao.txt",
+    "bytes": 765,
+    "sha256": "800d096cfc49b75ffa1a208acffa076cc6ca5a74dbfe427892176aef892a36f6"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/capa_reels.png",
+    "bytes": 1559936,
+    "sha256": "5db80c86d2348a54ad2d50b9410252aa8d21d80e6ff40ee6f7bd239ff45cd051"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/legendas.srt",
+    "bytes": 3686,
+    "sha256": "edf2ae0f5f80f75d86bf42265bab3be3a4c3f23753dc0976b6f96aec74c4f656"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/Nexus_BLOXtrade_233.mp4",
+    "bytes": 184886828,
+    "sha256": "837fe467ff4ea439a4717a0612d6e335d7cac0238f5a8ff964b99e4795735db1"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/Nexus_Logo_Sombra.mp4",
+    "bytes": 197174899,
+    "sha256": "1794ecc166da781cce9eba9f337f4431c194b2502fa2c67b9d254b911d2a5df0"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/transcricao.txt",
+    "bytes": 1405,
+    "sha256": "5c186506caf57295ace8fb7c587bcb26f21c3cd2c8d4e0c02458bde80eb5bab7"
+  },
+  {
+    "arquivo": "outputs/Nexus_Talk_Formato_8_Piloto/BLOXtrade_transparente.png",
+    "bytes": 17326,
+    "sha256": "840ad0cb903664863d4aa4ab8f97db32b7733127bae63b88aff347946eb16ae5"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/Assistir_piloto.html",
+    "bytes": 765,
+    "sha256": "1b6f8297e350ca8b71c8319784bd9a0ac90340f7bbc20b1ade7acb8a3be4f397"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/capa_identidade_original.png",
+    "bytes": 1801469,
+    "sha256": "08c06a492db1a27fd35273e47a2a831465106edadf6a478758782e346394d56e"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/capa_reels.png",
+    "bytes": 3383018,
+    "sha256": "81cfa05070b8101aad6f8cee2854376d1f927c57c534ee1a9b63a0d19e4cee3b"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/Especificacao_piloto.txt",
+    "bytes": 1486,
+    "sha256": "a386ec6f18ab68fda85591fa47936615aa96d6e8170915e8b52e73c4d1d8de95"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/frame_video_original.jpg",
+    "bytes": 50126,
+    "sha256": "fd55dbcf5d863a92cd7f6d8527574fe4d1de6ecbd62b506eade4d01e4708e1ae"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/legendas.srt",
+    "bytes": 4456,
+    "sha256": "1ca613f9d49e9233262e9832c683dc8ebf3f77746cdbf77b02794982add4f952"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/legendas_aprovadas.ass",
+    "bytes": 16781,
+    "sha256": "6b8afe7b9f23900e905a64f3d463656b5b0322b17744bc85201e290bde9c911d"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/logo_original.png",
+    "bytes": 101639,
+    "sha256": "f79324e690b813d8d0be34cf07586e728750e61a3ab1b1231640788b74e748fd"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/piloto_formato_6.mp4",
+    "bytes": 133672663,
+    "sha256": "4624b002abe604dd2f998219be9bc89ebdc1980d0d0c6c6aa03e2c0585f354b4"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_6_Longevidade/transcricao.txt",
+    "bytes": 1722,
+    "sha256": "e59522e23e0dd7255e448869f7deff85f2f7930a0c8fd8d39ef7cdc24852403e"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_7_Tela_Dividida/capa_reels.png",
+    "bytes": 3474404,
+    "sha256": "1aadb302b6d0491a8d7c0de3338cdf88f2a07ca9b98faaaebf711f9b8c0a77a7"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_7_Tela_Dividida/foto_referencia.jpg",
+    "bytes": 202898,
+    "sha256": "5ea1796c7246a58aa3df2cc536e52c1c83f2bdaf2a7cd1b42745414e8eb04e34"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_7_Tela_Dividida/legendas.srt",
+    "bytes": 2929,
+    "sha256": "f64a38fdd6af99b181da99ce0c13679f24434a39be0914f25ac2b51a520ac358"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_7_Tela_Dividida/legendas_referencia.ass",
+    "bytes": 11327,
+    "sha256": "3f704b88066aa5ca02793392682264a797b8e3d9bb15ed809a802c4ee41a208c"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_7_Tela_Dividida/piloto_formato_7.mp4",
+    "bytes": 53203889,
+    "sha256": "3d5c6bfe9b49fb16dd73c27d91b4d476ffb78c31d08584bf663394e751e9e082"
+  },
+  {
+    "arquivo": "outputs/Piloto_Formato_7_Tela_Dividida/transcricao.txt",
+    "bytes": 1197,
+    "sha256": "7b48128e6102461072294bb678680241bf9b9e97b756521c4d43b483b0778f83"
+  },
+  {
+    "arquivo": "Pesquisa/Amostra_confirmada_700mil.csv",
+    "bytes": 35061,
+    "sha256": "f9e5b768a34f37aea1ceb7e8d07480edef7b29ce7cbd61231876e3fc3b40ff43"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7115407187404442885.jpg",
+    "bytes": 189666,
+    "sha256": "b581b672bad0710888a208b320eb129f674c96d94fe570503d1e851b25fd70ff"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7266453817770757409.jpg",
+    "bytes": 74197,
+    "sha256": "3834de1f704a83681c2e2631d3aea6a19ba01b1c2296e35a807464a64cbe411e"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7286121559637658886.jpg",
+    "bytes": 246150,
+    "sha256": "6b25a12555fab1f741061fec85d740913633e958455f453896eed7142e1e0515"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7471309293623463190.jpg",
+    "bytes": 129472,
+    "sha256": "caf287ba3db0d02055e247ced85556d925864ab992977458145ab67605868cc8"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7504026606285933830.jpg",
+    "bytes": 203985,
+    "sha256": "65f5f6e26eb3239379a60ad067efd0c6558424cdd05f4d55a53e52c3416b0b0a"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7511840916567592248.jpg",
+    "bytes": 146488,
+    "sha256": "67ee0815f549a520b6a6a49fa5e07716fd48654ceee615950540b19b1a2a3cec"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7546305336328654086.jpg",
+    "bytes": 127145,
+    "sha256": "706462d6a33e1dfadd45f724f71995d4400e56f9ca30994d06727187988f4f14"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7561150949801135371.jpg",
+    "bytes": 146154,
+    "sha256": "c7839ffaf828b3c70c3526e4e84230250349e045830505a3b751c803aec16ff0"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7581977513497251092.jpg",
+    "bytes": 104474,
+    "sha256": "d09aca98337337825eb7c0ac1e0d8b5d83d48cc4ec5684693b5586876f714f0e"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7595833179144031496.jpg",
+    "bytes": 110024,
+    "sha256": "b9ced1ec355f88fd2e10ae71837b96068406fb00118d368d9f108efb74cca48f"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7597195294425615634.jpg",
+    "bytes": 120864,
+    "sha256": "0ac506487d051104176fb328420ae97f6d6f3b3c5ded29344761f6637775cf62"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7613428035433450772.jpg",
+    "bytes": 139013,
+    "sha256": "ad8c6189ff771b9e248ebb40d6dda1e8e708a27b99416c62bbaaa3f02bba728e"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7613816099477507348.jpg",
+    "bytes": 180278,
+    "sha256": "24f0d9416c952d70c4bffc86aaf8481163795f8cb9b472db7dd8cb7714ee289e"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7616000710420827413.jpg",
+    "bytes": 140751,
+    "sha256": "1265c4eceb66af111865e4abccfe2c5bfd3e38cded151e1eca09915d99889c62"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7623936134166465812.jpg",
+    "bytes": 120365,
+    "sha256": "a7b027e302956dd43cc869c3d2f8e9ca0fb96e6cdff86bd1a60167b35cd19026"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7631768537249434887.jpg",
+    "bytes": 141095,
+    "sha256": "862c17329802a52e79f42f199cde34f693fe6c76d936e4ede02cbeb207e7b91d"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7651702807837330710.jpg",
+    "bytes": 185416,
+    "sha256": "31725d84cf5330c8597b48a14930b2762d85d8c6348a11fdf1ea99cdb3a237f7"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7654733467166559508.jpg",
+    "bytes": 105988,
+    "sha256": "bb3dc0a37a7cca90a49d864382b62462050feaeec90edf1c0473a45cb5cd2d84"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7660643760375647509.jpg",
+    "bytes": 138290,
+    "sha256": "087abb5fed26c19b127fe9eb6293f6735ab940f73f413dd873c5a34454b797c8"
+  },
+  {
+    "arquivo": "Pesquisa/analises/7682948151564700949.jpg",
+    "bytes": 101734,
+    "sha256": "1048632afe2ff8ce8c9475f6f379d14a21b770e2145b7c09b3490b15389dc139"
+  },
+  {
+    "arquivo": "Pesquisa/analises/De9-8X4JUk-.jpg",
+    "bytes": 213266,
+    "sha256": "d02434e031d1912f5644c2f1d374000b5fcf2d6fd5ec17a73034ffaddf1ed583"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfaSpHFhkXx.jpg",
+    "bytes": 111791,
+    "sha256": "0bbd560aba77360f947856e1097684a8e4f95fa6a7eb1be4eb78ecf969408c93"
+  },
+  {
+    "arquivo": "Pesquisa/analises/Dfc-ximjphc.jpg",
+    "bytes": 186340,
+    "sha256": "58ca676acbbab3834a502f95c6a5d5dda1ea833c9b116e222aa1eb06dde7d461"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfcjLANA01J.jpg",
+    "bytes": 175514,
+    "sha256": "dbe994ca496e3492709cc119323b681df4a0cb76f061c1f06ae1ed027a98e40e"
+  },
+  {
+    "arquivo": "Pesquisa/analises/Dfcs9gFveaZ.jpg",
+    "bytes": 113644,
+    "sha256": "c83f8e5987ad5bf77c4689b6cae245f04b2098f365fa8bdd2e4a04653eca4bed"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfemVcuTTtI.jpg",
+    "bytes": 174257,
+    "sha256": "85761edec484c5bfee912ba6cce0b9593270a34a1e7729ed0f28db699a2d3c11"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfPxM3KhlVZ.jpg",
+    "bytes": 164622,
+    "sha256": "e95ddae0f2d04f919fcd2012dc07dd531682fbc4837bab9f87180e803718a4ea"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfUFvSRyJfi.jpg",
+    "bytes": 153741,
+    "sha256": "e4859b0203fd6660749166f842e31a9eeef7d142476e65b927af92b2fb04e8a5"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfUn2BRz9EG.jpg",
+    "bytes": 156957,
+    "sha256": "ca4fa694bd05b6cdbea6c9e9a074f6d3021c4ee2850d6f085df41d02de6aa142"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfV36gHBTmX.jpg",
+    "bytes": 187634,
+    "sha256": "27f676f091c14553b2e78f8c8a3811abb56bb08619da2ac84d86b65ddc55296d"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfVopoLoTbN.jpg",
+    "bytes": 161005,
+    "sha256": "55a3813b4da17828034452b32f1e78a385ee49cc8a1e145571efabd735b61d54"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfWjaHdB8Ec.jpg",
+    "bytes": 148739,
+    "sha256": "133b853d44b9df8dcae5af137771740d8943d58b0f9ffbe0c406237bba4d927a"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfWw2L3yKLG.jpg",
+    "bytes": 176471,
+    "sha256": "78bc4fc4ea7d69d737fef96a29783c0c9a8f7b6399201be85fcc06adda2ef7f1"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfXYBZ7M5yK.jpg",
+    "bytes": 100582,
+    "sha256": "23e1f27bc7fe81ee279d062c14d3b79616a10d16e53e2e2fbdaee3abe6991d3d"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfXzHv6yyW7.jpg",
+    "bytes": 167011,
+    "sha256": "4bf71ba5c3bd6428bac2cbc6a7288ab7380128ac24236f0071b78631ee54c15f"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfYLWQPTSF0.jpg",
+    "bytes": 271686,
+    "sha256": "3d5a9432be707b60e1d7e726ef33a0e2ec026f16eadf121ea017d329e6b4fb93"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfZ5NMNgBtB.jpg",
+    "bytes": 203100,
+    "sha256": "d8e8cd8bc0c8e17f72c4e5f77c55b10c5a0f4208bb358f2d2776602473bf316b"
+  },
+  {
+    "arquivo": "Pesquisa/analises/DfZrtyAgye8.jpg",
+    "bytes": 209175,
+    "sha256": "e07b7ca8711d95421dde618512212c898ae6c67b979183afd613e28c7f5bc5ef"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/chriswillx.txt",
+    "bytes": 25853,
+    "sha256": "b2600843bbe6565f846c025b9cba8c4cce3e791d4a6a965c23658d63e6c83b0c"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/diary.txt",
+    "bytes": 8899,
+    "sha256": "21d112d208b9209dfb70c9c22eb44257a9e17516c4ecdec5e93f4a88c9310b68"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/diary_DfemVcuTTtI_detalhe.txt",
+    "bytes": 18739,
+    "sha256": "6a4cabf396436ef8bb5f9eddfabfe2bc708226475834655842c1007015d1b72c"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/flow.txt",
+    "bytes": 9651,
+    "sha256": "b6e88dbcae28baccb6649b7f13a5da40d5bfbfaf93f69e027d1e4d6365a46cce"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/focus.txt",
+    "bytes": 31243,
+    "sha256": "3097ed2fb3ad8d713f4e02bbc5b5fdaaeb67000cf4d3975e9336aad40b6aa2c2"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/huberman.txt",
+    "bytes": 9201,
+    "sha256": "e73b9b0c0897a189438950c08a56949407c1e7a2ecb429112ff1812eeef4615a"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/instagram_lex_grade.txt",
+    "bytes": 8518,
+    "sha256": "06c290bc1b75fdfc2d18e526fd6231bb3647df3aa7233d7c0612f7c38622e2b1"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/inteligencia.txt",
+    "bytes": 10258,
+    "sha256": "519fd525293d51241d6418d71596b57e78aae87ee4bc7175e60839aae254bca5"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/jotajota.txt",
+    "bytes": 33794,
+    "sha256": "e546c1f59d87cb52f91deb74ac6b3afbd62bb0de0eaae17f438c7573055e36d7"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/melrobbins.txt",
+    "bytes": 9639,
+    "sha256": "98af02cfd55bce9c6889753afdb08738687b9768a10db3711cd067ac65535fde"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/mentor.txt",
+    "bytes": 33199,
+    "sha256": "3cc8196c21e1618505f3a8e532f511fe9730aba798fdb20ea8c1d8ba600e5235"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/modernwisdom.txt",
+    "bytes": 8651,
+    "sha256": "c00c844c3bdaf3f139a7491393e31b969f1267a3badfd632179175e9126750c7"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/poddelas.txt",
+    "bytes": 9135,
+    "sha256": "fc822fd21716169c948326906453d887da3f13f1bb4061f225b0d17cb25830cc"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/podpah.txt",
+    "bytes": 23341,
+    "sha256": "b7cefaf4ce841f69152d944fc90482f5fd962312faa91dcb379cabd64f459cec"
+  },
+  {
+    "arquivo": "Pesquisa/evidencias/tiktok_focus_popular.txt",
+    "bytes": 31252,
+    "sha256": "dab7abf93831f95289fb5883404d567207cfb14e7378bf57a4d9c3e303eb8044"
+  },
+  {
+    "arquivo": "Pesquisa/Evidencias.csv",
+    "bytes": 45137,
+    "sha256": "8d8cd0ed6479421560c1f54c767b85305583691846560cc74c76e19229a1bf9e"
+  },
+  {
+    "arquivo": "Pesquisa/Relatorio.html",
+    "bytes": 83447,
+    "sha256": "1e1447460eb8b3c81b9188fc805588b969b077ab14bd08ee58e8216836c4b0df"
+  },
+  {
+    "arquivo": "PROMPT_DE_ATUALIZACAO.txt",
+    "bytes": 1079,
+    "sha256": "bd5410e02d673dc23f6139951d89638290ccb469d1de5227198290af7a511333"
+  },
+  {
+    "arquivo": "PROMPT_PARA_INICIAR.txt",
+    "bytes": 747,
+    "sha256": "251e5e162bea180221849b8535133e0d0b66ba34ff7714348e2ef87e5249fa85"
+  },
+  {
+    "arquivo": "requirements.txt",
+    "bytes": 56,
+    "sha256": "eec2cdc06dab13c5600dd35d262d499cefdd62eb937f2d7d3ae96a82865de9c7"
+  },
+  {
+    "arquivo": "transcrever.py",
+    "bytes": 710,
+    "sha256": "37bc48b008d01a4e28c0ac73b0a4a68d69618466119c1b5975524b70699b2582"
+  },
+  {
+    "arquivo": "verificar_pacote.py",
+    "bytes": 503,
+    "sha256": "7caa79c90e89984545556541750331c5a176078d1f2846397e4afe7c6a5f92c9"
+  }
+]

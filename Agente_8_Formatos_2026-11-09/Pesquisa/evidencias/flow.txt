@@ -1,0 +1,297 @@
+- link "Instagram":
+  - /url: /
+  - img "Instagram"
+- link "Página inicial":
+  - /url: /
+  - img "Página inicial"
+- link "Reels":
+  - /url: /reels/
+  - img "Reels"
+- link "Mensagens Mensagem direta — Link para 1 nova notificação":
+  - /url: /direct/inbox/
+  - img "Mensagens"
+  - generic "Mensagem direta — Link para 1 nova notificação":
+    - generic: "1"
+- link "Pesquisa":
+  - /url: /explore/
+  - img "Pesquisa"
+- link "Notificações":
+  - /url: "#"
+  - img "Notificações"
+- link "Novo post":
+  - /url: "#"
+  - img "Novo post"
+- link "Foto do perfil de davidpaivamkt":
+  - /url: /davidpaivamkt/
+  - link "Foto do perfil de davidpaivamkt":
+    - img "Foto do perfil de davidpaivamkt"
+- link "Configurações":
+  - /url: "#"
+  - img "Configurações"
+- link "Também da Meta":
+  - /url: "#"
+  - img "Também da Meta"
+- main:
+  - link "Foto do perfil de flowpdc":
+    - /url: /flowpdc/
+    - img "Foto do perfil de flowpdc"
+  - link "flowpdc":
+    - /url: "#"
+    - heading "flowpdc" [level=2]:
+      - generic: flowpdc
+  - img "Verificado"
+  - button "Opções":
+    - img "Opções"
+  - generic: Flow
+  - generic: "4.605"
+  - text: posts
+  - link "3,1 mi seguidores":
+    - /url: "#"
+    - generic "3.109.801": 3,1 mi
+    - text: seguidores
+  - link "3 seguindo":
+    - /url: "#"
+    - generic: "3"
+    - text: seguindo
+  - generic: Criador de conteúdo digital
+  - 'button "A melhor conversa que você vai ouvir! 📧: comercial@grupoflow.media @igor.3k & @_gianzao"':
+    - text: A melhor conversa que você vai ouvir!
+    - text: "📧: comercial@grupoflow.media"
+    - link "@igor.3k":
+      - /url: /igor.3k/
+    - text: "&"
+    - link "@_gianzao":
+      - /url: /_gianzao/
+  - img "Ícone de link"
+  - link "linktr.ee/flowpdc":
+    - /url: https://l.instagram.com/?u=https%3A%2F%2Flinktr.ee%2Fflowpdc%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadE4gm6M4FhD1gGGR9uCeQdinesXV9muoBcZoUNe4GwydoXnp96klPc9glW_Q_aem_2_HI0Y0yxS5vvGk58YrRkQ&e=AUCh3nMbBSrC3fbQ7eVph2jMbSwnU7paWwapmq8pCSXnbFxTSu03vxpE8gtT4QUCq3Ha94fPStd4qscpkbs0Yv6yRo92R6_2pyGaN5ghKbWmGgkrrhw2FFTGM3yNmIWT5rcOUQyytdyDiISxzrDwCdQ
+    - generic: linktr.ee/flowpdc
+  - link "Threads flowpdc":
+    - /url: https://www.threads.com/@flowpdc?xmt=AQG0o5dy9nJLD0kFQPFJAqof0eaj64ngM79RQeR3h08ttPo
+    - img "Threads"
+    - generic: flowpdc
+  - link "Seguido(a) por zbrunomoreira, lucasgabriel.design e outras 17 pessoas":
+    - /url: /flowpdc/followers/mutualOnly
+    - button:
+      - link
+    - button:
+      - link
+    - button:
+      - link
+    - generic: Seguido(a) por zbrunomoreira, lucasgabriel.design e outras 17 pessoas
+  - button "Seguir":
+    - generic: Seguir
+  - button "Enviar mensagem"
+  - button "Contas semelhantes":
+    - img "Contas semelhantes"
+  - menu:
+    - list:
+      - link "Ver destaque de AGENDA":
+        - /url: /stories/highlights/18133765090733590/
+        - button "Foto do story no destaque de flowpdc AGENDA":
+          - button "Foto do story no destaque de flowpdc":
+            - img "Foto do story no destaque de flowpdc"
+          - generic: AGENDA
+      - link "Ver destaque de CUIDADO ⚠️":
+        - /url: /stories/highlights/18231522898247254/
+        - button "Foto do story no destaque de flowpdc CUIDADO ⚠️":
+          - button "Foto do story no destaque de flowpdc":
+            - img "Foto do story no destaque de flowpdc"
+          - generic: CUIDADO ⚠️
+  - tablist:
+    - link "Posts":
+      - /url: /flowpdc/
+      - img "Posts"
+    - link "Reels":
+      - /url: /flowpdc/reels/
+      - img "Reels"
+    - link "Reposts":
+      - /url: /flowpdc/reposts/
+      - img "Reposts"
+    - link "Marcados":
+      - /url: /flowpdc/tagged/
+      - img "Marcados"
+  - tabpanel
+  - link "Ver ícone de contagem 161 mil":
+    - /url: /flowpdc/reel/Dfa4YLqTFLz/
+    - img "Ver ícone de contagem"
+    - generic: 161 mil
+  - link "Ver ícone de contagem 353 mil":
+    - /url: /flowpdc/reel/DfaqVwqpsYc/
+    - img "Ver ícone de contagem"
+    - generic: 353 mil
+  - link "Ver ícone de contagem 766 mil":
+    - /url: /flowpdc/reel/DfV36gHBTmX/
+    - img "Ver ícone de contagem"
+    - generic: 766 mil
+  - link "Ver ícone de contagem 57,8 mil":
+    - /url: /flowpdc/reel/DfV0yfESfQ3/
+    - img "Ver ícone de contagem"
+    - generic: 57,8 mil
+  - link "Ver ícone de contagem 8.798":
+    - /url: /flowpdc/reel/DfS-3vWyXM3/
+    - img "Ver ícone de contagem"
+    - generic: "8.798"
+  - link "Ver ícone de contagem 287 mil":
+    - /url: /flowpdc/reel/DfQoEdISK5p/
+    - img "Ver ícone de contagem"
+    - generic: 287 mil
+  - link "Ver ícone de contagem 50,1 mil":
+    - /url: /flowpdc/reel/DfQjvhoSiK6/
+    - img "Ver ícone de contagem"
+    - generic: 50,1 mil
+  - link "Ver ícone de contagem 198 mil":
+    - /url: /flowpdc/reel/DfI23mDyzNe/
+    - img "Ver ícone de contagem"
+    - generic: 198 mil
+  - link "Ver ícone de contagem 645 mil":
+    - /url: /flowpdc/reel/DfGDdJESN1a/
+    - img "Ver ícone de contagem"
+    - generic: 645 mil
+  - link "Ver ícone de contagem 118 mil":
+    - /url: /flowpdc/reel/DfD4xx-yfXS/
+    - img "Ver ícone de contagem"
+    - generic: 118 mil
+  - link "Ver ícone de contagem 275 mil":
+    - /url: /flowpdc/reel/DfDMRvrz4NO/
+    - img "Ver ícone de contagem"
+    - generic: 275 mil
+  - link "Ver ícone de contagem 50,5 mil":
+    - /url: /flowpdc/reel/DfAy8-SS29c/
+    - img "Ver ícone de contagem"
+    - generic: 50,5 mil
+  - link "Ver ícone de contagem 566 mil":
+    - /url: /flowpdc/reel/DfApuFpyQuW/
+    - img "Ver ícone de contagem"
+    - generic: 566 mil
+  - link "Ver ícone de contagem 1,1 mi":
+    - /url: /flowpdc/reel/De6-tEvhpi2/
+    - img "Ver ícone de contagem"
+    - generic: 1,1 mi
+  - link "Ver ícone de contagem 557 mil":
+    - /url: /flowpdc/reel/De4TAWahRVj/
+    - img "Ver ícone de contagem"
+    - generic: 557 mil
+  - link "Ver ícone de contagem 163 mil":
+    - /url: /flowpdc/reel/De2u2fESjTk/
+    - img "Ver ícone de contagem"
+    - generic: 163 mil
+  - link "Ver ícone de contagem 119 mil":
+    - /url: /flowpdc/reel/Dez-dAFS0dr/
+    - img "Ver ícone de contagem"
+    - generic: 119 mil
+  - link "Ver ícone de contagem 454 mil":
+    - /url: /flowpdc/reel/Dex7pbFyC0V/
+    - img "Ver ícone de contagem"
+    - generic: 454 mil
+- contentinfo:
+  - link "Meta":
+    - /url: https://about.meta.com/
+    - generic: Meta
+  - link "Sobre":
+    - /url: https://about.instagram.com/
+    - generic: Sobre
+  - link "Blog":
+    - /url: https://about.instagram.com/blog/
+    - generic: Blog
+  - link "Carreiras":
+    - /url: https://about.instagram.com/about-us/careers
+    - generic: Carreiras
+  - link "Ajuda":
+    - /url: https://help.instagram.com/
+    - generic: Ajuda
+  - link "API":
+    - /url: https://developers.facebook.com/docs/instagram
+    - generic: API
+  - link "Privacidade":
+    - /url: /legal/privacy/
+    - generic: Privacidade
+  - link "Termos":
+    - /url: /legal/terms/
+    - generic: Termos
+  - link "Localizações":
+    - /url: /explore/locations/
+    - generic: Localizações
+  - link "Popular":
+    - /url: /popular/
+    - generic: Popular
+  - link "Instagram Lite":
+    - /url: /web/lite/
+    - generic: Instagram Lite
+  - link "Meta AI":
+    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+    - generic: Meta AI
+  - link "Muse":
+    - /url: https://muse.ai/
+    - generic: Muse
+  - link "Threads":
+    - /url: https://www.threads.com/
+    - generic: Threads
+  - link "Upload de contatos e não usuários":
+    - /url: https://www.facebook.com/help/instagram/261704639352628
+    - generic: Upload de contatos e não usuários
+  - generic: Português (Brasil)
+  - img "Ícone de seta para baixo"
+  - combobox "Trocar idioma de exibição":
+    - option "Afrikaans"
+    - option "العربية"
+    - option "Čeština"
+    - option "Dansk"
+    - option "Deutsch"
+    - option "Ελληνικά"
+    - option "English"
+    - option "English (UK)"
+    - option "Español (España)"
+    - option "Español"
+    - option "فارسی"
+    - option "Suomi"
+    - option "Français"
+    - option "עברית"
+    - option "Bahasa Indonesia"
+    - option "Italiano"
+    - option "日本語"
+    - option "한국어"
+    - option "Bahasa Melayu"
+    - option "Norsk"
+    - option "Nederlands"
+    - option "Polski"
+    - option "Português (Brasil)" [selected]
+    - option "Português (Portugal)"
+    - option "Русский"
+    - option "Svenska"
+    - option "ภาษาไทย"
+    - option "Filipino"
+    - option "Türkçe"
+    - option "中文(简体)"
+    - option "中文(台灣)"
+    - option "বাংলা"
+    - option "ગુજરાતી"
+    - option "हिन्दी"
+    - option "Hrvatski"
+    - option "Magyar"
+    - option "ಕನ್ನಡ"
+    - option "മലയാളം"
+    - option "मराठी"
+    - option "नेपाली"
+    - option "ਪੰਜਾਬੀ"
+    - option "සිංහල"
+    - option "Slovenčina"
+    - option "தமிழ்"
+    - option "తెలుగు"
+    - option "اردو"
+    - option "Tiếng Việt"
+    - option "中文(香港)"
+    - option "Български"
+    - option "Français (Canada)"
+    - option "Română"
+    - option "Српски"
+    - option "Українська"
+  - generic: © 2026 Instagram from Meta
+- button "Mensagens - 1 nova notificação":
+  - generic "Mensagens - 1 nova notificação":
+    - img "Mensagens"
+    - generic "Mensagem direta — Link para 1 nova notificação":
+      - generic: "1"
+    - generic: Mensagens
+    - button "Avatar do usuário Supernova Studio | Conteúdo com IA":
+      - img "Avatar do usuário"

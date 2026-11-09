@@ -1,0 +1,1 @@
+Cada corte: 01_Titulo/corte_editado.mp4, capa_reels.png, transcricao.txt, legendas.srt e informacoes.txt com origem, tempos, trilha e limitações.

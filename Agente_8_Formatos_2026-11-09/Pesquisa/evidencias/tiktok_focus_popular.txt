@@ -1,0 +1,482 @@
+- region "Notifications alt+T"
+- link "Ir ao feed do TikTok Para você":
+  - /url: /
+  - strong: TikTok
+- button "Recolher barra lateral":
+- searchbox "Pesquisar":
+  - generic: Pesquisar
+- link "Para você":
+  - /url: /
+  - listitem "Para você":
+    - generic: Para você
+- link "Explorar":
+  - /url: /explore
+  - listitem "Explorar":
+    - generic: Explorar
+- link "Seguindo":
+  - /url: /following
+  - listitem "Seguindo":
+    - img "Avatar for juliaacnw_"
+    - generic: Seguindo
+- link "Amigos":
+  - /url: /friends
+  - listitem "Amigos":
+    - generic: Amigos
+- link "Novelas":
+  - /url: /shortdrama
+  - listitem "Novelas":
+    - generic: Novelas
+- link "LIVE":
+  - /url: /live
+  - listitem "LIVE":
+    - generic: LIVE
+- link "Mensagens":
+  - /url: /messages
+  - listitem "Mensagens":
+    - superscript:
+      - paragraph: "3"
+    - generic: Mensagens
+- listitem "Atividade":
+  - generic: Atividade
+- link "Carregar":
+  - /url: /tiktokstudio/upload?from=webapp&tab=video
+  - listitem "Carregar":
+    - generic: Carregar
+- link "Perfil":
+  - /url: /@david.paivaaa
+  - listitem "Perfil":
+    - generic: Perfil
+- listitem "Mais":
+  - generic: Mais
+- paragraph: Contas que você segue
+- list:
+  - link "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+    - /url: /@brusantanna.ai
+    - button "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+      - img "Avatar for brusantanna.ai"
+      - link "Bruna - Estrategista de IA brusantanna.ai":
+        - /url: /@brusantanna.ai
+        - paragraph:
+          - paragraph: Bruna - Estrategista de IA
+        - paragraph: brusantanna.ai
+  - link "Avatar for laimelos Lais Melo laimelos":
+    - /url: /@laimelos
+    - button "Avatar for laimelos Lais Melo laimelos":
+      - img "Avatar for laimelos"
+      - link "Lais Melo laimelos":
+        - /url: /@laimelos
+        - paragraph:
+          - paragraph: Lais Melo
+        - paragraph: laimelos
+  - link "Avatar for leo_barletta Leonardo leo_barletta":
+    - /url: /@leo_barletta
+    - button "Avatar for leo_barletta Leonardo leo_barletta":
+      - img "Avatar for leo_barletta"
+      - link "Leonardo leo_barletta":
+        - /url: /@leo_barletta
+        - paragraph:
+          - paragraph: Leonardo
+        - paragraph: leo_barletta
+  - link "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+    - /url: /@tuliolichtenstein_
+    - button "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+      - img "Avatar for tuliolichtenstein_"
+      - link "tuliolichtenstein_ tuliolichtenstein_":
+        - /url: /@tuliolichtenstein_
+        - paragraph:
+          - paragraph: tuliolichtenstein_
+        - paragraph: tuliolichtenstein_
+  - link "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+    - /url: /@mv.promooes3
+    - button "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+      - img "Avatar for mv.promooes3"
+      - link "MV Promoçoes mv.promooes3":
+        - /url: /@mv.promooes3
+        - paragraph:
+          - paragraph: MV Promoçoes
+        - paragraph: mv.promooes3
+- button "Ver todos":
+  - generic: Ver todos
+- heading "Empresa" [level=4]
+- heading "Programa" [level=4]
+- heading "Termos e Políticas" [level=4]
+- generic: © 2026 TikTok
+- button "Obter Moedas":
+  - generic: Obter Moedas
+- button "Obter app":
+  - generic: Obter app
+- heading "Focus in The Mirror" [level=1]
+- heading "focusinthemirror" [level=2]
+- heading "4 Seguindo 302.5K Seguidores 16.5M Curtidas" [level=3]:
+  - strong: "4"
+  - generic: Seguindo
+  - strong: 302.5K
+  - generic: Seguidores
+  - strong: 16.5M
+  - generic: Curtidas
+- button "Seguir Focus in The Mirror":
+  - generic: Seguir
+- link "Mensagem":
+  - /url: /business-suite/messages?from=homepage&lang=pt-BR&u=7150381990549406725
+  - button "Mensagem":
+    - generic: Mensagem
+- button "Suggested accounts":
+- button "Compartilhar":
+- button "Ações":
+- heading "Com foco você chega onde quiser! 🥊" [level=2]
+- button "Ações"
+- paragraph: Contas sugeridas
+- button "View All":
+  - paragraph: Ver todos
+- link "Avatar for ninjacast_oficial":
+  - /url: /@ninjacast_oficial
+  - img "Avatar for ninjacast_oficial"
+- link "ninjacast_oficial":
+  - /url: /@ninjacast_oficial
+  - paragraph: ninjacast_oficial
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir ninjacast_oficial":
+  - generic: Seguir
+- link "Avatar for menteblindada.ofc8":
+  - /url: /@menteblindada.ofc8
+  - img "Avatar for menteblindada.ofc8"
+- link "MENTE BLINDADA | MOTIVACIONAL":
+  - /url: /@menteblindada.ofc8
+  - paragraph: MENTE BLINDADA | MOTIVACIONAL
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir MENTE BLINDADA | MOTIVACIONAL":
+  - generic: Seguir
+- link "Avatar for elitemotivacional28":
+  - /url: /@elitemotivacional28
+  - img "Avatar for elitemotivacional28"
+- link "Elite Motivacional":
+  - /url: /@elitemotivacional28
+  - paragraph: Elite Motivacional
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Elite Motivacional":
+  - generic: Seguir
+- link "Avatar for redemption.clips5":
+  - /url: /@redemption.clips5
+  - img "Avatar for redemption.clips5"
+- link "redenção clips":
+  - /url: /@redemption.clips5
+  - paragraph: redenção clips
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir redenção clips":
+  - generic: Seguir
+- link "Avatar for disciiplinadiaria":
+  - /url: /@disciiplinadiaria
+  - img "Avatar for disciiplinadiaria"
+- link "Disciiplinadiaria":
+  - /url: /@disciiplinadiaria
+  - paragraph: Disciiplinadiaria
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Disciiplinadiaria":
+  - generic: Seguir
+- link "Avatar for alek00_00":
+  - /url: /@alek00_00
+  - img "Avatar for alek00_00"
+- link "Alek":
+  - /url: /@alek00_00
+  - paragraph: Alek
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Alek":
+  - generic: Seguir
+- link "Avatar for filosofiaevirtude":
+  - /url: /@filosofiaevirtude
+  - img "Avatar for filosofiaevirtude"
+- link "filosofiaevirtude":
+  - /url: /@filosofiaevirtude
+  - paragraph: filosofiaevirtude
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir filosofiaevirtude":
+  - generic: Seguir
+- link "Avatar for mente.implacaveel":
+  - /url: /@mente.implacaveel
+  - img "Avatar for mente.implacaveel"
+- link "Mente Implacável":
+  - /url: /@mente.implacaveel
+  - paragraph: Mente Implacável
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Mente Implacável":
+  - generic: Seguir
+- link "Avatar for podemosiralem":
+  - /url: /@podemosiralem
+  - img "Avatar for podemosiralem"
+- link "Podemos Ir Além":
+  - /url: /@podemosiralem
+  - paragraph: Podemos Ir Além
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Podemos Ir Além":
+  - generic: Seguir
+- link "Avatar for vibe.castbr":
+  - /url: /@vibe.castbr
+  - img "Avatar for vibe.castbr"
+- link "Vibe Cast BR":
+  - /url: /@vibe.castbr
+  - paragraph: Vibe Cast BR
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Vibe Cast BR":
+  - generic: Seguir
+- link "Avatar for inspiracaoemmversos":
+  - /url: /@inspiracaoemmversos
+  - img "Avatar for inspiracaoemmversos"
+- link "inspiracaoemmversos":
+  - /url: /@inspiracaoemmversos
+  - paragraph: inspiracaoemmversos
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir inspiracaoemmversos":
+  - generic: Seguir
+- link "Avatar for mentalidadeemfocooo":
+  - /url: /@mentalidadeemfocooo
+  - img "Avatar for mentalidadeemfocooo"
+- link "Mentalidade em Foco 🧠":
+  - /url: /@mentalidadeemfocooo
+  - paragraph: Mentalidade em Foco 🧠
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Mentalidade em Foco 🧠":
+  - generic: Seguir
+- link "Avatar for colhereiagora":
+  - /url: /@colhereiagora
+  - img "Avatar for colhereiagora"
+- link "Colherei Agora":
+  - /url: /@colhereiagora
+  - paragraph: Colherei Agora
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Colherei Agora":
+  - generic: Seguir
+- link "Avatar for vivendoavida3120":
+  - /url: /@vivendoavida3120
+  - img "Avatar for vivendoavida3120"
+- link "Vivendo a Vida":
+  - /url: /@vivendoavida3120
+  - paragraph: Vivendo a Vida
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Vivendo a Vida":
+  - generic: Seguir
+- link "Avatar for clipesdark_":
+  - /url: /@clipesdark_
+  - img "Avatar for clipesdark_"
+- link "DARK CLIPES":
+  - /url: /@clipesdark_
+  - paragraph: DARK CLIPES
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir DARK CLIPES":
+  - generic: Seguir
+- link "Avatar for nepheesto":
+  - /url: /@nepheesto
+  - img "Avatar for nepheesto"
+- link "Nephesto":
+  - /url: /@nepheesto
+  - paragraph: Nephesto
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Nephesto":
+  - generic: Seguir
+- link "Avatar for meteomodo":
+  - /url: /@meteomodo
+  - img "Avatar for meteomodo"
+- link "MeteOModo":
+  - /url: /@meteomodo
+  - paragraph: MeteOModo
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir MeteOModo":
+  - generic: Seguir
+- link "Avatar for zackroams":
+  - /url: /@zackroams
+  - img "Avatar for zackroams"
+- link "￼":
+  - /url: /@zackroams
+  - paragraph: ￼
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir ￼":
+  - generic: Seguir
+- link "Avatar for modoricoso":
+  - /url: /@modoricoso
+  - img "Avatar for modoricoso"
+- link "modoricoso":
+  - /url: /@modoricoso
+  - paragraph: modoricoso
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir modoricoso":
+  - generic: Seguir
+- link "Avatar for rossandroklinjey":
+  - /url: /@rossandroklinjey
+  - img "Avatar for rossandroklinjey"
+- link "Rossandro Klinjey":
+  - /url: /@rossandroklinjey
+  - paragraph: Rossandro Klinjey
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Rossandro Klinjey":
+  - generic: Seguir
+- tab "Vídeos" [selected]:
+  - generic: Vídeos
+- tab "Republicações":
+  - generic: Republicações
+- tab "Curtido":
+  - generic: Curtido
+- button "Mais recentes":
+  - generic: Mais recentes
+- button "Popular" [active]:
+  - generic: Popular
+- button "Mais antigos":
+  - generic: Mais antigos
+- button "Assistir em tela cheia":
+  - 'link "O invejoso disfarça tudo, menos o olhar! 💭... #anabeatrizbarbosa #inveja #reflexão #podcast #viral criado por Focus in The Mirror com a música som original de Focus in The Mirror 6.1M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7654733467166559508
+    - 'img "O invejoso disfarça tudo, menos o olhar! 💭... #anabeatrizbarbosa #inveja #reflexão #podcast #viral criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 6.1M
+- button "Assistir em tela cheia":
+  - 'link "Impossível não gostar do Serjão kkk 🥺🙏 #sergiosacani #treinopesado #renatocariani #juliobalestrin #sacani #balestrin #cariani #academia #gym #gymsad #gymtok #projetoflow60dias #treino #spacetoday #cienciasemfim #emagrecimento #projetoflow #fitness #inspiração #motivação #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror 4.8M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7267950628712828165
+    - 'img "Impossível não gostar do Serjão kkk 🥺🙏 #sergiosacani #treinopesado #renatocariani #juliobalestrin #sacani #balestrin #cariani #academia #gym #gymsad #gymtok #projetoflow60dias #treino #spacetoday #cienciasemfim #emagrecimento #projetoflow #fitness #inspiração #motivação #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 4.8M
+- button "Assistir em tela cheia":
+  - 'link "Mais uma vida que foi salva por Cristo! 💭... #mauricioruffy #deus #cristo #jesus #biblia criado por Focus in The Mirror com a música som original de Focus in The Mirror 2.9M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7568654708055772434
+    - 'img "Mais uma vida que foi salva por Cristo! 💭... #mauricioruffy #deus #cristo #jesus #biblia criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 2.9M
+- button "Assistir em tela cheia":
+  - 'link "As mudanças do Serjão!! 😍🥺🙏 #sergiosacani #gymtok #spacetoday #cienciatiktok #cienciasemfim #sacani #juliobalestrin #balestrin #emocionante #fitness #projeto60diasflow #gymsad #treinopesado #treino #sergiosacanicortes criado por Focus in The Mirror com a música som original de Focus in The Mirror 2.6M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7266195472639986949
+    - 'img "As mudanças do Serjão!! 😍🥺🙏 #sergiosacani #gymtok #spacetoday #cienciatiktok #cienciasemfim #sacani #juliobalestrin #balestrin #emocionante #fitness #projeto60diasflow #gymsad #treinopesado #treino #sergiosacanicortes criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 2.6M
+- button "Assistir em tela cheia":
+  - 'link "Serjão é minha motivação 🥺🚀💪 #serjaofoguetes #serjaodosfoguetes #sergiosacani #superxandao #sacani #gymmotivation #academia #gymtok #motivação #inspiração #gymsad #shiloh #cariani #renatocariani #gordaofoguetes #projetoflow60dias #saude #emagrecimento criado por Focus in The Mirror com a música som original de Focus in The Mirror 2.3M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7269534705542810885
+    - 'img "Serjão é minha motivação 🥺🚀💪 #serjaofoguetes #serjaodosfoguetes #sergiosacani #superxandao #sacani #gymmotivation #academia #gymtok #motivação #inspiração #gymsad #shiloh #cariani #renatocariani #gordaofoguetes #projetoflow60dias #saude #emagrecimento criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 2.3M
+- button "Assistir em tela cheia":
+  - 'link "Baptista descontando a tristeza nos pesos 💪🥺 #baptista #baptistamiranda #gymsad #gymtok #inspiracao #academia #triste #sadgymtok #treinopesado #projeto60dias #cariani #renatocariani criado por Focus in The Mirror com a música som original de Focus in The Mirror 2.4M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7263118624334810373
+    - 'img "Baptista descontando a tristeza nos pesos 💪🥺 #baptista #baptistamiranda #gymsad #gymtok #inspiracao #academia #triste #sadgymtok #treinopesado #projeto60dias #cariani #renatocariani criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 2.4M
+- button "Assistir em tela cheia":
+  - 'link "Baptista virou SIGMA kkkkk 🗿 #baptista #baptistamiranda #gymtok #gymchad #chad #sigma #academia #musculação #gym #gymrat #renatocariani #cariani #projetoflow60dias #motivação #legday criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.9M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7271664944309980421
+    - 'img "Baptista virou SIGMA kkkkk 🗿 #baptista #baptistamiranda #gymtok #gymchad #chad #sigma #academia #musculação #gym #gymrat #renatocariani #cariani #projetoflow60dias #motivação #legday criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.9M
+- button "Assistir em tela cheia":
+  - 'link "Eu sou eu, essa é a minha vida! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror 2.7M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7623936134166465812
+    - 'img "Eu sou eu, essa é a minha vida! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 2.7M
+- button "Assistir em tela cheia":
+  - 'link "O Serjão tá MUITO focado!! 🙏💪 #treinopesado #treino #gymtok #academia #sergiosacani #sacani #ramondino #dinopro #ramondinopro #gymsad #motivação #projetoflow60dias #renatocariani #cariani #musculação #gymrat #gymrat #serjaodosfoguetes #shapetoday criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.5M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7272398144669895942
+    - 'img "O Serjão tá MUITO focado!! 🙏💪 #treinopesado #treino #gymtok #academia #sergiosacani #sacani #ramondino #dinopro #ramondinopro #gymsad #motivação #projetoflow60dias #renatocariani #cariani #musculação #gymrat #gymrat #serjaodosfoguetes #shapetoday criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.5M
+- button "Assistir em tela cheia":
+  - 'link "Esse planeta é uma obra divida! 🌎... #renatocariani #juliobalestrin #richardrasmussen #deus #biblia criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.3M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7595806994921999623
+    - 'img "Esse planeta é uma obra divida! 🌎... #renatocariani #juliobalestrin #richardrasmussen #deus #biblia criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.3M
+- button "Assistir em tela cheia":
+  - 'link "É hoje senhores, Vamo Charlinho! 🦾... #charlesdobronxs #charlesoliveira #mma #mentalidade #ufc criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.4M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7614629003541990677
+    - 'img "É hoje senhores, Vamo Charlinho! 🦾... #charlesdobronxs #charlesoliveira #mma #mentalidade #ufc criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "Não espere os outros pra viver sua vida! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror 2.1M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7638008137231977749
+    - 'img "Não espere os outros pra viver sua vida! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 2.1M
+- button "Assistir em tela cheia":
+  - 'link "Quero estar muito longe da negatividade! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.4M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7609462120748567828
+    - 'img "Quero estar muito longe da negatividade! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "Baptista feliz pelo Acreano 🥺🙏 #treinopesado #gymtok #gymsad #baptista #baptistamiranda #acreanoflow #treino #renatocariani #cariani #evolução #motivação #motivation #motivaçãodiária #academia criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.5M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7290695161405885702
+    - 'img "Baptista feliz pelo Acreano 🥺🙏 #treinopesado #gymtok #gymsad #baptista #baptistamiranda #acreanoflow #treino #renatocariani #cariani #evolução #motivação #motivation #motivaçãodiária #academia criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.5M
+- button "Assistir em tela cheia":
+  - 'link "Cbum vs Ramon 👿🦖🇧🇷 #treinopesado #cbum #mrolympia #fisiculturismo #gymrat #gymtok #sergiosacani #cariani #juliobalestrin #cienciasemfim #academia #motivação #bodybuilder #inspiração #ramondinopro #comparação #ratodeacademia #gym criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.4M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7255058142512336134
+    - 'img "Cbum vs Ramon 👿🦖🇧🇷 #treinopesado #cbum #mrolympia #fisiculturismo #gymrat #gymtok #sergiosacani #cariani #juliobalestrin #cienciasemfim #academia #motivação #bodybuilder #inspiração #ramondinopro #comparação #ratodeacademia #gym criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "Gordão da XJ desabafa com Julião sobre sua ex 💔... #gordaodaxj #niicolealves #juliobalestrin #balestrin #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.8M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7535634458708380984
+    - 'img "Gordão da XJ desabafa com Julião sobre sua ex 💔... #gordaodaxj #niicolealves #juliobalestrin #balestrin #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - 'link "Sérgio Sacani vai emagrecer!! 🙏 #sergiosacani #cienciasemfim #sacani #cariani #muzy #paulomuzy #maxtitanium #motivação #inspiração #gymtok #gymbrasil #gymrat #ratodeacademia #emagrecimento #ironberg #projeto #projetoverao #gordaofoguetes #xandao #ciencia #astronomia criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.1M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7255695845780131078
+    - 'img "Sérgio Sacani vai emagrecer!! 🙏 #sergiosacani #cienciasemfim #sacani #cariani #muzy #paulomuzy #maxtitanium #motivação #inspiração #gymtok #gymbrasil #gymrat #ratodeacademia #emagrecimento #ironberg #projeto #projetoverao #gordaofoguetes #xandao #ciencia #astronomia criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - 'link "Tudo que acontece com você é pro seu bem! 🙏... #ninja #douglasviegas #deus #biblia #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.1M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7577567165625142535
+    - 'img "Tudo que acontece com você é pro seu bem! 🙏... #ninja #douglasviegas #deus #biblia #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - 'link "Cbum vs Ninja 🤭😈 #cbumedit #cbum #ninjabodybuilder #bodybuilder #bodybuilding #gymtok #gymbrasil #gymmotivation #gymedit #hacksquat #600kg #phonk #phonkmotivation #funk #brazilianfunk #brazilianphonk #fisiculturismo #fisiculturista criado por Focus in The Mirror com a música оригінальний звук de Lipe 🎭 1.6M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7231310333888007429
+    - 'img "Cbum vs Ninja 🤭😈 #cbumedit #cbum #ninjabodybuilder #bodybuilder #bodybuilding #gymtok #gymbrasil #gymmotivation #gymedit #hacksquat #600kg #phonk #phonkmotivation #funk #brazilianfunk #brazilianphonk #fisiculturismo #fisiculturista criado por Focus in The Mirror com a música оригінальний звук de Lipe 🎭"'
+    - strong: 1.6M
+- button "Assistir em tela cheia":
+  - 'link "Nem todo sofrimento é uma destruição! 💭... #motivação #superação #mentalidade #motivacional #positividade criado por Focus in The Mirror com a música som original de Focus in The Mirror 969.5K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7594693690518474002
+    - 'img "Nem todo sofrimento é uma destruição! 💭... #motivação #superação #mentalidade #motivacional #positividade criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 969.5K
+- button "Assistir em tela cheia":
+  - 'link "Você não está atrasado em nada! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror 908.8K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7613911941068639509
+    - 'img "Você não está atrasado em nada! 💭... #ninja #douglasviegas #mentalidade #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 908.8K
+- button "Assistir em tela cheia":
+  - 'link "um pouquinho forte 🤯😈😈 #força #powerlift #powerlifter #musculation #academia #maromba #motivacional #edit #gymedit #gym #gymtok #viraltiktok #musculação #fisiculturista #fisiculturismo #phonkmotivation #phonkmusic #funk #funkedit #treino #treinopesado criado por Focus in The Mirror com a música original sound de DomiX 🎵🎧 2.8M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7233905335633759493
+    - 'img "um pouquinho forte 🤯😈😈 #força #powerlift #powerlifter #musculation #academia #maromba #motivacional #edit #gymedit #gym #gymtok #viraltiktok #musculação #fisiculturista #fisiculturismo #phonkmotivation #phonkmusic #funk #funkedit #treino #treinopesado criado por Focus in The Mirror com a música original sound de DomiX 🎵🎧"'
+    - strong: 2.8M
+- button "Assistir em tela cheia":
+  - 'link "Essa mensagem é muito, muito necessária! 💭... #gutogalamba #mentalidade #superação #motivação #disciplina criado por Focus in The Mirror com a música som original de Focus in The Mirror 957K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7595833179144031496
+    - 'img "Essa mensagem é muito, muito necessária! 💭... #gutogalamba #mentalidade #superação #motivação #disciplina criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 957K
+- button "Assistir em tela cheia":
+  - 'link "A esposa do Serjão quer treinar 🤩🙏 #serjao #serjaofoguetes #gordaofoguetes #spacetoday #cienciasemfim #gymrat #treino #treinopesado #gymsad #gymtok #juliobalestrin #balestrin #sacani #academia #maromba #cienciaentiktok #musculação #inspiração #motivação #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror 765.3K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7271014634881174790
+    - 'img "A esposa do Serjão quer treinar 🤩🙏 #serjao #serjaofoguetes #gordaofoguetes #spacetoday #cienciasemfim #gymrat #treino #treinopesado #gymsad #gymtok #juliobalestrin #balestrin #sacani #academia #maromba #cienciaentiktok #musculação #inspiração #motivação #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 765.3K
+- button "Assistir em tela cheia":
+  - 'link "Você só tem duas opções na vida 🧠... #jorlan #jorlanvieira #alldayneguin #motivaçao #superaçao #bodybuilders #focusinthemirror criado por Focus in The Mirror com a música som original de Focus in The Mirror 733.4K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7509289272520822022
+    - 'img "Você só tem duas opções na vida 🧠... #jorlan #jorlanvieira #alldayneguin #motivaçao #superaçao #bodybuilders #focusinthemirror criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 733.4K
+- button "Assistir em tela cheia":
+  - 'link "Você não é o que fala, é aquilo que faz! 💭... #anabeatrizbarbosa #reflexão #mentalidade #podcast #viral criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.2M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7660643760375647509
+    - 'img "Você não é o que fala, é aquilo que faz! 💭... #anabeatrizbarbosa #reflexão #mentalidade #podcast #viral criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.2M
+- button "Assistir em tela cheia":
+  - 'link "Seja feliz do seu jeito e não do jeito dos outros! 💭... #clovisdebarros #reflexão #motivação #mentalidade #superaçāo criado por Focus in The Mirror com a música som original de Focus in The Mirror 883.6K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7682948151564700949
+    - 'img "Seja feliz do seu jeito e não do jeito dos outros! 💭... #clovisdebarros #reflexão #motivação #mentalidade #superaçāo criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 883.6K
+- button "Assistir em tela cheia":
+  - 'link "Não é do dia pra noite, cada vez melhor! 🧠... #ninja #douglasviegas #mentalide #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror 1.1M"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7580489356335533330
+    - 'img "Não é do dia pra noite, cada vez melhor! 🧠... #ninja #douglasviegas #mentalide #superação #motivação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - 'link "Serjão orgulhoso dos filhos kkkk 🥺 #serjaodosfoguetes #projetoflow #renatocariani #cariani #sacani #gymtok #gymsad #juliobalestrin #balestrin #spacetoday #cienciasemfim #gordaofoguetes criado por Focus in The Mirror com a música som original de Focus in The Mirror 840.7K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7286225018508381445
+    - 'img "Serjão orgulhoso dos filhos kkkk 🥺 #serjaodosfoguetes #projetoflow #renatocariani #cariani #sacani #gymtok #gymsad #juliobalestrin #balestrin #spacetoday #cienciasemfim #gordaofoguetes criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 840.7K
+- button "Assistir em tela cheia":
+  - 'link "A dor ensina, a dor te amadurece! 💭... #jorlan #jorlanvieira #alldayneguin #motivaçao #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror 880.2K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7592802939832487175
+    - 'img "A dor ensina, a dor te amadurece! 💭... #jorlan #jorlanvieira #alldayneguin #motivaçao #superação criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 880.2K
+- button "Assistir em tela cheia":
+  - 'link "Aprenda a manter a boca fechada! 💭... #edsiatti #mentalidade #superação #motivação #reflexão criado por Focus in The Mirror com a música som original de Focus in The Mirror 856.3K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7626180250149473556
+    - 'img "Aprenda a manter a boca fechada! 💭... #edsiatti #mentalidade #superação #motivação #reflexão criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 856.3K
+- button "Assistir em tela cheia":
+  - 'link "Serjão é muito carismático 🥺💪 #sergiosacani #treinopesado #spacetoday #fitness #emagrecimento #gymtok #gymsad #carisma #juliobalestrin #renatocariani #motivação #treino #sacani #cienciasemfim #projetoflow60dias #academia criado por Focus in The Mirror com a música som original de Focus in The Mirror 717.1K"':
+    - /url: https://www.tiktok.com/@focusinthemirror/video/7267676593999351045
+    - 'img "Serjão é muito carismático 🥺💪 #sergiosacani #treinopesado #spacetoday #fitness #emagrecimento #gymtok #gymsad #carisma #juliobalestrin #renatocariani #motivação #treino #sacani #cienciasemfim #projetoflow60dias #academia criado por Focus in The Mirror com a música som original de Focus in The Mirror"'
+    - strong: 717.1K

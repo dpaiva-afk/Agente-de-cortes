@@ -1,0 +1,63 @@
+quando você vibe coda ali
+uma plataforma
+um site
+aquele site é muito
+vulnerável
+ou estou errado?
+quando eu faço um vibe
+coding
+isso também acontece
+ela não cria tudo do
+zero
+ela vai olhar na internet
+conteúdos
+repositórios
+bibliotecas que existem
+que estão disponíveis para
+que ela faça esse consumo
+a ponto de criar a
+sua aplicação ali no final
+do dia
+essa aplicação
+ela codifica muito pouco
+porque ela usa muitos pedaços
+de aplicação de terceiros
+que são essas libs
+quando eu trago uma libs
+de mercado
+será que ela não está
+infectada?
+será que essa minha ação
+não está executando operações
+indevidas?
+a gente tem visto muito
+vibe coding que faz a
+publicação desse código que
+você pediu para você num
+Git
+num repositório público
+ah
+mas eu quis ser proativo
+como IA
+ele está expondo talvez ali
+um segredo de negócio
+uma ideia interessante que
+você trouxe para uma operação
+
+então esse cuidado e essa
+visão de que a IA está
+presente em N aspectos na
+codificação do vibe coding
+na codificação de
+aplicação cada vez mais
+apoiada por IAs agênticas
+que é aquelas que executam
+boa parte do processo por
+elas mesmas então eu
+preciso entender como que
+cada uma delas pode se
+autocarregar de
+informações maliciosas de
+chamadas maliciosas ou de
+bases de conhecimento de
+alguma maneira intoxicadas

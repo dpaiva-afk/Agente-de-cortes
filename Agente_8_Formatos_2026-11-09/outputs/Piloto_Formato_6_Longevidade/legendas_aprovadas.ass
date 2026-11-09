@@ -1,0 +1,161 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat,75,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,70,70,0,1
+Style: Handle,Helvetica,39,&H65FFFFFF,&H65FFFFFF,&H50202020,&H90000000,-1,0,0,0,100,100,0,0,1,2,1,5,60,60,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.92,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}e outro dia alguém me
+Dialogue: 1,0:00:00.00,0:00:00.92,Default,,0,0,0,,{\pos(540,960)}e outro dia alguém me
+Dialogue: 0,0:00:00.92,0:00:02.02,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}perguntou qual é o seu
+Dialogue: 1,0:00:00.92,0:00:02.02,Default,,0,0,0,,{\pos(540,960)}perguntou qual é o seu
+Dialogue: 0,0:00:02.02,0:00:03.51,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}maior desafio atualmente?
+Dialogue: 1,0:00:02.02,0:00:03.51,Default,,0,0,0,,{\pos(540,960)}maior desafio atualmente?
+Dialogue: 0,0:00:03.60,0:00:05.32,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}meu maior desafio atualmente é
+Dialogue: 1,0:00:03.60,0:00:05.32,Default,,0,0,0,,{\pos(540,960)}meu maior desafio atualmente é
+Dialogue: 0,0:00:05.32,0:00:06.53,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}recalcular a rota
+Dialogue: 1,0:00:05.32,0:00:06.53,Default,,0,0,0,,{\pos(540,960)}recalcular a rota
+Dialogue: 0,0:00:06.62,0:00:08.54,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}a minha cabeça está tentando
+Dialogue: 1,0:00:06.62,0:00:08.54,Default,,0,0,0,,{\pos(540,960)}a minha cabeça está tentando
+Dialogue: 0,0:00:08.54,0:00:09.67,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}recalcular a rota
+Dialogue: 1,0:00:08.54,0:00:09.67,Default,,0,0,0,,{\pos(540,960)}recalcular a rota
+Dialogue: 0,0:00:09.72,0:00:11.27,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}porque para mim nesse momento
+Dialogue: 1,0:00:09.72,0:00:11.27,Default,,0,0,0,,{\pos(540,960)}porque para mim nesse momento
+Dialogue: 0,0:00:11.40,0:00:13.13,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}é muito difícil por exemplo
+Dialogue: 1,0:00:11.40,0:00:13.13,Default,,0,0,0,,{\pos(540,960)}é muito difícil por exemplo
+Dialogue: 0,0:00:13.20,0:00:14.07,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}na minha cidade
+Dialogue: 1,0:00:13.20,0:00:14.07,Default,,0,0,0,,{\pos(540,960)}na minha cidade
+Dialogue: 0,0:00:14.22,0:00:15.62,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu nunca ter sido reconhecida
+Dialogue: 1,0:00:14.22,0:00:15.62,Default,,0,0,0,,{\pos(540,960)}eu nunca ter sido reconhecida
+Dialogue: 0,0:00:15.62,0:00:16.56,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}e de repente eu virar
+Dialogue: 1,0:00:15.62,0:00:16.56,Default,,0,0,0,,{\pos(540,960)}e de repente eu virar
+Dialogue: 0,0:00:16.56,0:00:17.72,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}a estrela da cidade e
+Dialogue: 1,0:00:16.56,0:00:17.72,Default,,0,0,0,,{\pos(540,960)}a estrela da cidade e
+Dialogue: 0,0:00:17.72,0:00:19.19,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}tudo agora ficou muito fácil
+Dialogue: 1,0:00:17.72,0:00:19.19,Default,,0,0,0,,{\pos(540,960)}tudo agora ficou muito fácil
+Dialogue: 0,0:00:19.66,0:00:21.11,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}quem não me prestigiava antes
+Dialogue: 1,0:00:19.66,0:00:21.11,Default,,0,0,0,,{\pos(540,960)}quem não me prestigiava antes
+Dialogue: 0,0:00:21.14,0:00:22.30,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}não me vem me prestigiar
+Dialogue: 1,0:00:21.14,0:00:22.30,Default,,0,0,0,,{\pos(540,960)}não me vem me prestigiar
+Dialogue: 0,0:00:22.30,0:00:22.61,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}agora
+Dialogue: 1,0:00:22.30,0:00:22.61,Default,,0,0,0,,{\pos(540,960)}agora
+Dialogue: 0,0:00:22.74,0:00:23.36,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}isso para mim não faz
+Dialogue: 1,0:00:22.74,0:00:23.36,Default,,0,0,0,,{\pos(540,960)}isso para mim não faz
+Dialogue: 0,0:00:23.36,0:00:23.79,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}sentido
+Dialogue: 1,0:00:23.36,0:00:23.79,Default,,0,0,0,,{\pos(540,960)}sentido
+Dialogue: 0,0:00:24.28,0:00:26.33,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}se você me tratava ai
+Dialogue: 1,0:00:24.28,0:00:26.33,Default,,0,0,0,,{\pos(540,960)}se você me tratava ai
+Dialogue: 0,0:00:26.36,0:00:27.94,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu sempre gostei de você
+Dialogue: 1,0:00:26.36,0:00:27.94,Default,,0,0,0,,{\pos(540,960)}eu sempre gostei de você
+Dialogue: 0,0:00:27.94,0:00:28.74,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}outro dia uma pessoa que
+Dialogue: 1,0:00:27.94,0:00:28.74,Default,,0,0,0,,{\pos(540,960)}outro dia uma pessoa que
+Dialogue: 0,0:00:28.74,0:00:29.84,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}trabalhou comigo há 20 anos
+Dialogue: 1,0:00:28.74,0:00:29.84,Default,,0,0,0,,{\pos(540,960)}trabalhou comigo há 20 anos
+Dialogue: 0,0:00:29.84,0:00:30.23,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}atrás
+Dialogue: 1,0:00:29.84,0:00:30.23,Default,,0,0,0,,{\pos(540,960)}atrás
+Dialogue: 0,0:00:30.70,0:00:32.02,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}ah lá na empresa eu
+Dialogue: 1,0:00:30.70,0:00:32.02,Default,,0,0,0,,{\pos(540,960)}ah lá na empresa eu
+Dialogue: 0,0:00:32.02,0:00:32.98,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}já amava eu já te
+Dialogue: 1,0:00:32.02,0:00:32.98,Default,,0,0,0,,{\pos(540,960)}já amava eu já te
+Dialogue: 0,0:00:32.98,0:00:33.57,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}admirava
+Dialogue: 1,0:00:32.98,0:00:33.57,Default,,0,0,0,,{\pos(540,960)}admirava
+Dialogue: 0,0:00:33.86,0:00:34.31,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}sério?
+Dialogue: 1,0:00:33.86,0:00:34.31,Default,,0,0,0,,{\pos(540,960)}sério?
+Dialogue: 0,0:00:34.44,0:00:35.34,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}e você resolveu fazer esse
+Dialogue: 1,0:00:34.44,0:00:35.34,Default,,0,0,0,,{\pos(540,960)}e você resolveu fazer esse
+Dialogue: 0,0:00:35.34,0:00:36.51,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}elogio 20 anos depois?
+Dialogue: 1,0:00:35.34,0:00:36.51,Default,,0,0,0,,{\pos(540,960)}elogio 20 anos depois?
+Dialogue: 0,0:00:37.00,0:00:37.45,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}agora?
+Dialogue: 1,0:00:37.00,0:00:37.45,Default,,0,0,0,,{\pos(540,960)}agora?
+Dialogue: 0,0:00:38.00,0:00:39.37,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}agora que esse elogio convém
+Dialogue: 1,0:00:38.00,0:00:39.37,Default,,0,0,0,,{\pos(540,960)}agora que esse elogio convém
+Dialogue: 0,0:00:39.42,0:00:40.39,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}você resolveu me elogiar?
+Dialogue: 1,0:00:39.42,0:00:40.39,Default,,0,0,0,,{\pos(540,960)}você resolveu me elogiar?
+Dialogue: 0,0:00:41.00,0:00:42.36,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}então não sou eu que
+Dialogue: 1,0:00:41.00,0:00:42.36,Default,,0,0,0,,{\pos(540,960)}então não sou eu que
+Dialogue: 0,0:00:42.36,0:00:43.70,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}mudei quem mudaram foram as
+Dialogue: 1,0:00:42.36,0:00:43.70,Default,,0,0,0,,{\pos(540,960)}mudei quem mudaram foram as
+Dialogue: 0,0:00:43.70,0:00:44.21,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}pessoas
+Dialogue: 1,0:00:43.70,0:00:44.21,Default,,0,0,0,,{\pos(540,960)}pessoas
+Dialogue: 0,0:00:44.42,0:00:46.17,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}e isso me irrita profundamente
+Dialogue: 1,0:00:44.42,0:00:46.17,Default,,0,0,0,,{\pos(540,960)}e isso me irrita profundamente
+Dialogue: 0,0:00:46.28,0:00:47.10,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu não tenho a menor
+Dialogue: 1,0:00:46.28,0:00:47.10,Default,,0,0,0,,{\pos(540,960)}eu não tenho a menor
+Dialogue: 0,0:00:47.10,0:00:48.52,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}dificuldade com milhares de
+Dialogue: 1,0:00:47.10,0:00:48.52,Default,,0,0,0,,{\pos(540,960)}dificuldade com milhares de
+Dialogue: 0,0:00:48.52,0:00:49.38,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}pessoas na rua que me
+Dialogue: 1,0:00:48.52,0:00:49.38,Default,,0,0,0,,{\pos(540,960)}pessoas na rua que me
+Dialogue: 0,0:00:49.38,0:00:50.32,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}pedem para tirar foto
+Dialogue: 1,0:00:49.38,0:00:50.32,Default,,0,0,0,,{\pos(540,960)}pedem para tirar foto
+Dialogue: 0,0:00:50.32,0:00:51.70,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu largo o prato em
+Dialogue: 1,0:00:50.32,0:00:51.70,Default,,0,0,0,,{\pos(540,960)}eu largo o prato em
+Dialogue: 0,0:00:51.70,0:00:53.68,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}qualquer restaurante tiro todas as
+Dialogue: 1,0:00:51.70,0:00:53.68,Default,,0,0,0,,{\pos(540,960)}qualquer restaurante tiro todas as
+Dialogue: 0,0:00:53.68,0:00:54.03,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}fotos
+Dialogue: 1,0:00:53.68,0:00:54.03,Default,,0,0,0,,{\pos(540,960)}fotos
+Dialogue: 0,0:00:54.42,0:00:55.64,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu vou em palestras igual
+Dialogue: 1,0:00:54.42,0:00:55.64,Default,,0,0,0,,{\pos(540,960)}eu vou em palestras igual
+Dialogue: 0,0:00:55.64,0:00:56.53,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu fui essa semana
+Dialogue: 1,0:00:55.64,0:00:56.53,Default,,0,0,0,,{\pos(540,960)}eu fui essa semana
+Dialogue: 0,0:00:56.84,0:00:57.82,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}ah tem a área VIP
+Dialogue: 1,0:00:56.84,0:00:57.82,Default,,0,0,0,,{\pos(540,960)}ah tem a área VIP
+Dialogue: 0,0:00:57.82,0:00:58.99,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}que pagou para tirar foto
+Dialogue: 1,0:00:57.82,0:00:58.99,Default,,0,0,0,,{\pos(540,960)}que pagou para tirar foto
+Dialogue: 0,0:00:59.06,0:00:59.86,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}falei tudo bem eu vou
+Dialogue: 1,0:00:59.06,0:00:59.86,Default,,0,0,0,,{\pos(540,960)}falei tudo bem eu vou
+Dialogue: 0,0:00:59.86,0:01:00.52,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}tirar foto com a área
+Dialogue: 1,0:00:59.86,0:01:00.52,Default,,0,0,0,,{\pos(540,960)}tirar foto com a área
+Dialogue: 0,0:01:00.52,0:01:00.79,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}VIP
+Dialogue: 1,0:01:00.52,0:01:00.79,Default,,0,0,0,,{\pos(540,960)}VIP
+Dialogue: 0,0:01:00.84,0:01:01.44,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}no final eu vou lá
+Dialogue: 1,0:01:00.84,0:01:01.44,Default,,0,0,0,,{\pos(540,960)}no final eu vou lá
+Dialogue: 0,0:01:01.44,0:01:02.88,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}para fora do ginásio e
+Dialogue: 1,0:01:01.44,0:01:02.88,Default,,0,0,0,,{\pos(540,960)}para fora do ginásio e
+Dialogue: 0,0:01:02.88,0:01:03.70,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}tiro a foto com todo
+Dialogue: 1,0:01:02.88,0:01:03.70,Default,,0,0,0,,{\pos(540,960)}tiro a foto com todo
+Dialogue: 0,0:01:03.70,0:01:04.22,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}mundo que não é da
+Dialogue: 1,0:01:03.70,0:01:04.22,Default,,0,0,0,,{\pos(540,960)}mundo que não é da
+Dialogue: 0,0:01:04.22,0:01:04.67,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}área VIP
+Dialogue: 1,0:01:04.22,0:01:04.67,Default,,0,0,0,,{\pos(540,960)}área VIP
+Dialogue: 0,0:01:04.76,0:01:05.92,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}porque as pessoas querem tirar
+Dialogue: 1,0:01:04.76,0:01:05.92,Default,,0,0,0,,{\pos(540,960)}porque as pessoas querem tirar
+Dialogue: 0,0:01:05.92,0:01:06.49,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}foto comigo
+Dialogue: 1,0:01:05.92,0:01:06.49,Default,,0,0,0,,{\pos(540,960)}foto comigo
+Dialogue: 0,0:01:06.66,0:01:07.50,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}porque isso faz parte da
+Dialogue: 1,0:01:06.66,0:01:07.50,Default,,0,0,0,,{\pos(540,960)}porque isso faz parte da
+Dialogue: 0,0:01:07.50,0:01:08.17,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}minha essência
+Dialogue: 1,0:01:07.50,0:01:08.17,Default,,0,0,0,,{\pos(540,960)}minha essência
+Dialogue: 0,0:01:08.44,0:01:10.12,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu acho um crime uma
+Dialogue: 1,0:01:08.44,0:01:10.12,Default,,0,0,0,,{\pos(540,960)}eu acho um crime uma
+Dialogue: 0,0:01:10.12,0:01:11.32,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}senhora ter viajado 400
+Dialogue: 1,0:01:10.12,0:01:11.32,Default,,0,0,0,,{\pos(540,960)}senhora ter viajado 400
+Dialogue: 0,0:01:11.32,0:01:12.30,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}quilômetros para me enxergar e
+Dialogue: 1,0:01:11.32,0:01:12.30,Default,,0,0,0,,{\pos(540,960)}quilômetros para me enxergar e
+Dialogue: 0,0:01:12.30,0:01:13.06,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu não tirar uma foto
+Dialogue: 1,0:01:12.30,0:01:13.06,Default,,0,0,0,,{\pos(540,960)}eu não tirar uma foto
+Dialogue: 0,0:01:13.06,0:01:13.41,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}com ela
+Dialogue: 1,0:01:13.06,0:01:13.41,Default,,0,0,0,,{\pos(540,960)}com ela
+Dialogue: 0,0:01:13.72,0:01:15.52,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}então eu continuo a mesma
+Dialogue: 1,0:01:13.72,0:01:15.52,Default,,0,0,0,,{\pos(540,960)}então eu continuo a mesma
+Dialogue: 0,0:01:15.52,0:01:16.09,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}pessoa
+Dialogue: 1,0:01:15.52,0:01:16.09,Default,,0,0,0,,{\pos(540,960)}pessoa
+Dialogue: 0,0:01:16.28,0:01:17.96,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}eu sinto dificuldade com quem
+Dialogue: 1,0:01:16.28,0:01:17.96,Default,,0,0,0,,{\pos(540,960)}eu sinto dificuldade com quem
+Dialogue: 0,0:01:17.96,0:01:18.64,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}mudou comigo
+Dialogue: 1,0:01:17.96,0:01:18.64,Default,,0,0,0,,{\pos(540,960)}mudou comigo
+Dialogue: 0,0:01:18.64,0:01:20.46,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}mudou comigo por conta de
+Dialogue: 1,0:01:18.64,0:01:20.46,Default,,0,0,0,,{\pos(540,960)}mudou comigo por conta de
+Dialogue: 0,0:01:20.46,0:01:21.53,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}tudo que está acontecendo
+Dialogue: 1,0:01:20.46,0:01:21.53,Default,,0,0,0,,{\pos(540,960)}tudo que está acontecendo
+Dialogue: 0,0:01:21.80,0:01:23.16,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}essas pessoas não têm minha
+Dialogue: 1,0:01:21.80,0:01:23.16,Default,,0,0,0,,{\pos(540,960)}essas pessoas não têm minha
+Dialogue: 0,0:01:23.16,0:01:23.53,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}atenção
+Dialogue: 1,0:01:23.16,0:01:23.53,Default,,0,0,0,,{\pos(540,960)}atenção
+Dialogue: 0,0:01:23.70,0:01:24.70,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}e essa tem sido a
+Dialogue: 1,0:01:23.70,0:01:24.70,Default,,0,0,0,,{\pos(540,960)}e essa tem sido a
+Dialogue: 0,0:01:24.70,0:01:25.79,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H00&\bord0\shad0\blur3}grande dificuldade para mim
+Dialogue: 1,0:01:24.70,0:01:25.79,Default,,0,0,0,,{\pos(540,960)}grande dificuldade para mim

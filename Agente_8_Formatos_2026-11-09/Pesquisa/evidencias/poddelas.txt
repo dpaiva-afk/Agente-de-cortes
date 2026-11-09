@@ -1,0 +1,284 @@
+- link "Instagram":
+  - /url: /
+  - img "Instagram"
+- link "Página inicial":
+  - /url: /
+  - img "Página inicial"
+- link "Reels":
+  - /url: /reels/
+  - img "Reels"
+- link "Mensagens Mensagem direta — Link para 1 nova notificação":
+  - /url: /direct/inbox/
+  - img "Mensagens"
+  - generic "Mensagem direta — Link para 1 nova notificação":
+    - generic: "1"
+- link "Pesquisa":
+  - /url: /explore/
+  - img "Pesquisa"
+- link "Notificações":
+  - /url: "#"
+  - img "Notificações"
+- link "Novo post":
+  - /url: "#"
+  - img "Novo post"
+- link "Foto do perfil de davidpaivamkt":
+  - /url: /davidpaivamkt/
+  - link "Foto do perfil de davidpaivamkt":
+    - img "Foto do perfil de davidpaivamkt"
+- link "Configurações":
+  - /url: "#"
+  - img "Configurações"
+- link "Também da Meta":
+  - /url: "#"
+  - img "Também da Meta"
+- main:
+  - link "Foto do perfil de poddelas":
+    - /url: /poddelas/
+    - img "Foto do perfil de poddelas"
+  - link "poddelas":
+    - /url: "#"
+    - heading "poddelas" [level=2]:
+      - generic: poddelas
+  - img "Verificado"
+  - button "Opções":
+    - img "Opções"
+  - generic: POD DELAS - PODCAST
+  - generic: "5.114"
+  - text: posts
+  - link "3,7 mi seguidores":
+    - /url: "#"
+    - generic "3.738.834": 3,7 mi
+    - text: seguidores
+  - link "16 seguindo":
+    - /url: "#"
+    - generic: "16"
+    - text: seguindo
+  - 'button "Vídeo novo todos os dias às 19h. Publi: poddelas@yziassessoria.com.br ⭣"':
+    - text: Vídeo novo todos os dias às 19h.
+    - text: "Publi: poddelas@yziassessoria.com.br"
+    - text: ⭣
+  - img "Ícone de link"
+  - link "linktr.ee/poddelas":
+    - /url: https://l.instagram.com/?u=https%3A%2F%2Flinktr.ee%2Fpoddelas%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadyX3HU5kl3UpHBmV2TnvD1qtHtFHq7UEcEn2hyUCsT_xVyhsnSG9xP_Fx68Q_aem_C4x_F5SxlR_xjf75whBRsA&e=AUB5s71FyTrytxlAyFjIIAXDOISiuv5L_7kxJyhYQUaA-8UcijLvTO1forpTwhAJu-g11HF_ESybyO-MM4YShFtWGnxrabosPQeWoKNvThz9Kyb8UEHaXbu98m9UakUxTDYEMaAOvFK2IQ1kCmFvgoU
+    - generic: linktr.ee/poddelas
+  - link "Threads poddelas":
+    - /url: https://www.threads.com/@poddelas?xmt=AQG0hcEcYm2nGMaW7WWcQEfR5m1AtEtxkzz8T1xRSNW1-vA
+    - img "Threads"
+    - generic: poddelas
+  - link "Seguido(a) por emillyshey e marcello.cabraal":
+    - /url: /poddelas/followers/mutualOnly
+    - button:
+      - link
+    - button:
+      - link
+    - generic: Seguido(a) por emillyshey e marcello.cabraal
+  - button "Seguir":
+    - generic: Seguir
+  - button "Enviar mensagem"
+  - button "Contas semelhantes":
+    - img "Contas semelhantes"
+  - menu:
+    - list:
+      - link "Ver destaque de REDES":
+        - /url: /stories/highlights/17855183802402709/
+        - button "Foto do story no destaque de poddelas REDES":
+          - button "Foto do story no destaque de poddelas":
+            - img "Foto do story no destaque de poddelas"
+          - generic: REDES
+  - tablist:
+    - link "Posts":
+      - /url: /poddelas/
+      - img "Posts"
+    - link "Reels":
+      - /url: /poddelas/reels/
+      - img "Reels"
+    - link "Reposts":
+      - /url: /poddelas/reposts/
+      - img "Reposts"
+    - link "Marcados":
+      - /url: /poddelas/tagged/
+      - img "Marcados"
+  - tabpanel
+  - link "Ver ícone de contagem 66,7 mil":
+    - /url: /poddelas/reel/Dfe3Iukg8--/
+    - img "Ver ícone de contagem"
+    - generic: 66,7 mil
+  - link "Ver ícone de contagem 249 mil":
+    - /url: /poddelas/reel/Dfc_U9HMDQn/
+    - img "Ver ícone de contagem"
+    - generic: 249 mil
+  - link "Ver ícone de contagem 1,6 mi":
+    - /url: /poddelas/reel/DfcjLANA01J/
+    - img "Ver ícone de contagem"
+    - generic: 1,6 mi
+  - link "Ver ícone de contagem 34,4 mil":
+    - /url: /poddelas/reel/DfaF-WGsl3x/
+    - img "Ver ícone de contagem"
+    - generic: 34,4 mil
+  - link "Ver ícone de contagem 679 mil":
+    - /url: /poddelas/reel/DfZ5NMNgBtB/
+    - img "Ver ícone de contagem"
+    - generic: 679 mil
+  - link "Ver ícone de contagem 2,9 mi":
+    - /url: /poddelas/reel/DfZrtyAgye8/
+    - img "Ver ícone de contagem"
+    - generic: 2,9 mi
+  - link "Ver ícone de contagem 4,5 mi":
+    - /url: /poddelas/reel/DfYLWQPTSF0/
+    - img "Ver ícone de contagem"
+    - generic: 4,5 mi
+  - link "Ver ícone de contagem 6,1 mi":
+    - /url: /poddelas/reel/DfYEWNNNf9i/
+    - img "Ver ícone de contagem"
+    - generic: 6,1 mi
+  - link "Ver ícone de contagem 199 mil":
+    - /url: /poddelas/reel/DfX2TrsAMPs/
+    - img "Ver ícone de contagem"
+    - generic: 199 mil
+  - link "Ver ícone de contagem 1,3 mi":
+    - /url: /poddelas/reel/DfXaWRWsJn4/
+    - img "Ver ícone de contagem"
+    - generic: 1,3 mi
+  - link "Ver ícone de contagem 119 mil":
+    - /url: /poddelas/reel/DfXOYWLxzqf/
+    - img "Ver ícone de contagem"
+    - generic: 119 mil
+  - link "Ver ícone de contagem 1,2 mi":
+    - /url: /poddelas/reel/DfVe0GgAGyJ/
+    - img "Ver ícone de contagem"
+    - generic: 1,2 mi
+  - link "Ver ícone de contagem 805 mil":
+    - /url: /poddelas/reel/DfUv7qtsxN1/
+    - img "Ver ícone de contagem"
+    - generic: 805 mil
+  - link "Ver ícone de contagem 5 mi":
+    - /url: /poddelas/reel/DfUiGy5gPzu/
+    - img "Ver ícone de contagem"
+    - generic: 5 mi
+  - link "Ver ícone de contagem 973 mil":
+    - /url: /poddelas/reel/DfSX8ydKfHz/
+    - img "Ver ícone de contagem"
+    - generic: 973 mil
+  - link "Ver ícone de contagem 70,2 mil":
+    - /url: /poddelas/reel/DfR8GcyRV0e/
+    - img "Ver ícone de contagem"
+    - generic: 70,2 mil
+  - link "Ver ícone de contagem 202 mil":
+    - /url: /poddelas/reel/DfPi_L-AaaU/
+    - img "Ver ícone de contagem"
+    - generic: 202 mil
+  - link "Ver ícone de contagem 50,5 mil":
+    - /url: /poddelas/reel/DfMygoORGfH/
+    - img "Ver ícone de contagem"
+    - generic: 50,5 mil
+- contentinfo:
+  - link "Meta":
+    - /url: https://about.meta.com/
+    - generic: Meta
+  - link "Sobre":
+    - /url: https://about.instagram.com/
+    - generic: Sobre
+  - link "Blog":
+    - /url: https://about.instagram.com/blog/
+    - generic: Blog
+  - link "Carreiras":
+    - /url: https://about.instagram.com/about-us/careers
+    - generic: Carreiras
+  - link "Ajuda":
+    - /url: https://help.instagram.com/
+    - generic: Ajuda
+  - link "API":
+    - /url: https://developers.facebook.com/docs/instagram
+    - generic: API
+  - link "Privacidade":
+    - /url: /legal/privacy/
+    - generic: Privacidade
+  - link "Termos":
+    - /url: /legal/terms/
+    - generic: Termos
+  - link "Localizações":
+    - /url: /explore/locations/
+    - generic: Localizações
+  - link "Popular":
+    - /url: /popular/
+    - generic: Popular
+  - link "Instagram Lite":
+    - /url: /web/lite/
+    - generic: Instagram Lite
+  - link "Meta AI":
+    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+    - generic: Meta AI
+  - link "Muse":
+    - /url: https://muse.ai/
+    - generic: Muse
+  - link "Threads":
+    - /url: https://www.threads.com/
+    - generic: Threads
+  - link "Upload de contatos e não usuários":
+    - /url: https://www.facebook.com/help/instagram/261704639352628
+    - generic: Upload de contatos e não usuários
+  - generic: Português (Brasil)
+  - img "Ícone de seta para baixo"
+  - combobox "Trocar idioma de exibição":
+    - option "Afrikaans"
+    - option "العربية"
+    - option "Čeština"
+    - option "Dansk"
+    - option "Deutsch"
+    - option "Ελληνικά"
+    - option "English"
+    - option "English (UK)"
+    - option "Español (España)"
+    - option "Español"
+    - option "فارسی"
+    - option "Suomi"
+    - option "Français"
+    - option "עברית"
+    - option "Bahasa Indonesia"
+    - option "Italiano"
+    - option "日本語"
+    - option "한국어"
+    - option "Bahasa Melayu"
+    - option "Norsk"
+    - option "Nederlands"
+    - option "Polski"
+    - option "Português (Brasil)" [selected]
+    - option "Português (Portugal)"
+    - option "Русский"
+    - option "Svenska"
+    - option "ภาษาไทย"
+    - option "Filipino"
+    - option "Türkçe"
+    - option "中文(简体)"
+    - option "中文(台灣)"
+    - option "বাংলা"
+    - option "ગુજરાતી"
+    - option "हिन्दी"
+    - option "Hrvatski"
+    - option "Magyar"
+    - option "ಕನ್ನಡ"
+    - option "മലയാളം"
+    - option "मराठी"
+    - option "नेपाली"
+    - option "ਪੰਜਾਬੀ"
+    - option "සිංහල"
+    - option "Slovenčina"
+    - option "தமிழ்"
+    - option "తెలుగు"
+    - option "اردو"
+    - option "Tiếng Việt"
+    - option "中文(香港)"
+    - option "Български"
+    - option "Français (Canada)"
+    - option "Română"
+    - option "Српски"
+    - option "Українська"
+  - generic: © 2026 Instagram from Meta
+- button "Mensagens - 1 nova notificação":
+  - generic "Mensagens - 1 nova notificação":
+    - img "Mensagens"
+    - generic "Mensagem direta — Link para 1 nova notificação":
+      - generic: "1"
+    - generic: Mensagens
+    - button "Avatar do usuário Supernova Studio | Conteúdo com IA":
+      - img "Avatar do usuário"

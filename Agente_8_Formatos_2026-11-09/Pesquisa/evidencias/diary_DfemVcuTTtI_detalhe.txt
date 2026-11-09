@@ -1,0 +1,507 @@
+- link "Instagram":
+  - /url: /
+  - img "Instagram"
+- link "Página inicial":
+  - /url: /
+  - img "Página inicial"
+- link "Reels":
+  - /url: /reels/
+  - img "Reels"
+- link "Mensagens Mensagem direta — Link para 1 nova notificação":
+  - /url: /direct/inbox/
+  - img "Mensagens"
+  - generic "Mensagem direta — Link para 1 nova notificação":
+    - generic: "1"
+- link "Pesquisa":
+  - /url: /explore/
+  - img "Pesquisa"
+- link "Notificações":
+  - /url: "#"
+  - img "Notificações"
+- link "Novo post":
+  - /url: "#"
+  - img "Novo post"
+- link "Foto do perfil de davidpaivamkt":
+  - /url: /davidpaivamkt/
+  - link "Foto do perfil de davidpaivamkt":
+    - img "Foto do perfil de davidpaivamkt"
+- link "Configurações":
+  - /url: "#"
+  - img "Configurações"
+- link "Também da Meta":
+  - /url: "#"
+  - img "Também da Meta"
+- main:
+  - group "Video player":
+    - slider "Ajustar volume":
+      - button "O áudio está silenciado":
+        - img "O áudio está silenciado"
+    - button "Tags":
+      - img "Tags"
+  - button "Foto do perfil de thediaryofaceopodcast" [disabled]:
+    - link "Foto do perfil de thediaryofaceopodcast" [disabled]:
+      - img "Foto do perfil de thediaryofaceopodcast"
+  - link "thediaryofaceopodcast":
+    - /url: /thediaryofaceopodcast/
+    - generic: thediaryofaceopodcast
+  - img "Verificado"
+  - link "Áudio original":
+    - /url: /reels/audio/39894132696868004/
+    - generic: Áudio original
+  - button "Seguir"
+  - button "Mais opções":
+    - img "Mais opções"
+  - separator
+  - link "Foto do perfil de thediaryofaceopodcast":
+    - /url: /thediaryofaceopodcast/
+    - img "Foto do perfil de thediaryofaceopodcast"
+  - link "thediaryofaceopodcast Verificado":
+    - /url: /thediaryofaceopodcast/
+    - generic: thediaryofaceopodcast
+    - img "Verificado"
+  - time: 16 h
+  - text: Want to become more attractive without saying a word? 👀
+  - text: Body language expert
+  - link "@vvanedwards":
+    - /url: /vvanedwards/
+  - text: explains why the ‘lower lid flex’ can make you more appealing by making the other person feel like they have your full attention.
+  - text: She says it’s a common pose among men considered highly attractive, creating a look of focus and intensity.
+  - text: Master this small detail, and you could change how people perceive you.
+  - text: Are you using your body language to your advantage?
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - link "Foto do perfil de edgaralade":
+    - /url: /edgaralade/
+    - img "Foto do perfil de edgaralade"
+  - link "edgaralade":
+    - /url: /edgaralade/
+    - generic: edgaralade
+  - link "16 h":
+    - /url: /p/DfemVcuTTtI/c/18400539298203560/
+    - time: 16 h
+  - generic: How can I get this episode
+  - button "3 curtidas":
+    - generic: 3 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 2 respostas":
+    - generic: Ver todas as 2 respostas
+  - link "Foto do perfil de christophe.reiter":
+    - /url: /christophe.reiter/
+    - img "Foto do perfil de christophe.reiter"
+  - link "christophe.reiter Verificado":
+    - /url: /christophe.reiter/
+    - generic: christophe.reiter
+    - img "Verificado"
+  - link "16 h":
+    - /url: /p/DfemVcuTTtI/c/18452292349135418/
+    - time: 16 h
+  - generic: Don’t find it on your podcast yet?
+  - button "1 curtida":
+    - generic: 1 curtida
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 2 respostas":
+    - generic: Ver todas as 2 respostas
+  - link "Foto do perfil de the_gerontologist":
+    - /url: /the_gerontologist/
+    - img "Foto do perfil de the_gerontologist"
+  - link "the_gerontologist Verificado":
+    - /url: /the_gerontologist/
+    - generic: the_gerontologist
+    - img "Verificado"
+  - link "9 h":
+    - /url: /p/DfemVcuTTtI/c/18452412457127795/
+    - time: 9 h
+  - generic: I was trying my lower lip flex until I realized it was lower lid flex and then i laughed and laughed
+  - button "54 curtidas":
+    - generic: 54 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 2 respostas":
+    - generic: Ver todas as 2 respostas
+  - link "Foto do perfil de dannyblvckofficial":
+    - /url: /dannyblvckofficial/
+    - img "Foto do perfil de dannyblvckofficial"
+  - link "dannyblvckofficial":
+    - /url: /dannyblvckofficial/
+    - generic: dannyblvckofficial
+  - link "16 h":
+    - /url: /p/DfemVcuTTtI/c/18015114339002735/
+    - time: 16 h
+  - generic: That’s the light skin dude look lol. We owned that look. Now it’s played out to us
+  - button "35 curtidas":
+    - generic: 35 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 4 respostas":
+    - generic: Ver todas as 4 respostas
+  - link "Foto do perfil de salsart1":
+    - /url: /salsart1/
+    - img "Foto do perfil de salsart1"
+  - link "salsart1":
+    - /url: /salsart1/
+    - generic: salsart1
+  - link "15 h":
+    - /url: /p/DfemVcuTTtI/c/17963191848258199/
+    - time: 15 h
+  - text: · Editado
+  - generic: 😂she's not convincing me 😂 they're just good looking lol and not smiling. Ppl find that mysterious until they grow up and realise a great sense of humour and good character is peak attractiveness
+  - button "48 curtidas":
+    - generic: 48 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 1 respostas":
+    - generic: Ver todas as 1 respostas
+  - link "Foto do perfil de politiekjr":
+    - /url: /politiekjr/
+    - img "Foto do perfil de politiekjr"
+  - link "politiekjr":
+    - /url: /politiekjr/
+    - generic: politiekjr
+  - link "16 h":
+    - /url: /p/DfemVcuTTtI/c/17917062105538544/
+    - time: 16 h
+  - generic: I thought she was saying 'lower lip flex'
+  - button "743 curtidas":
+    - generic: 743 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 14 respostas":
+    - generic: Ver todas as 14 respostas
+  - link "Foto do perfil de a.j_funsport":
+    - /url: /a.j_funsport/
+    - img "Foto do perfil de a.j_funsport"
+  - link "a.j_funsport":
+    - /url: /a.j_funsport/
+    - generic: a.j_funsport
+  - link "16 h":
+    - /url: /p/DfemVcuTTtI/c/17929413036427825/
+    - time: 16 h
+  - generic: https://youtu.be/q2cg1gEYWJQ?is=gfVFLk0-_TqwP4Tp
+  - button "1 curtida":
+    - generic: 1 curtida
+  - button "Responder":
+    - generic: Responder
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 1 respostas":
+    - generic: Ver todas as 1 respostas
+  - link "Foto do perfil de hayden_koh":
+    - /url: /hayden_koh/
+    - img "Foto do perfil de hayden_koh"
+  - link "hayden_koh":
+    - /url: /hayden_koh/
+    - generic: hayden_koh
+  - link "13 h":
+    - /url: /p/DfemVcuTTtI/c/18098311091406250/
+    - time: 13 h
+  - generic: But I’m Asian 😢
+  - button "17 curtidas":
+    - generic: 17 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 3 respostas":
+    - generic: Ver todas as 3 respostas
+  - link "Foto do perfil de brookydoom":
+    - /url: /brookydoom/
+    - img "Foto do perfil de brookydoom"
+  - link "brookydoom Verificado":
+    - /url: /brookydoom/
+    - generic: brookydoom
+    - img "Verificado"
+  - button "126 curtidas":
+    - generic: 126 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 2 respostas":
+    - generic: Ver todas as 2 respostas
+  - link "Foto do perfil de smizdog":
+    - /url: /smizdog/
+    - img "Foto do perfil de smizdog"
+  - link "smizdog":
+    - /url: /smizdog/
+    - generic: smizdog
+  - link "15 h":
+    - /url: /p/DfemVcuTTtI/c/17992743425904255/
+    - time: 15 h
+  - generic: Every man now in the mirror trying to work out what she is even talking about lol
+  - button "293 curtidas":
+    - generic: 293 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 5 respostas":
+    - generic: Ver todas as 5 respostas
+  - link "Foto do perfil de ninja_gaijen":
+    - /url: /ninja_gaijen/
+    - img "Foto do perfil de ninja_gaijen"
+  - link "ninja_gaijen":
+    - /url: /ninja_gaijen/
+    - generic: ninja_gaijen
+  - link "14 h":
+    - /url: /p/DfemVcuTTtI/c/18190472491411714/
+    - time: 14 h
+  - generic: Did she really give us blue steel
+  - button "20 curtidas":
+    - generic: 20 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 1 respostas":
+    - generic: Ver todas as 1 respostas
+  - link "Foto do perfil de dre_nolabel":
+    - /url: /dre_nolabel/
+    - img "Foto do perfil de dre_nolabel"
+  - link "dre_nolabel":
+    - /url: /dre_nolabel/
+    - generic: dre_nolabel
+  - link "14 h":
+    - /url: /p/DfemVcuTTtI/c/18117200684583891/
+    - time: 14 h
+  - generic: I started practicing before the video ended
+  - button "119 curtidas":
+    - generic: 119 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - button "Ver todas as 4 respostas":
+    - generic: Ver todas as 4 respostas
+  - link "Foto do perfil de iamlysannevolkerink":
+    - /url: /iamlysannevolkerink/
+    - img "Foto do perfil de iamlysannevolkerink"
+  - link "iamlysannevolkerink":
+    - /url: /iamlysannevolkerink/
+    - generic: iamlysannevolkerink
+  - link "16 h":
+    - /url: /p/DfemVcuTTtI/c/18095377427488063/
+    - time: 16 h
+  - generic: So again. It comes back to.. being present and connection.. but again knowing this and “trying to be present and putting on a show” and really being it.. we instantly know..
+  - button "34 curtidas":
+    - generic: 34 curtidas
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - link "Foto do perfil de synytska":
+    - /url: /synytska/
+    - img "Foto do perfil de synytska"
+  - link "synytska":
+    - /url: /synytska/
+    - generic: synytska
+  - link "8 h":
+    - /url: /p/DfemVcuTTtI/c/18121115183070518/
+    - time: 8 h
+  - generic: Well, I am sure she is using data, but I also not sure it always works. Like I guess if person is traumatised they could read it twisted. I definitely remember being very interested in the meeting about the topic and people would clearly get annoyed because they are rubbish leaders who aren’t interested to get the best for the firm, but just want to finish that bloody meeting faster and move responsibility on someone else. Genuinely, interest is always attractive, of course. I believe there is a study, possibly even Harvard one, suggesting that the most popular kid in school is the one who likes the most people and I can confirm that a lot of people like me because I genuinely love people, so this works for sure. But also, context matters A LOT! For some of us these statements could never be an experience.
+  - button "1 curtida":
+    - generic: 1 curtida
+  - button "Responder":
+    - generic: Responder
+  - button "Ver tradução":
+    - generic: Ver tradução
+  - button "Curtir":
+    - img "Curtir"
+  - progressbar:
+    - img "Carregando..."
+  - button "Curtir":
+    - img "Curtir"
+  - button "10,2 mil"
+  - button "Comentar":
+    - img "Comentar"
+  - button "345"
+  - button "Repostar":
+    - img "Repostar"
+  - button "174"
+  - button "Compartilhar":
+    - img "Compartilhar"
+  - button "3,1 mil"
+  - button "Salvar":
+    - button "Salvar":
+      - img "Salvar"
+  - link "há 16 horas":
+    - /url: /thediaryofaceopodcast/reel/DfemVcuTTtI/
+    - time: há 16 horas
+  - link
+  - button "Emoji":
+    - img "Emoji"
+  - textbox "Adicione um comentário..."
+  - separator
+  - text: Mais posts de
+  - link "thediaryofaceopodcast":
+    - /url: /thediaryofaceopodcast/
+  - link:
+    - /url: /thediaryofaceopodcast/p/DfP71WaESFo/
+    - img "Carrossel"
+  - link:
+    - /url: /thediaryofaceopodcast/p/DeFAjmRjpto/
+    - img "Carrossel"
+  - link "Everyone has their own idea of what makes life worth living... ❤️ We asked 5 guests on The Diary Of A CEO to share their perspective on the meaning of life. Their answers offer five different ways of looking at what matters most and what makes life truly worthwhile. Which one resonates with you the most? Carrossel":
+    - /url: /thediaryofaceopodcast/p/DffWegUE6va/
+    - img "Everyone has their own idea of what makes life worth living... ❤️ We asked 5 guests on The Diary Of A CEO to share their perspective on the meaning of life. Their answers offer five different ways of looking at what matters most and what makes life truly worthwhile. Which one resonates with you the most?"
+    - img "Carrossel"
+  - link "The smallest details can reveal more than you think... 👀 Human behaviour expert Chase Hughes shares a fascinating insight into the signals we give off without even realising it. Understanding human behaviour can change the way you see the people around you. What can you learn about someone without them saying a word? Carrossel":
+    - /url: /thediaryofaceopodcast/p/Dfe6-B3E654/
+    - img "The smallest details can reveal more than you think... 👀 Human behaviour expert Chase Hughes shares a fascinating insight into the signals we give off without even realising it. Understanding human behaviour can change the way you see the people around you. What can you learn about someone without them saying a word?"
+    - img "Carrossel"
+  - link "Finding the time to take action can be hard ❤️ Comment “more” and we’ve got something to help you put things into action 👊🏾👀 Carrossel":
+    - /url: /thediaryofaceopodcast/p/DfcxqBZEut2/
+    - img "Finding the time to take action can be hard ❤️ Comment “more” and we’ve got something to help you put things into action 👊🏾👀"
+    - img "Carrossel"
+  - link "Everyone wants to be the best, but how many are willing to do what it takes? 👀 @druski shares the mindset he believes sets high achievers apart. While many people give up when the hard work begins, he was prepared to put in the hours, day and night, to turn his ambitions into reality. How far are you willing to go to achieve your goals? Clipe":
+    - /url: /thediaryofaceopodcast/reel/DfcdB1qya2o/
+    - img "Everyone wants to be the best, but how many are willing to do what it takes? 👀 @druski shares the mindset he believes sets high achievers apart. While many people give up when the hard work begins, he was prepared to put in the hours, day and night, to turn his ambitions into reality. How far are you willing to go to achieve your goals?"
+    - img "Clipe"
+- contentinfo:
+  - link "Meta":
+    - /url: https://about.meta.com/
+    - generic: Meta
+  - link "Sobre":
+    - /url: https://about.instagram.com/
+    - generic: Sobre
+  - link "Blog":
+    - /url: https://about.instagram.com/blog/
+    - generic: Blog
+  - link "Carreiras":
+    - /url: https://about.instagram.com/about-us/careers
+    - generic: Carreiras
+  - link "Ajuda":
+    - /url: https://help.instagram.com/
+    - generic: Ajuda
+  - link "API":
+    - /url: https://developers.facebook.com/docs/instagram
+    - generic: API
+  - link "Privacidade":
+    - /url: /legal/privacy/
+    - generic: Privacidade
+  - link "Termos":
+    - /url: /legal/terms/
+    - generic: Termos
+  - link "Localizações":
+    - /url: /explore/locations/
+    - generic: Localizações
+  - link "Popular":
+    - /url: /popular/
+    - generic: Popular
+  - link "Instagram Lite":
+    - /url: /web/lite/
+    - generic: Instagram Lite
+  - link "Meta AI":
+    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+    - generic: Meta AI
+  - link "Muse":
+    - /url: https://muse.ai/
+    - generic: Muse
+  - link "Threads":
+    - /url: https://www.threads.com/
+    - generic: Threads
+  - link "Upload de contatos e não usuários":
+    - /url: https://www.facebook.com/help/instagram/261704639352628
+    - generic: Upload de contatos e não usuários
+  - generic: Português (Brasil)
+  - img "Ícone de seta para baixo"
+  - combobox "Trocar idioma de exibição":
+    - option "Afrikaans"
+    - option "العربية"
+    - option "Čeština"
+    - option "Dansk"
+    - option "Deutsch"
+    - option "Ελληνικά"
+    - option "English"
+    - option "English (UK)"
+    - option "Español (España)"
+    - option "Español"
+    - option "فارسی"
+    - option "Suomi"
+    - option "Français"
+    - option "עברית"
+    - option "Bahasa Indonesia"
+    - option "Italiano"
+    - option "日本語"
+    - option "한국어"
+    - option "Bahasa Melayu"
+    - option "Norsk"
+    - option "Nederlands"
+    - option "Polski"
+    - option "Português (Brasil)" [selected]
+    - option "Português (Portugal)"
+    - option "Русский"
+    - option "Svenska"
+    - option "ภาษาไทย"
+    - option "Filipino"
+    - option "Türkçe"
+    - option "中文(简体)"
+    - option "中文(台灣)"
+    - option "বাংলা"
+    - option "ગુજરાતી"
+    - option "हिन्दी"
+    - option "Hrvatski"
+    - option "Magyar"
+    - option "ಕನ್ನಡ"
+    - option "മലയാളം"
+    - option "मराठी"
+    - option "नेपाली"
+    - option "ਪੰਜਾਬੀ"
+    - option "සිංහල"
+    - option "Slovenčina"
+    - option "தமிழ்"
+    - option "తెలుగు"
+    - option "اردو"
+    - option "Tiếng Việt"
+    - option "中文(香港)"
+    - option "Български"
+    - option "Français (Canada)"
+    - option "Română"
+    - option "Српски"
+    - option "Українська"
+  - generic: © 2026 Instagram from Meta
+- button "Mensagens - 1 nova notificação":
+  - generic "Mensagens - 1 nova notificação":
+    - img "Mensagens"
+    - generic "Mensagem direta — Link para 1 nova notificação":
+      - generic: "1"
+    - generic: Mensagens
+    - button "Avatar do usuário Supernova Studio | Conteúdo com IA":
+      - img "Avatar do usuário"

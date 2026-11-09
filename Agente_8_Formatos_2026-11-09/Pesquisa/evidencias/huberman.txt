@@ -1,0 +1,294 @@
+- link "Instagram":
+  - /url: /
+  - img "Instagram"
+- link "Página inicial":
+  - /url: /
+  - img "Página inicial"
+- link "Reels":
+  - /url: /reels/
+  - img "Reels"
+- link "Mensagens Mensagem direta — Link para 1 nova notificação":
+  - /url: /direct/inbox/
+  - img "Mensagens"
+  - generic "Mensagem direta — Link para 1 nova notificação":
+    - generic: "1"
+- link "Pesquisa":
+  - /url: /explore/
+  - img "Pesquisa"
+- link "Notificações":
+  - /url: "#"
+  - img "Notificações"
+- link "Novo post":
+  - /url: "#"
+  - img "Novo post"
+- link "Foto do perfil de davidpaivamkt":
+  - /url: /davidpaivamkt/
+  - link "Foto do perfil de davidpaivamkt":
+    - img "Foto do perfil de davidpaivamkt"
+- link "Configurações":
+  - /url: "#"
+  - img "Configurações"
+- link "Também da Meta":
+  - /url: "#"
+  - img "Também da Meta"
+- main:
+  - link "Foto do perfil de hubermanlab":
+    - /url: /hubermanlab/
+    - img "Foto do perfil de hubermanlab"
+  - link "hubermanlab":
+    - /url: "#"
+    - heading "hubermanlab" [level=2]:
+      - generic: hubermanlab
+  - img "Verificado"
+  - button "Opções":
+    - img "Opções"
+  - generic: Andrew Huberman, Ph.D.
+  - generic: "1.700"
+  - text: posts
+  - link "8,1 mi seguidores":
+    - /url: "#"
+    - generic "8.145.400": 8,1 mi
+    - text: seguidores
+  - link "2.894 seguindo":
+    - /url: "#"
+    - generic: "2.894"
+    - text: seguindo
+  - generic: Cientista
+  - button "• Professor of Neurobiology & Ophthalmology @stanford.med @stanford • Neuroscience Research & Education • Host of":
+    - text: • Professor of Neurobiology & Ophthalmology
+    - link "@stanford.med":
+      - /url: /stanford.med/
+    - link "@stanford":
+      - /url: /stanford/
+    - text: • Neuroscience Research & Education
+    - text: • Host of
+  - text: ...
+  - button "mais":
+    - generic: mais
+  - button "Ícone de link www.hubermanlab.com/events e mais 2":
+    - img "Ícone de link"
+    - generic: www.hubermanlab.com/events e mais 2
+  - link "Threads hubermanlab":
+    - /url: https://www.threads.com/@hubermanlab?xmt=AQG0J8Aw2EFw_u4aWAtSH3K--Tg2K-CmMIhXC-j8dtF6or8
+    - img "Threads"
+    - generic: hubermanlab
+  - link "Seguido(a) por emillyshey, eusoumarcospaulo e outras 11 pessoas":
+    - /url: /hubermanlab/followers/mutualOnly
+    - button:
+      - link
+    - button:
+      - link
+    - button:
+      - link
+    - generic: Seguido(a) por emillyshey, eusoumarcospaulo e outras 11 pessoas
+  - button "Seguir":
+    - generic: Seguir
+  - button "Enviar mensagem"
+  - button "Contas semelhantes":
+    - img "Contas semelhantes"
+  - menu:
+    - list:
+      - link "Ver destaque de BrainArt":
+        - /url: /stories/highlights/17870760871326370/
+        - button "Foto do story no destaque de hubermanlab BrainArt":
+          - button "Foto do story no destaque de hubermanlab":
+            - img "Foto do story no destaque de hubermanlab"
+          - generic: BrainArt
+  - tablist:
+    - link "Posts":
+      - /url: /hubermanlab/
+      - img "Posts"
+    - link "Reels":
+      - /url: /hubermanlab/reels/
+      - img "Reels"
+    - link "Reposts":
+      - /url: /hubermanlab/reposts/
+      - img "Reposts"
+    - link "Marcados":
+      - /url: /hubermanlab/tagged/
+      - img "Marcados"
+  - tabpanel
+  - link "Ícone de post fixado Ver ícone de contagem 2,3 mi":
+    - /url: /hubermanlab/reel/DZn_a_tsZDj/
+    - img "Ícone de post fixado"
+    - img "Ver ícone de contagem"
+    - generic: 2,3 mi
+  - link "Ver ícone de contagem 483 mil":
+    - /url: /hubermanlab/reel/DfYBJN-yVsl/
+    - img "Ver ícone de contagem"
+    - generic: 483 mil
+  - link "Ver ícone de contagem 1,8 mi":
+    - /url: /hubermanlab/reel/DfVopoLoTbN/
+    - img "Ver ícone de contagem"
+    - generic: 1,8 mi
+  - link "Ver ícone de contagem 315 mil":
+    - /url: /hubermanlab/reel/DfUnwxvBq8U/
+    - img "Ver ícone de contagem"
+    - generic: 315 mil
+  - link "Ver ícone de contagem 2,3 mi":
+    - /url: /hubermanlab/reel/DfPxM3KhlVZ/
+    - img "Ver ícone de contagem"
+    - generic: 2,3 mi
+  - link "Ver ícone de contagem 1,3 mi":
+    - /url: /hubermanlab/reel/DfIfj7vS3qt/
+    - img "Ver ícone de contagem"
+    - generic: 1,3 mi
+  - link "Ver ícone de contagem 1 mi":
+    - /url: /hubermanlab/reel/De9hw7Mh5ft/
+    - img "Ver ícone de contagem"
+    - generic: 1 mi
+  - link "Ver ícone de contagem 6,4 mi":
+    - /url: /hubermanlab/reel/De9-8X4JUk-/
+    - img "Ver ícone de contagem"
+    - generic: 6,4 mi
+  - link "Ver ícone de contagem 1 mi":
+    - /url: /hubermanlab/reel/Der63knvT6D/
+    - img "Ver ícone de contagem"
+    - generic: 1 mi
+  - link "Ver ícone de contagem 923 mil":
+    - /url: /hubermanlab/reel/DeiLwJBBkfB/
+    - img "Ver ícone de contagem"
+    - generic: 923 mil
+  - link "Ver ícone de contagem 1,8 mi":
+    - /url: /hubermanlab/reel/DeaczVRhexL/
+    - img "Ver ícone de contagem"
+    - generic: 1,8 mi
+  - link "Ver ícone de contagem 835 mil":
+    - /url: /hubermanlab/reel/DePKJ1bhS4U/
+    - img "Ver ícone de contagem"
+    - generic: 835 mil
+  - link "Ver ícone de contagem 533 mil":
+    - /url: /hubermanlab/reel/DeLokqbhHy1/
+    - img "Ver ícone de contagem"
+    - generic: 533 mil
+  - link "Ver ícone de contagem 873 mil":
+    - /url: /hubermanlab/reel/DeKQPw7BduR/
+    - img "Ver ícone de contagem"
+    - generic: 873 mil
+  - link "Ver ícone de contagem 653 mil":
+    - /url: /hubermanlab/reel/DeIb8VeBVX7/
+    - img "Ver ícone de contagem"
+    - generic: 653 mil
+  - link "Ver ícone de contagem 663 mil":
+    - /url: /hubermanlab/reel/DeGOZdchI1U/
+    - img "Ver ícone de contagem"
+    - generic: 663 mil
+  - link "Ver ícone de contagem 920 mil":
+    - /url: /hubermanlab/reel/DeAMmNqKhWw/
+    - img "Ver ícone de contagem"
+    - generic: 920 mil
+  - link "Ver ícone de contagem 430 mil":
+    - /url: /hubermanlab/reel/Dd9nFpKkQyK/
+    - img "Ver ícone de contagem"
+    - generic: 430 mil
+- contentinfo:
+  - link "Meta":
+    - /url: https://about.meta.com/
+    - generic: Meta
+  - link "Sobre":
+    - /url: https://about.instagram.com/
+    - generic: Sobre
+  - link "Blog":
+    - /url: https://about.instagram.com/blog/
+    - generic: Blog
+  - link "Carreiras":
+    - /url: https://about.instagram.com/about-us/careers
+    - generic: Carreiras
+  - link "Ajuda":
+    - /url: https://help.instagram.com/
+    - generic: Ajuda
+  - link "API":
+    - /url: https://developers.facebook.com/docs/instagram
+    - generic: API
+  - link "Privacidade":
+    - /url: /legal/privacy/
+    - generic: Privacidade
+  - link "Termos":
+    - /url: /legal/terms/
+    - generic: Termos
+  - link "Localizações":
+    - /url: /explore/locations/
+    - generic: Localizações
+  - link "Popular":
+    - /url: /popular/
+    - generic: Popular
+  - link "Instagram Lite":
+    - /url: /web/lite/
+    - generic: Instagram Lite
+  - link "Meta AI":
+    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+    - generic: Meta AI
+  - link "Muse":
+    - /url: https://muse.ai/
+    - generic: Muse
+  - link "Threads":
+    - /url: https://www.threads.com/
+    - generic: Threads
+  - link "Upload de contatos e não usuários":
+    - /url: https://www.facebook.com/help/instagram/261704639352628
+    - generic: Upload de contatos e não usuários
+  - generic: Português (Brasil)
+  - img "Ícone de seta para baixo"
+  - combobox "Trocar idioma de exibição":
+    - option "Afrikaans"
+    - option "العربية"
+    - option "Čeština"
+    - option "Dansk"
+    - option "Deutsch"
+    - option "Ελληνικά"
+    - option "English"
+    - option "English (UK)"
+    - option "Español (España)"
+    - option "Español"
+    - option "فارسی"
+    - option "Suomi"
+    - option "Français"
+    - option "עברית"
+    - option "Bahasa Indonesia"
+    - option "Italiano"
+    - option "日本語"
+    - option "한국어"
+    - option "Bahasa Melayu"
+    - option "Norsk"
+    - option "Nederlands"
+    - option "Polski"
+    - option "Português (Brasil)" [selected]
+    - option "Português (Portugal)"
+    - option "Русский"
+    - option "Svenska"
+    - option "ภาษาไทย"
+    - option "Filipino"
+    - option "Türkçe"
+    - option "中文(简体)"
+    - option "中文(台灣)"
+    - option "বাংলা"
+    - option "ગુજરાતી"
+    - option "हिन्दी"
+    - option "Hrvatski"
+    - option "Magyar"
+    - option "ಕನ್ನಡ"
+    - option "മലയാളം"
+    - option "मराठी"
+    - option "नेपाली"
+    - option "ਪੰਜਾਬੀ"
+    - option "සිංහල"
+    - option "Slovenčina"
+    - option "தமிழ்"
+    - option "తెలుగు"
+    - option "اردو"
+    - option "Tiếng Việt"
+    - option "中文(香港)"
+    - option "Български"
+    - option "Français (Canada)"
+    - option "Română"
+    - option "Српски"
+    - option "Українська"
+  - generic: © 2026 Instagram from Meta
+- button "Mensagens - 1 nova notificação":
+  - generic "Mensagens - 1 nova notificação":
+    - img "Mensagens"
+    - generic "Mensagem direta — Link para 1 nova notificação":
+      - generic: "1"
+    - generic: Mensagens
+    - button "Avatar do usuário Supernova Studio | Conteúdo com IA":
+      - img "Avatar do usuário"

@@ -1,0 +1,281 @@
+- link "Instagram":
+  - /url: /
+  - img "Instagram"
+- link "Página inicial":
+  - /url: /
+  - img "Página inicial"
+- link "Reels":
+  - /url: /reels/
+  - img "Reels"
+- link "Mensagens Mensagem direta — Link para 1 nova notificação":
+  - /url: /direct/inbox/
+  - img "Mensagens"
+  - generic "Mensagem direta — Link para 1 nova notificação":
+    - generic: "1"
+- link "Pesquisa":
+  - /url: /explore/
+  - img "Pesquisa"
+- link "Notificações":
+  - /url: "#"
+  - img "Notificações"
+- link "Novo post":
+  - /url: "#"
+  - img "Novo post"
+- link "Foto do perfil de davidpaivamkt":
+  - /url: /davidpaivamkt/
+  - link "Foto do perfil de davidpaivamkt":
+    - img "Foto do perfil de davidpaivamkt"
+- link "Configurações":
+  - /url: "#"
+  - img "Configurações"
+- link "Também da Meta":
+  - /url: "#"
+  - img "Também da Meta"
+- main:
+  - link "Foto do perfil de thediaryofaceopodcast":
+    - /url: /thediaryofaceopodcast/
+    - img "Foto do perfil de thediaryofaceopodcast"
+  - link "thediaryofaceopodcast":
+    - /url: "#"
+    - heading "thediaryofaceopodcast" [level=2]:
+      - generic: thediaryofaceopodcast
+  - img "Verificado"
+  - button "Opções":
+    - img "Opções"
+  - generic: The Diary Of A CEO - With Steven Bartlett
+  - generic: "2.369"
+  - text: posts
+  - link "4,2 mi seguidores":
+    - /url: "#"
+    - generic "4.259.338": 4,2 mi
+    - text: seguidores
+  - link "7 seguindo":
+    - /url: "#"
+    - generic: "7"
+    - text: seguindo
+  - button "For the ones who never stop asking 'why'. DOAC is proof that human curiosity is irreplaceable. Hosted by @steven |":
+    - text: For the ones who never stop asking 'why'.
+    - text: DOAC is proof that human curiosity is irreplaceable.
+    - text: Hosted by
+    - link "@steven":
+      - /url: /steven/
+    - text: "|"
+  - text: ...
+  - button "mais":
+    - generic: mais
+  - heading [level=1]
+  - button "Ícone de link link.thediaryofaceo.com/1Fy34LP e mais 2":
+    - img "Ícone de link"
+    - generic: link.thediaryofaceo.com/1Fy34LP e mais 2
+  - link "Seguido(a) por bruno.nardon, eudanielantunes e outras 10 pessoas":
+    - /url: /thediaryofaceopodcast/followers/mutualOnly
+    - button:
+      - link
+    - button:
+      - link
+    - button:
+      - link
+    - generic: Seguido(a) por bruno.nardon, eudanielantunes e outras 10 pessoas
+  - button "Seguir":
+    - generic: Seguir
+  - button "Enviar mensagem"
+  - button "Contas semelhantes":
+    - img "Contas semelhantes"
+  - menu
+  - tablist:
+    - link "Posts":
+      - /url: /thediaryofaceopodcast/
+      - img "Posts"
+    - link "Reels":
+      - /url: /thediaryofaceopodcast/reels/
+      - img "Reels"
+    - link "Reposts":
+      - /url: /thediaryofaceopodcast/reposts/
+      - img "Reposts"
+    - link "Marcados":
+      - /url: /thediaryofaceopodcast/tagged/
+      - img "Marcados"
+  - tabpanel
+  - link "Ver ícone de contagem 1 mi":
+    - /url: /thediaryofaceopodcast/reel/DfemVcuTTtI/
+    - img "Ver ícone de contagem"
+    - generic: 1 mi
+  - link "Ver ícone de contagem 261 mil":
+    - /url: /thediaryofaceopodcast/reel/DfcdB1qya2o/
+    - img "Ver ícone de contagem"
+    - generic: 261 mil
+  - link "Ver ícone de contagem 276 mil":
+    - /url: /thediaryofaceopodcast/reel/DfcB9b2SPo0/
+    - img "Ver ícone de contagem"
+    - generic: 276 mil
+  - link "Ver ícone de contagem 363 mil":
+    - /url: /thediaryofaceopodcast/reel/DfZwpmlyZsz/
+    - img "Ver ícone de contagem"
+    - generic: 363 mil
+  - link "Ver ícone de contagem 202 mil":
+    - /url: /thediaryofaceopodcast/reel/DfZV-aazTnJ/
+    - img "Ver ícone de contagem"
+    - generic: 202 mil
+  - link "Ver ícone de contagem 412 mil":
+    - /url: /thediaryofaceopodcast/reel/DfXoDTCTjBy/
+    - img "Ver ícone de contagem"
+    - generic: 412 mil
+  - link "Ver ícone de contagem 219 mil":
+    - /url: /thediaryofaceopodcast/reel/DfXTdNzTXV7/
+    - img "Ver ícone de contagem"
+    - generic: 219 mil
+  - link "Ver ícone de contagem 1,1 mi":
+    - /url: /thediaryofaceopodcast/reel/DfWw2L3yKLG/
+    - img "Ver ícone de contagem"
+    - generic: 1,1 mi
+  - link "Ver ícone de contagem 4,3 mi":
+    - /url: /thediaryofaceopodcast/reel/DfWjaHdB8Ec/
+    - img "Ver ícone de contagem"
+    - generic: 4,3 mi
+  - link "Ver ícone de contagem 3 mi":
+    - /url: /thediaryofaceopodcast/reel/DfUn2BRz9EG/
+    - img "Ver ícone de contagem"
+    - generic: 3 mi
+  - link "Ver ícone de contagem 3 mi":
+    - /url: /thediaryofaceopodcast/reel/DfUFvSRyJfi/
+    - img "Ver ícone de contagem"
+    - generic: 3 mi
+  - link "Ver ícone de contagem 1,3 mi":
+    - /url: /thediaryofaceopodcast/reel/DfSlU65TRCE/
+    - img "Ver ícone de contagem"
+    - generic: 1,3 mi
+  - link "Ver ícone de contagem 906 mil":
+    - /url: /thediaryofaceopodcast/reel/DfR1OkKSn5Q/
+    - img "Ver ícone de contagem"
+    - generic: 906 mil
+  - link "Ver ícone de contagem 1,3 mi":
+    - /url: /thediaryofaceopodcast/reel/DfP5sgLTVX5/
+    - img "Ver ícone de contagem"
+    - generic: 1,3 mi
+  - link "Ver ícone de contagem 429 mil":
+    - /url: /thediaryofaceopodcast/reel/DfPePa9S4B1/
+    - img "Ver ícone de contagem"
+    - generic: 429 mil
+  - link "Ver ícone de contagem 263 mil":
+    - /url: /thediaryofaceopodcast/reel/DfPCwNTTh60/
+    - img "Ver ícone de contagem"
+    - generic: 263 mil
+  - link "Ver ícone de contagem 442 mil":
+    - /url: /thediaryofaceopodcast/reel/DfO098hBh6z/
+    - img "Ver ícone de contagem"
+    - generic: 442 mil
+  - link "Ver ícone de contagem 2,2 mi":
+    - /url: /thediaryofaceopodcast/reel/DfNASdgTZuF/
+    - img "Ver ícone de contagem"
+    - generic: 2,2 mi
+- contentinfo:
+  - link "Meta":
+    - /url: https://about.meta.com/
+    - generic: Meta
+  - link "Sobre":
+    - /url: https://about.instagram.com/
+    - generic: Sobre
+  - link "Blog":
+    - /url: https://about.instagram.com/blog/
+    - generic: Blog
+  - link "Carreiras":
+    - /url: https://about.instagram.com/about-us/careers
+    - generic: Carreiras
+  - link "Ajuda":
+    - /url: https://help.instagram.com/
+    - generic: Ajuda
+  - link "API":
+    - /url: https://developers.facebook.com/docs/instagram
+    - generic: API
+  - link "Privacidade":
+    - /url: /legal/privacy/
+    - generic: Privacidade
+  - link "Termos":
+    - /url: /legal/terms/
+    - generic: Termos
+  - link "Localizações":
+    - /url: /explore/locations/
+    - generic: Localizações
+  - link "Popular":
+    - /url: /popular/
+    - generic: Popular
+  - link "Instagram Lite":
+    - /url: /web/lite/
+    - generic: Instagram Lite
+  - link "Meta AI":
+    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+    - generic: Meta AI
+  - link "Muse":
+    - /url: https://muse.ai/
+    - generic: Muse
+  - link "Threads":
+    - /url: https://www.threads.com/
+    - generic: Threads
+  - link "Upload de contatos e não usuários":
+    - /url: https://www.facebook.com/help/instagram/261704639352628
+    - generic: Upload de contatos e não usuários
+  - generic: Português (Brasil)
+  - img "Ícone de seta para baixo"
+  - combobox "Trocar idioma de exibição":
+    - option "Afrikaans"
+    - option "العربية"
+    - option "Čeština"
+    - option "Dansk"
+    - option "Deutsch"
+    - option "Ελληνικά"
+    - option "English"
+    - option "English (UK)"
+    - option "Español (España)"
+    - option "Español"
+    - option "فارسی"
+    - option "Suomi"
+    - option "Français"
+    - option "עברית"
+    - option "Bahasa Indonesia"
+    - option "Italiano"
+    - option "日本語"
+    - option "한국어"
+    - option "Bahasa Melayu"
+    - option "Norsk"
+    - option "Nederlands"
+    - option "Polski"
+    - option "Português (Brasil)" [selected]
+    - option "Português (Portugal)"
+    - option "Русский"
+    - option "Svenska"
+    - option "ภาษาไทย"
+    - option "Filipino"
+    - option "Türkçe"
+    - option "中文(简体)"
+    - option "中文(台灣)"
+    - option "বাংলা"
+    - option "ગુજરાતી"
+    - option "हिन्दी"
+    - option "Hrvatski"
+    - option "Magyar"
+    - option "ಕನ್ನಡ"
+    - option "മലയാളം"
+    - option "मराठी"
+    - option "नेपाली"
+    - option "ਪੰਜਾਬੀ"
+    - option "සිංහල"
+    - option "Slovenčina"
+    - option "தமிழ்"
+    - option "తెలుగు"
+    - option "اردو"
+    - option "Tiếng Việt"
+    - option "中文(香港)"
+    - option "Български"
+    - option "Français (Canada)"
+    - option "Română"
+    - option "Српски"
+    - option "Українська"
+  - generic: © 2026 Instagram from Meta
+- button "Mensagens - 1 nova notificação":
+  - generic "Mensagens - 1 nova notificação":
+    - img "Mensagens"
+    - generic "Mensagem direta — Link para 1 nova notificação":
+      - generic: "1"
+    - generic: Mensagens
+    - button "Avatar do usuário Supernova Studio | Conteúdo com IA":
+      - img "Avatar do usuário"

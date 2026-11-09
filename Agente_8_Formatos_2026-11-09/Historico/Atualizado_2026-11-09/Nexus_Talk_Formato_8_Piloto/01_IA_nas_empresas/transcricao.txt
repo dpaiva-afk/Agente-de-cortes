@@ -1,0 +1,36 @@
+trazendo isso para a nossa
+vida real do Brasil
+a mesma coisa acontece para
+as empresas
+elas estão adotando os
+modelos
+agentes automatizando tarefas
+porém muitas delas eu vejo
+os times de segurança
+correndo atrás
+é isso que é o
+fato
+então
+a empresa botou porque se
+não botar o banco do
+lado está usando e tu
+vai perder cliente para ele
+em uma velocidade jamais
+vista
+então todos estão fazendo e
+agora correndo atrás
+a gente vê no dia
+a dia para botar esses
+guardrails de segurança
+essas camadas de proteção e
+tem que ser em runtime
+porque como o Antônio falou
+cara
+do tempo de identificar uma
+vulnerabilidade ao exploit
+agora é minutos
+então
+se tu não está protegendo
+da cama a borda
+tu vai ser vítima
+é fato

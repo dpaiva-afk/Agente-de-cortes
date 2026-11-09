@@ -1,0 +1,485 @@
+- region "Notifications alt+T"
+- link "Ir ao feed do TikTok Para você":
+  - /url: /
+  - strong: TikTok
+- button "Recolher barra lateral":
+- searchbox "Pesquisar":
+  - generic: Pesquisar
+- link "Para você":
+  - /url: /
+  - listitem "Para você":
+    - generic: Para você
+- link "Explorar":
+  - /url: /explore
+  - listitem "Explorar":
+    - generic: Explorar
+- link "Seguindo":
+  - /url: /following
+  - listitem "Seguindo":
+    - img "Avatar for juliaacnw_"
+    - generic: Seguindo
+- link "Amigos":
+  - /url: /friends
+  - listitem "Amigos":
+    - generic: Amigos
+- link "Novelas":
+  - /url: /shortdrama
+  - listitem "Novelas":
+    - generic: Novelas
+- link "LIVE":
+  - /url: /live
+  - listitem "LIVE":
+    - generic: LIVE
+- link "Mensagens":
+  - /url: /messages
+  - listitem "Mensagens":
+    - superscript:
+      - paragraph: "3"
+    - generic: Mensagens
+- listitem "Atividade":
+  - generic: Atividade
+- link "Carregar":
+  - /url: /tiktokstudio/upload?from=webapp&tab=video
+  - listitem "Carregar":
+    - generic: Carregar
+- link "Perfil":
+  - /url: /@david.paivaaa
+  - listitem "Perfil":
+    - generic: Perfil
+- listitem "Mais":
+  - generic: Mais
+- paragraph: Contas que você segue
+- list:
+  - link "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+    - /url: /@brusantanna.ai
+    - button "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+      - img "Avatar for brusantanna.ai"
+      - link "Bruna - Estrategista de IA brusantanna.ai":
+        - /url: /@brusantanna.ai
+        - paragraph:
+          - paragraph: Bruna - Estrategista de IA
+        - paragraph: brusantanna.ai
+  - link "Avatar for laimelos Lais Melo laimelos":
+    - /url: /@laimelos
+    - button "Avatar for laimelos Lais Melo laimelos":
+      - img "Avatar for laimelos"
+      - link "Lais Melo laimelos":
+        - /url: /@laimelos
+        - paragraph:
+          - paragraph: Lais Melo
+        - paragraph: laimelos
+  - link "Avatar for leo_barletta Leonardo leo_barletta":
+    - /url: /@leo_barletta
+    - button "Avatar for leo_barletta Leonardo leo_barletta":
+      - img "Avatar for leo_barletta"
+      - link "Leonardo leo_barletta":
+        - /url: /@leo_barletta
+        - paragraph:
+          - paragraph: Leonardo
+        - paragraph: leo_barletta
+  - link "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+    - /url: /@tuliolichtenstein_
+    - button "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+      - img "Avatar for tuliolichtenstein_"
+      - link "tuliolichtenstein_ tuliolichtenstein_":
+        - /url: /@tuliolichtenstein_
+        - paragraph:
+          - paragraph: tuliolichtenstein_
+        - paragraph: tuliolichtenstein_
+  - link "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+    - /url: /@mv.promooes3
+    - button "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+      - img "Avatar for mv.promooes3"
+      - link "MV Promoçoes mv.promooes3":
+        - /url: /@mv.promooes3
+        - paragraph:
+          - paragraph: MV Promoçoes
+        - paragraph: mv.promooes3
+- button "Ver todos":
+  - generic: Ver todos
+- heading "Empresa" [level=4]
+- heading "Programa" [level=4]
+- heading "Termos e Políticas" [level=4]
+- generic: © 2026 TikTok
+- button "Obter Moedas":
+  - generic: Obter Moedas
+- button "Obter app":
+  - generic: Obter app
+- heading "Chris Williamson" [level=1]
+- heading "chriswillx" [level=2]
+- heading "2 Seguindo 541.6K Seguidores 16.7M Curtidas" [level=3]:
+  - strong: "2"
+  - generic: Seguindo
+  - strong: 541.6K
+  - generic: Seguidores
+  - strong: 16.7M
+  - generic: Curtidas
+- button "Seguir Chris Williamson":
+  - generic: Seguir
+- link "Mensagem":
+  - /url: /business-suite/messages?from=homepage&lang=pt-BR&u=6748030974427300869
+  - button "Mensagem":
+    - generic: Mensagem
+- button "Suggested accounts":
+- button "Compartilhar":
+- button "Ações":
+- heading "Podcaster, writer, fake British accent. Man behind @modernwisdom" [level=2]
+- link "m.youtube.com/@chriswillx":
+  - /url: https://www.tiktok.com/link/v2?aid=1988&lang=pt-BR&scene=bio_url&target=https%3A%2F%2Fm.youtube.com%2F%40chriswillx
+  - generic: m.youtube.com/@chriswillx
+- button "Ações"
+- paragraph: Contas sugeridas
+- button "View All":
+  - paragraph: Ver todos
+- link "Avatar for unsubscribe_4u":
+  - /url: /@unsubscribe_4u
+  - img "Avatar for unsubscribe_4u"
+- link "unsubscribe_4u":
+  - /url: /@unsubscribe_4u
+  - paragraph: unsubscribe_4u
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir unsubscribe_4u":
+  - generic: Seguir
+- link "Avatar for mmmbao28":
+  - /url: /@mmmbao28
+  - img "Avatar for mmmbao28"
+- link "Tombm":
+  - /url: /@mmmbao28
+  - paragraph: Tombm
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Tombm":
+  - generic: Seguir
+- link "Avatar for dee.beth20":
+  - /url: /@dee.beth20
+  - img "Avatar for dee.beth20"
+- link "Dee Beth":
+  - /url: /@dee.beth20
+  - paragraph: Dee Beth
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Dee Beth":
+  - generic: Seguir
+- link "Avatar for thefatfilesfanzclips":
+  - /url: /@thefatfilesfanzclips
+  - img "Avatar for thefatfilesfanzclips"
+- link "The Fat Files Fanz":
+  - /url: /@thefatfilesfanzclips
+  - paragraph: The Fat Files Fanz
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir The Fat Files Fanz":
+  - generic: Seguir
+- link "Avatar for thefat_electrician1":
+  - /url: /@thefat_electrician1
+  - img "Avatar for thefat_electrician1"
+- link "The Fat Electrician":
+  - /url: /@thefat_electrician1
+  - paragraph: The Fat Electrician
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir The Fat Electrician":
+  - generic: Seguir
+- link "Avatar for gij793":
+  - /url: /@gij793
+  - img "Avatar for gij793"
+- link "gij":
+  - /url: /@gij793
+  - paragraph: gij
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir gij":
+  - generic: Seguir
+- link "Avatar for thegradecricketer":
+  - /url: /@thegradecricketer
+  - img "Avatar for thegradecricketer"
+- link "The Grade Cricketer":
+  - /url: /@thegradecricketer
+  - paragraph: The Grade Cricketer
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir The Grade Cricketer":
+  - generic: Seguir
+- link "Avatar for ahormozi":
+  - /url: /@ahormozi
+  - img "Avatar for ahormozi"
+- link "Alex Hormozi":
+  - /url: /@ahormozi
+  - paragraph: Alex Hormozi
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Alex Hormozi":
+  - generic: Seguir
+- link "Avatar for john.kiriakou23":
+  - /url: /@john.kiriakou23
+  - img "Avatar for john.kiriakou23"
+- link "JohnPodcastFan":
+  - /url: /@john.kiriakou23
+  - paragraph: JohnPodcastFan
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir JohnPodcastFan":
+  - generic: Seguir
+- link "Avatar for nycdivorce":
+  - /url: /@nycdivorce
+  - img "Avatar for nycdivorce"
+- link "James J. Sexton":
+  - /url: /@nycdivorce
+  - paragraph: James J. Sexton
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir James J. Sexton":
+  - generic: Seguir
+- link "Avatar for everydayhighlights1":
+  - /url: /@everydayhighlights1
+  - img "Avatar for everydayhighlights1"
+- link "High light moment":
+  - /url: /@everydayhighlights1
+  - paragraph: High light moment
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir High light moment":
+  - generic: Seguir
+- link "Avatar for scholarsmotivation01":
+  - /url: /@scholarsmotivation01
+  - img "Avatar for scholarsmotivation01"
+- link "CIA DEPTH":
+  - /url: /@scholarsmotivation01
+  - paragraph: CIA DEPTH
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir CIA DEPTH":
+  - generic: Seguir
+- link "Avatar for joeroganclipss00":
+  - /url: /@joeroganclipss00
+  - img "Avatar for joeroganclipss00"
+- link "Joe Rogan Clips":
+  - /url: /@joeroganclipss00
+  - paragraph: Joe Rogan Clips
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Joe Rogan Clips":
+  - generic: Seguir
+- link "Avatar for kngstoic":
+  - /url: /@kngstoic
+  - img "Avatar for kngstoic"
+- link "KNGSTOIC":
+  - /url: /@kngstoic
+  - paragraph: KNGSTOIC
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir KNGSTOIC":
+  - generic: Seguir
+- link "Avatar for tell.us.more":
+  - /url: /@tell.us.more
+  - img "Avatar for tell.us.more"
+- link "Tell Us More":
+  - /url: /@tell.us.more
+  - paragraph: Tell Us More
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Tell Us More":
+  - generic: Seguir
+- link "Avatar for jubilee":
+  - /url: /@jubilee
+  - img "Avatar for jubilee"
+- link "Jubilee":
+  - /url: /@jubilee
+  - paragraph: Jubilee
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Jubilee":
+  - generic: Seguir
+- link "Avatar for redrock_bball":
+  - /url: /@redrock_bball
+  - img "Avatar for redrock_bball"
+- link "Josh Lloyd":
+  - /url: /@redrock_bball
+  - paragraph: Josh Lloyd
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Josh Lloyd":
+  - generic: Seguir
+- link "Avatar for escape_pod_clipz":
+  - /url: /@escape_pod_clipz
+  - img "Avatar for escape_pod_clipz"
+- link "Phantom zone":
+  - /url: /@escape_pod_clipz
+  - paragraph: Phantom zone
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Phantom zone":
+  - generic: Seguir
+- link "Avatar for sapartafootball":
+  - /url: /@sapartafootball
+  - img "Avatar for sapartafootball"
+- link "Sapartafootball":
+  - /url: /@sapartafootball
+  - paragraph: Sapartafootball
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Sapartafootball":
+  - generic: Seguir
+- link "Avatar for classified_conversations":
+  - /url: /@classified_conversations
+  - img "Avatar for classified_conversations"
+- link "Classified Conversations":
+  - /url: /@classified_conversations
+  - paragraph: Classified Conversations
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Classified Conversations":
+  - generic: Seguir
+- tab "Vídeos" [selected]:
+  - generic: Vídeos
+- tab "Republicações":
+  - generic: Republicações
+- tab "Curtido":
+  - generic: Curtido
+- button "Mais recentes":
+  - generic: Mais recentes
+- button "Popular" [active]:
+  - generic: Popular
+- button "Mais antigos":
+  - generic: Mais antigos
+- button "Assistir em tela cheia":
+  - link "The Region Beta Paradox criado por Chris Williamson com a música original sound de Chris Williamson 5.8M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7266453817770757409
+    - img "The Region Beta Paradox criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 5.8M
+- button "Assistir em tela cheia":
+  - link "Are You In An Anxious Avoidant Relationship? How To Fix Your Negative Patterns - Alain de Botton (4K) criado por Chris Williamson com a música original sound de Chris Williamson 4.2M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7471309293623463190
+    - img "Are You In An Anxious Avoidant Relationship? How To Fix Your Negative Patterns - Alain de Botton (4K) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 4.2M
+- button "Assistir em tela cheia":
+  - link "Choline During Pregnancy Could Make Your Child More Intelligent The Most Important Daily Habits For Health & Longevity - Dr Rhonda Patrick (4K) criado por Chris Williamson com a música original sound de Chris Williamson 4.3M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7351924192901598497
+    - img "Choline During Pregnancy Could Make Your Child More Intelligent The Most Important Daily Habits For Health & Longevity - Dr Rhonda Patrick (4K) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 4.3M
+- button "Assistir em tela cheia":
+  - link "Do Big Arms And Small Shoulders Make People Look Fat? Back, Shoulder, and Pickup Masterclass w Chris Williamson @Mike Israetel criado por Chris Williamson com a música original sound de Chris Williamson 4.7M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7453134425669274913
+    - img "Do Big Arms And Small Shoulders Make People Look Fat? Back, Shoulder, and Pickup Masterclass w Chris Williamson @Mike Israetel criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 4.7M
+- button "Assistir em tela cheia":
+  - link "Female S*x Drive Explained By A Former Psychotherapist @attachmentbro 15 Harsh Psychology Truths - Adam Lane Smith | Modern Wisdom Podcast 599 criado por Chris Williamson com a música original sound de Chris Williamson 3.5M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7228664258853145882
+    - img "Female S*x Drive Explained By A Former Psychotherapist @attachmentbro 15 Harsh Psychology Truths - Adam Lane Smith | Modern Wisdom Podcast 599 criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 3.5M
+- button "Assistir em tela cheia":
+  - link "Men & Women Have OPPOSITE Realities @mindpumpmedia criado por Chris Williamson com a música original sound de Chris Williamson 2.3M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7203454543575698694
+    - img "Men & Women Have OPPOSITE Realities @mindpumpmedia criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2.3M
+- button "Assistir em tela cheia":
+  - link "Why You Should Kiss Your Wife Before Work Secret Hollywood Rituals, Shane Gillis & Toxic Masculinity - Mark Normand criado por Chris Williamson com a música original sound de Chris Williamson 3.9M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7358483957022805281
+    - img "Why You Should Kiss Your Wife Before Work Secret Hollywood Rituals, Shane Gillis & Toxic Masculinity - Mark Normand criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 3.9M
+- button "Assistir em tela cheia":
+  - link "Choose Your Regret criado por Chris Williamson com a música original sound de Chris Williamson 2.8M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7659208257298386198
+    - img "Choose Your Regret criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2.8M
+- button "Assistir em tela cheia":
+  - link "I Can Do Everything In These Shoes | Tim Ferriss The Lessons, Hack & Books That Changed My Life - @Tim Ferriss criado por Chris Williamson com a música original sound de Chris Williamson 3.2M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7373313564142062881
+    - img "I Can Do Everything In These Shoes | Tim Ferriss The Lessons, Hack & Books That Changed My Life - @Tim Ferriss criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 3.2M
+- button "Assistir em tela cheia":
+  - link "Do This To Save Your Relationship 14 Habits for an Optimized Morning & Evening Routine - @Dr. Arthur Brooks criado por Chris Williamson com a música original sound de Chris Williamson 1.9M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7605716709424598294
+    - img "Do This To Save Your Relationship 14 Habits for an Optimized Morning & Evening Routine - @Dr. Arthur Brooks criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.9M
+- button "Assistir em tela cheia":
+  - link "Should You Workout Only For Aesthetics? Chest & Back With Mike Israetel. criado por Chris Williamson com a música original sound de Chris Williamson 2.3M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7391211216556821793
+    - img "Should You Workout Only For Aesthetics? Chest & Back With Mike Israetel. criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2.3M
+- button "Assistir em tela cheia":
+  - link "The Parable Of The Mexican Fisherman criado por Chris Williamson com a música original sound de Chris Williamson 2.3M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7651702807837330710
+    - img "The Parable Of The Mexican Fisherman criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2.3M
+- button "Assistir em tela cheia":
+  - link "What Does Running Everyday Do For You? How To Stay Disciplined When Times Get Tough - @Jesse James West (4K) criado por Chris Williamson com a música original sound de Chris Williamson 2.1M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7441283872647630112
+    - img "What Does Running Everyday Do For You? How To Stay Disciplined When Times Get Tough - @Jesse James West (4K) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2.1M
+- button "Assistir em tela cheia":
+  - link "Why Craig Jones is Fighting A Female | Craig Jones Fighting A Woman For $1M, Ukraine War & Gordon Ryan - Craig Jones criado por Chris Williamson com a música original sound de Chris Williamson 2M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7377105641426455841
+    - img "Why Craig Jones is Fighting A Female | Craig Jones Fighting A Woman For $1M, Ukraine War & Gordon Ryan - Craig Jones criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2M
+- button "Assistir em tela cheia":
+  - link "How Did Brett Cooper Meet Her Husband? The Quiet Revolution Against Modern Feminism - @brettcooper_ (4K) criado por Chris Williamson com a música original sound de Chris Williamson 1.6M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7401613625342954784
+    - img "How Did Brett Cooper Meet Her Husband? The Quiet Revolution Against Modern Feminism - @brettcooper_ (4K) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.6M
+- button "Assistir em tela cheia":
+  - link "The Most Important Lesson For Kids Life Lessons From A Modern Cowboy - @Dry Creek School (4K) criado por Chris Williamson com a música original sound de Chris Williamson 1.3M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7446091438640598304
+    - img "The Most Important Lesson For Kids Life Lessons From A Modern Cowboy - @Dry Creek School (4K) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.3M
+- button "Assistir em tela cheia":
+  - 'link "Tim Kennedy doing Tim Kennedy things. #ufc #mma #fighting #timkennedy #podcast criado por Chris Williamson com a música original sound de Chris Williamson 1.8M"':
+    - /url: https://www.tiktok.com/@chriswillx/video/7108047901212888326
+    - 'img "Tim Kennedy doing Tim Kennedy things. #ufc #mma #fighting #timkennedy #podcast criado por Chris Williamson com a música original sound de Chris Williamson"'
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - link "Women Need Adoration And Men Need Admiration Harvard Professor Reveals The Secret To Lasting Love & Happiness - Arthur Brooks criado por Chris Williamson com a música original sound de Chris Williamson 957.8K":
+    - /url: https://www.tiktok.com/@chriswillx/video/7500566041244962071
+    - img "Women Need Adoration And Men Need Admiration Harvard Professor Reveals The Secret To Lasting Love & Happiness - Arthur Brooks criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 957.8K
+- button "Assistir em tela cheia":
+  - link "#Repost @therunningeffect • • • If you see me in a fight with a bear, pray for the bear. And please consider giving us a follow. We’re on a mission to hit 240k followers by the end of June. criado por Chris Williamson com a música original sound de Chris Williamson 1.1M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7537804288207228182
+    - img "#Repost @therunningeffect • • • If you see me in a fight with a bear, pray for the bear. And please consider giving us a follow. We’re on a mission to hit 240k followers by the end of June. criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - link "Harvard Research On The Pay Gap Between Men And Women Why Do The Left Not Care About Men’s Problems? - George TheTinMen | Modern Wisdom 658 criado por Chris Williamson com a música original sound de Chris Williamson 988.5K":
+    - /url: https://www.tiktok.com/@chriswillx/video/7261312277532396826
+    - img "Harvard Research On The Pay Gap Between Men And Women Why Do The Left Not Care About Men’s Problems? - George TheTinMen | Modern Wisdom 658 criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 988.5K
+- button "Assistir em tela cheia":
+  - link "@marknormand is back on the show soon. I'm so sorry criado por Chris Williamson com a música original sound de Chris Williamson 1.4M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7340004240556969248
+    - img "@marknormand is back on the show soon. I'm so sorry criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - link "Does People Pleasing Stem From Negligent Parents? How To Fix Your Negative Patterns - Alain de Botton (4k) criado por Chris Williamson com a música original sound de Chris Williamson 1.8M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7480729637899783446
+    - img "Does People Pleasing Stem From Negligent Parents? How To Fix Your Negative Patterns - Alain de Botton (4k) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - link "You're More Likely To Have Babies If Your Friends Do Are Women Actually Happy With Modern Dating? - Louise Perry (4K) criado por Chris Williamson com a música original sound de Chris Williamson 1.5M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7309207451750960417
+    - img "You're More Likely To Have Babies If Your Friends Do Are Women Actually Happy With Modern Dating? - Louise Perry (4K) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.5M
+- button "Assistir em tela cheia":
+  - link "The Lonely Chapter criado por Chris Williamson com a música original sound de Chris Williamson 1.1M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7314396499276877089
+    - img "The Lonely Chapter criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - link "criado por Chris Williamson com a música original sound de Chris Williamson 1.6M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7645757672750468374
+    - img "criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.6M
+- button "Assistir em tela cheia":
+  - link "How Lasik Fixes Your Eyesight The Secret Tools To Hack Your Brain - Dr Andrew Huberman (4K) | Modern Wisdom 700 criado por Chris Williamson com a música original sound de Chris Williamson 2M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7300605123351383329
+    - img "How Lasik Fixes Your Eyesight The Secret Tools To Hack Your Brain - Dr Andrew Huberman (4K) | Modern Wisdom 700 criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2M
+- button "Assistir em tela cheia":
+  - 'link "Why You Don’t Need To Take Naps During Hell Week MrBallen - Navy Seal To True Crime: Insane Stories Of Courage, Fear & Resilience criado por Chris Williamson com a música original sound de Chris Williamson 1.1M"':
+    - /url: https://www.tiktok.com/@chriswillx/video/7361913165011062049
+    - 'img "Why You Don’t Need To Take Naps During Hell Week MrBallen - Navy Seal To True Crime: Insane Stories Of Courage, Fear & Resilience criado por Chris Williamson com a música original sound de Chris Williamson"'
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - link "Love Island Has A Body Count criado por Chris Williamson com a música original sound de Chris Williamson 2.3M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7663928746503638294
+    - img "Love Island Has A Body Count criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 2.3M
+- button "Assistir em tela cheia":
+  - link "Chris Williamson’s Morning Routine @Mike Thurston Chris Williamson - Your Recipe For Success (E014) criado por Chris Williamson com a música original sound de Chris Williamson 1.8M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7230875220524027163
+    - img "Chris Williamson’s Morning Routine @Mike Thurston Chris Williamson - Your Recipe For Success (E014) criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - 'link "What Does The Navy Seal Trident Mean? MrBallen - Navy Seal To True Crime: Insane Stories Of Courage, Fear & Resilience @MrBallen criado por Chris Williamson com a música original sound de Chris Williamson 1.4M"':
+    - /url: https://www.tiktok.com/@chriswillx/video/7363400826322242848
+    - 'img "What Does The Navy Seal Trident Mean? MrBallen - Navy Seal To True Crime: Insane Stories Of Courage, Fear & Resilience @MrBallen criado por Chris Williamson com a música original sound de Chris Williamson"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - link "Why Gangsters Respected The Muslim Guy criado por Chris Williamson com a música original sound de Chris Williamson 1.2M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7680018164905757974
+    - img "Why Gangsters Respected The Muslim Guy criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.2M
+- button "Assistir em tela cheia":
+  - link "He Pooped His Pants And Became A Genius criado por Chris Williamson com a música original sound de Chris Williamson 1.1M":
+    - /url: https://www.tiktok.com/@chriswillx/video/7654332920127065367
+    - img "He Pooped His Pants And Became A Genius criado por Chris Williamson com a música original sound de Chris Williamson"
+    - strong: 1.1M

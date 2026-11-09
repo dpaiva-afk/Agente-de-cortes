@@ -1,0 +1,475 @@
+- region "Notifications alt+T"
+- link "Ir ao feed do TikTok Para você":
+  - /url: /
+  - strong: TikTok
+- button "Recolher barra lateral":
+- searchbox "Pesquisar":
+  - generic: Pesquisar
+- link "Para você":
+  - /url: /
+  - listitem "Para você":
+    - generic: Para você
+- link "Explorar":
+  - /url: /explore
+  - listitem "Explorar":
+    - generic: Explorar
+- link "Seguindo":
+  - /url: /following
+  - listitem "Seguindo":
+    - img "Avatar for juliaacnw_"
+    - generic: Seguindo
+- link "Amigos":
+  - /url: /friends
+  - listitem "Amigos":
+    - generic: Amigos
+- link "Novelas":
+  - /url: /shortdrama
+  - listitem "Novelas":
+    - generic: Novelas
+- link "LIVE":
+  - /url: /live
+  - listitem "LIVE":
+    - generic: LIVE
+- link "Mensagens":
+  - /url: /messages
+  - listitem "Mensagens":
+    - superscript:
+      - paragraph: "3"
+    - generic: Mensagens
+- listitem "Atividade":
+  - generic: Atividade
+- link "Carregar":
+  - /url: /tiktokstudio/upload?from=webapp&tab=video
+  - listitem "Carregar":
+    - generic: Carregar
+- link "Perfil":
+  - /url: /@david.paivaaa
+  - listitem "Perfil":
+    - generic: Perfil
+- listitem "Mais":
+  - generic: Mais
+- paragraph: Contas que você segue
+- list:
+  - link "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+    - /url: /@brusantanna.ai
+    - button "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+      - img "Avatar for brusantanna.ai"
+      - link "Bruna - Estrategista de IA brusantanna.ai":
+        - /url: /@brusantanna.ai
+        - paragraph:
+          - paragraph: Bruna - Estrategista de IA
+        - paragraph: brusantanna.ai
+  - link "Avatar for laimelos Lais Melo laimelos":
+    - /url: /@laimelos
+    - button "Avatar for laimelos Lais Melo laimelos":
+      - img "Avatar for laimelos"
+      - link "Lais Melo laimelos":
+        - /url: /@laimelos
+        - paragraph:
+          - paragraph: Lais Melo
+        - paragraph: laimelos
+  - link "Avatar for leo_barletta Leonardo leo_barletta":
+    - /url: /@leo_barletta
+    - button "Avatar for leo_barletta Leonardo leo_barletta":
+      - img "Avatar for leo_barletta"
+      - link "Leonardo leo_barletta":
+        - /url: /@leo_barletta
+        - paragraph:
+          - paragraph: Leonardo
+        - paragraph: leo_barletta
+  - link "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+    - /url: /@tuliolichtenstein_
+    - button "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+      - img "Avatar for tuliolichtenstein_"
+      - link "tuliolichtenstein_ tuliolichtenstein_":
+        - /url: /@tuliolichtenstein_
+        - paragraph:
+          - paragraph: tuliolichtenstein_
+        - paragraph: tuliolichtenstein_
+  - link "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+    - /url: /@mv.promooes3
+    - button "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+      - img "Avatar for mv.promooes3"
+      - link "MV Promoçoes mv.promooes3":
+        - /url: /@mv.promooes3
+        - paragraph:
+          - paragraph: MV Promoçoes
+        - paragraph: mv.promooes3
+- button "Ver todos":
+  - generic: Ver todos
+- heading "Empresa" [level=4]
+- heading "Programa" [level=4]
+- heading "Termos e Políticas" [level=4]
+- generic: © 2026 TikTok
+- button "Obter Moedas":
+  - generic: Obter Moedas
+- button "Obter app":
+  - generic: Obter app
+- heading "Mentor Estoicista" [level=1]
+- heading "mentorestoicista" [level=2]
+- heading "40 Seguindo 584K Seguidores 7.8M Curtidas" [level=3]:
+  - strong: "40"
+  - generic: Seguindo
+  - strong: 584K
+  - generic: Seguidores
+  - strong: 7.8M
+  - generic: Curtidas
+- button "Seguir Mentor Estoicista":
+  - generic: Seguir
+- link "Mensagem":
+  - /url: /business-suite/messages?from=homepage&lang=pt-BR&u=7262778520664605702
+  - button "Mensagem":
+    - generic: Mensagem
+- button "Suggested accounts":
+- button "Compartilhar":
+- button "Ações":
+- heading "🎙️Cortes que despertam mentes 🤯 👇 Siga nosso Insta👇" [level=2]
+- link "instagram.com/mentorestoicista":
+  - /url: https://www.tiktok.com/link/v2?aid=1988&lang=pt-BR&scene=bio_url&target=instagram.com%2Fmentorestoicista
+  - generic: instagram.com/mentorestoicista
+- button "Ações"
+- paragraph: Contas sugeridas
+- button "View All":
+  - paragraph: Ver todos
+- link "Avatar for sementeprosperaa1":
+  - /url: /@sementeprosperaa1
+  - img "Avatar for sementeprosperaa1"
+- link "semente prospera":
+  - /url: /@sementeprosperaa1
+  - paragraph: semente prospera
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir semente prospera":
+  - generic: Seguir
+- link "Avatar for inspiraelevanta":
+  - /url: /@inspiraelevanta
+  - img "Avatar for inspiraelevanta"
+- link "inspiraelevanta":
+  - /url: /@inspiraelevanta
+  - paragraph: inspiraelevanta
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir inspiraelevanta":
+  - generic: Seguir
+- link "Avatar for modoricoso":
+  - /url: /@modoricoso
+  - img "Avatar for modoricoso"
+- link "modoricoso":
+  - /url: /@modoricoso
+  - paragraph: modoricoso
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir modoricoso":
+  - generic: Seguir
+- link "Avatar for evolucaoeterna":
+  - /url: /@evolucaoeterna
+  - img "Avatar for evolucaoeterna"
+- link "Evolução Eterna":
+  - /url: /@evolucaoeterna
+  - paragraph: Evolução Eterna
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Evolução Eterna":
+  - generic: Seguir
+- link "Avatar for deveacreditar":
+  - /url: /@deveacreditar
+  - img "Avatar for deveacreditar"
+- link "Deve acreditar | Motivacional":
+  - /url: /@deveacreditar
+  - paragraph: Deve acreditar | Motivacional
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Deve acreditar | Motivacional":
+  - generic: Seguir
+- link "Avatar for mente.implacaveel":
+  - /url: /@mente.implacaveel
+  - img "Avatar for mente.implacaveel"
+- link "Mente Implacável":
+  - /url: /@mente.implacaveel
+  - paragraph: Mente Implacável
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Mente Implacável":
+  - generic: Seguir
+- link "Avatar for tefortaleci":
+  - /url: /@tefortaleci
+  - img "Avatar for tefortaleci"
+- link "Te Fortaleci ®":
+  - /url: /@tefortaleci
+  - paragraph: Te Fortaleci ®
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Te Fortaleci ®":
+  - generic: Seguir
+- link "Avatar for essenciaintocavel":
+  - /url: /@essenciaintocavel
+  - img "Avatar for essenciaintocavel"
+- link "essenciaintocavel":
+  - /url: /@essenciaintocavel
+  - paragraph: essenciaintocavel
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir essenciaintocavel":
+  - generic: Seguir
+- link "Avatar for ictransformaofc":
+  - /url: /@ictransformaofc
+  - img "Avatar for ictransformaofc"
+- link "Ictransforma":
+  - /url: /@ictransformaofc
+  - paragraph: Ictransforma
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Ictransforma":
+  - generic: Seguir
+- link "Avatar for soupriscilalima":
+  - /url: /@soupriscilalima
+  - img "Avatar for soupriscilalima"
+- link "Priscila Lima":
+  - /url: /@soupriscilalima
+  - paragraph: Priscila Lima
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Priscila Lima":
+  - generic: Seguir
+- link "Avatar for sentidomaior":
+  - /url: /@sentidomaior
+  - img "Avatar for sentidomaior"
+- link "sentido & maior":
+  - /url: /@sentidomaior
+  - paragraph: sentido & maior
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir sentido & maior":
+  - generic: Seguir
+- link "Avatar for mentalidadeforte.br":
+  - /url: /@mentalidadeforte.br
+  - img "Avatar for mentalidadeforte.br"
+- link "Mentalidade Forte":
+  - /url: /@mentalidadeforte.br
+  - paragraph: Mentalidade Forte
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Mentalidade Forte":
+  - generic: Seguir
+- link "Avatar for alemdamultidao":
+  - /url: /@alemdamultidao
+  - img "Avatar for alemdamultidao"
+- link "Além da Multidão":
+  - /url: /@alemdamultidao
+  - paragraph: Além da Multidão
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Além da Multidão":
+  - generic: Seguir
+- link "Avatar for jackson.marques1":
+  - /url: /@jackson.marques1
+  - img "Avatar for jackson.marques1"
+- link "Jackson.Marques1":
+  - /url: /@jackson.marques1
+  - paragraph: Jackson.Marques1
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Jackson.Marques1":
+  - generic: Seguir
+- link "Avatar for reconhecaseuvalor":
+  - /url: /@reconhecaseuvalor
+  - img "Avatar for reconhecaseuvalor"
+- link "Reconheça Seu Valor | Reflexão":
+  - /url: /@reconhecaseuvalor
+  - paragraph: Reconheça Seu Valor | Reflexão
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Reconheça Seu Valor | Reflexão":
+  - generic: Seguir
+- link "Avatar for viibealta":
+  - /url: /@viibealta
+  - img "Avatar for viibealta"
+- link "Vibe Alta":
+  - /url: /@viibealta
+  - paragraph: Vibe Alta
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Vibe Alta":
+  - generic: Seguir
+- link "Avatar for elasmovemomundo":
+  - /url: /@elasmovemomundo
+  - img "Avatar for elasmovemomundo"
+- link "✨️ElasMovemOmundo":
+  - /url: /@elasmovemomundo
+  - paragraph: ✨️ElasMovemOmundo
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir ✨️ElasMovemOmundo":
+  - generic: Seguir
+- link "Avatar for focusinthemirror":
+  - /url: /@focusinthemirror
+  - img "Avatar for focusinthemirror"
+- link "Focus in The Mirror":
+  - /url: /@focusinthemirror
+  - paragraph: Focus in The Mirror
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Focus in The Mirror":
+  - generic: Seguir
+- link "Avatar for victoralves.cbm":
+  - /url: /@victoralves.cbm
+  - img "Avatar for victoralves.cbm"
+- link "Victor Alves":
+  - /url: /@victoralves.cbm
+  - paragraph: Victor Alves
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Victor Alves":
+  - generic: Seguir
+- link "Avatar for 1minuto_sagrado":
+  - /url: /@1minuto_sagrado
+  - img "Avatar for 1minuto_sagrado"
+- link "MinutoSagrado":
+  - /url: /@1minuto_sagrado
+  - paragraph: MinutoSagrado
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir MinutoSagrado":
+  - generic: Seguir
+- tab "Vídeos" [selected]:
+  - generic: Vídeos
+- tab "Curtido":
+  - generic: Curtido
+- button "Mais recentes":
+  - generic: Mais recentes
+- button "Popular" [active]:
+  - generic: Popular
+- button "Mais antigos":
+  - generic: Mais antigos
+- button "Assistir em tela cheia":
+  - 'link "Uma mão lava a outra, mas quando chega sua vez a água sempre acaba! | Ingrid Marianno #tempo #reciprocidade #reflexao #gratidao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 5.5M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7579624827389086997
+    - 'img "Uma mão lava a outra, mas quando chega sua vez a água sempre acaba! | Ingrid Marianno #tempo #reciprocidade #reflexao #gratidao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 5.5M
+- button "Assistir em tela cheia":
+  - 'link "Os pequenos passos de hoje te levam longe amanhã. Não pare! | Guto Galamba Subir um degrau por dia exige coragem e paciência. Mas é assim que se constrói o topo. Qual foi seu passo de hoje? 💪🎯 Siga 👉 @mentorestoicista #motivação #mentalidade #disciplina #crescimentopessoal #constancia #sucesso #foco #reflexao #mentepositiva #proposito criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 3.8M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7561150949801135371
+    - 'img "Os pequenos passos de hoje te levam longe amanhã. Não pare! | Guto Galamba Subir um degrau por dia exige coragem e paciência. Mas é assim que se constrói o topo. Qual foi seu passo de hoje? 💪🎯 Siga 👉 @mentorestoicista #motivação #mentalidade #disciplina #crescimentopessoal #constancia #sucesso #foco #reflexao #mentepositiva #proposito criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 3.8M
+- button "Assistir em tela cheia":
+  - 'link "Uma das coisas mas inteligentes a ser fazer é... | Luana Carolina . . . Siga @mentorestoicista . . . 🎙️@luanacarolina.s 🎬@caiocarneiro . . . #motivacao #mentalidade #desenvolvimentopessoal #podcasts #luanacarolina #reflexao #inteligencia #sabedoria #charliemunger criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 5M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7504026606285933830
+    - 'img "Uma das coisas mas inteligentes a ser fazer é... | Luana Carolina . . . Siga @mentorestoicista . . . 🎙️@luanacarolina.s 🎬@caiocarneiro . . . #motivacao #mentalidade #desenvolvimentopessoal #podcasts #luanacarolina #reflexao #inteligencia #sabedoria #charliemunger criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 5M
+- button "Assistir em tela cheia":
+  - 'link "@lasarodocarmo.jr | Você só sabe o que é amor de verdade, depois que você tem filho... #lasarodocarmo #amor #filhos #vida #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 2.2M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7546305336328654086
+    - 'img "@lasarodocarmo.jr | Você só sabe o que é amor de verdade, depois que você tem filho... #lasarodocarmo #amor #filhos #vida #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 2.2M
+- button "Assistir em tela cheia":
+  - 'link "Nada substitui a paz - Deive Leonardo #reflexão #deiveleonardo #motivação #feemdeus #motivacional #fyp #reflexões #foryou #videosmotivacionais criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 2.7M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7540001898732997893
+    - 'img "Nada substitui a paz - Deive Leonardo #reflexão #deiveleonardo #motivação #feemdeus #motivacional #fyp #reflexões #foryou #videosmotivacionais criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 2.7M
+- button "Assistir em tela cheia":
+  - 'link "A pessoa quando quer estar contigo, não arranja desculpas... | Criss Paiva #relacionamento #amor #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 2.1M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7581977513497251092
+    - 'img "A pessoa quando quer estar contigo, não arranja desculpas... | Criss Paiva #relacionamento #amor #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 2.1M
+- button "Assistir em tela cheia":
+  - 'link "Você não precisa da aprovação de ninguém. | Pablo Marçal Deus já disse quem você é. Críticas ou elogios não definem você. Identidade vem de dentro. Siga 👉@mentorestoicista #motivação #mentalidade #identidade #autoconfiança #forçainterior #FilhoAmado #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 2.7M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7560783735222996280
+    - 'img "Você não precisa da aprovação de ninguém. | Pablo Marçal Deus já disse quem você é. Críticas ou elogios não definem você. Identidade vem de dentro. Siga 👉@mentorestoicista #motivação #mentalidade #identidade #autoconfiança #forçainterior #FilhoAmado #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 2.7M
+- button "Assistir em tela cheia":
+  - 'link "Mariana Rios | Eu precisei viver o luto de pessoas vivas... . . . Siga @mentorestoicista . . . #estoicismo #motivacao #mentalidade #autocontrole #inteligenciaemocional #marianarios #podcasts criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.8M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7511840916567592248
+    - 'img "Mariana Rios | Eu precisei viver o luto de pessoas vivas... . . . Siga @mentorestoicista . . . #estoicismo #motivacao #mentalidade #autocontrole #inteligenciaemocional #marianarios #podcasts criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - 'link "Eu nunca sou a que vai embora... | Criss Paiva #amor #reciprocidade #amorproprio #relacionamento #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 2M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7587147308110826769
+    - 'img "Eu nunca sou a que vai embora... | Criss Paiva #amor #reciprocidade #amorproprio #relacionamento #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 2M
+- button "Assistir em tela cheia":
+  - 'link "Mariana Rios | Nada compra a nossa paz e felicidade... Existem coisas que o dinheiro nunca vai comprar — como a leveza de dormir em paz com a própria consciência e a alegria verdadeira que brota de dentro, não de circunstâncias externas. Felicidade não é ter, é perceber. E a paz interior se constrói, não se adquire. #saudemental #motivaçãodiária #frasedodia criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.9M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7521865562742344965
+    - 'img "Mariana Rios | Nada compra a nossa paz e felicidade... Existem coisas que o dinheiro nunca vai comprar — como a leveza de dormir em paz com a própria consciência e a alegria verdadeira que brota de dentro, não de circunstâncias externas. Felicidade não é ter, é perceber. E a paz interior se constrói, não se adquire. #saudemental #motivaçãodiária #frasedodia criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.9M
+- button "Assistir em tela cheia":
+  - 'link "Tudo que eu preciso está dentro de mim | Mariana Rios #mentalidade #reflexao #mentalidadedesucesso #marianarios criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.2M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7562677228375444792
+    - 'img "Tudo que eu preciso está dentro de mim | Mariana Rios #mentalidade #reflexao #mentalidadedesucesso #marianarios criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.2M
+- button "Assistir em tela cheia":
+  - 'link "Amizade verdadeira é aquela que resiste ao tempo, ao silêncio e à distância. | Mariana Rios #amizadeverdadeira #tempo #distancia #reflexao #amizade #marianarios criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.8M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7583446251635576081
+    - 'img "Amizade verdadeira é aquela que resiste ao tempo, ao silêncio e à distância. | Mariana Rios #amizadeverdadeira #tempo #distancia #reflexao #amizade #marianarios criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - link:
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7576772359009488149
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "@oicarodecarvalho | Valorize quem esteve ao seu lado nos momentos mais difíceis... #icarodecarvalho #reflexao #relacionamento Quem é essa pessoa na sua vida? ❤️👉 criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 2.6M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7523228279407414534
+    - 'img "@oicarodecarvalho | Valorize quem esteve ao seu lado nos momentos mais difíceis... #icarodecarvalho #reflexao #relacionamento Quem é essa pessoa na sua vida? ❤️👉 criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 2.6M
+- button "Assistir em tela cheia":
+  - 'link "O erro do malandro é achar que é o mais esperto da sala. | Juliette Ele fala demais, subestima, tenta controlar o jogo. Enquanto ele se exibe, alguém observa em silêncio. Quem realmente é inteligente não disputa palco. Não se apressa. Não reage no impulso. Não entrega intenção. Enquanto um aparece com a farinha, o outro já voltou com o bolo pronto. Silêncio não é fraqueza. É leitura do cenário. Quem sabe o que faz não grita. Age na hora certa. #malandro #inteligencia #sabedoria criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.6M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7585310491132628232
+    - 'img "O erro do malandro é achar que é o mais esperto da sala. | Juliette Ele fala demais, subestima, tenta controlar o jogo. Enquanto ele se exibe, alguém observa em silêncio. Quem realmente é inteligente não disputa palco. Não se apressa. Não reage no impulso. Não entrega intenção. Enquanto um aparece com a farinha, o outro já voltou com o bolo pronto. Silêncio não é fraqueza. É leitura do cenário. Quem sabe o que faz não grita. Age na hora certa. #malandro #inteligencia #sabedoria criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.6M
+- button "Assistir em tela cheia":
+  - 'link "@lasarodocarmo.jr | Você só sabe o que é amor de verdade, depois que você tem filho... #lasarodocarmo #amor #filhos #vida #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.4M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7549582438389812536
+    - 'img "@lasarodocarmo.jr | Você só sabe o que é amor de verdade, depois que você tem filho... #lasarodocarmo #amor #filhos #vida #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "Eu não pertubo ninguém... | Patricia Ramos #reflexao #motivação #mentalidade #estoicismo #patriciaramos criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.4M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7597960342324530433
+    - 'img "Eu não pertubo ninguém... | Patricia Ramos #reflexao #motivação #mentalidade #estoicismo #patriciaramos criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "Ter alguém do lado que não vai largar minha mão, não tem preço... | Ana Furtado #relacionamento #amor #vida #casamento #casal #reflexao #felicidade criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.8M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7582352663023521044
+    - 'img "Ter alguém do lado que não vai largar minha mão, não tem preço... | Ana Furtado #relacionamento #amor #vida #casamento #casal #reflexao #felicidade criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - 'link "Deus não manda a mulher amar o seu marido... | Eric Carvalho #relacionamento #amor #Deus #reciprocidade #marido #casamento #casal #esposa #mulher #homem #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.3M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7582370223110524180
+    - 'img "Deus não manda a mulher amar o seu marido... | Eric Carvalho #relacionamento #amor #Deus #reciprocidade #marido #casamento #casal #esposa #mulher #homem #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.3M
+- button "Assistir em tela cheia":
+  - 'link "Não existe nada acontecendo comigo que eu não mereça... | Douglas Viegas Tudo que acontece com a gente é para o nosso bem! - Quer entender como ganhar de 3k a 10k por mês editando videos como esse? Descubra como, clicando agora no link da Bio! . . . Siga @mentorestoicista . . . 🎙️@douglasviegas 🎬 ⁨@joel_jota . . . #Deus #ninja #podcasts #motivacao #mentalidade #estoicismo criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.1M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7508759109718527237
+    - 'img "Não existe nada acontecendo comigo que eu não mereça... | Douglas Viegas Tudo que acontece com a gente é para o nosso bem! - Quer entender como ganhar de 3k a 10k por mês editando videos como esse? Descubra como, clicando agora no link da Bio! . . . Siga @mentorestoicista . . . 🎙️@douglasviegas 🎬 ⁨@joel_jota . . . #Deus #ninja #podcasts #motivacao #mentalidade #estoicismo criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.1M
+- button "Assistir em tela cheia":
+  - 'link "Cada um dá aquilo que tem - Mariana Rios #conselhos #mentalidade #marianarios criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.2M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7553057143939796280
+    - 'img "Cada um dá aquilo que tem - Mariana Rios #conselhos #mentalidade #marianarios criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.2M
+- button "Assistir em tela cheia":
+  - link:
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7512847024061009158
+    - strong: 1.6M
+- button "Assistir em tela cheia":
+  - 'link "Uma das coisas mas inteligentes a ser fazer é... | Luana Carolina Gostou do nosso conteúdo? Siga-nos 👉 @mentorestoicista #motivacao #mentalidade #desenvolvimentopessoal #podcasts #luanacarolina #reflexao #inteligencia #sabedoria #charliemunger criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 912K"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7558653830355799308
+    - 'img "Uma das coisas mas inteligentes a ser fazer é... | Luana Carolina Gostou do nosso conteúdo? Siga-nos 👉 @mentorestoicista #motivacao #mentalidade #desenvolvimentopessoal #podcasts #luanacarolina #reflexao #inteligencia #sabedoria #charliemunger criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 912K
+- button "Assistir em tela cheia":
+  - 'link "@cafecomferri.cast | O ontem já passou. O amanhã ainda nem chegou. Seja feliz hoje! Tudo o que você realmente tem… é o agora. A vida acontece no presente — e ele carrega esse nome por um motivo: é um presente. Desembrulhe, viva, sinta. #cafécomferri #viralizou #vivaohoje #mindfullness #felicidade criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.3M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7535845928255655174
+    - 'img "@cafecomferri.cast | O ontem já passou. O amanhã ainda nem chegou. Seja feliz hoje! Tudo o que você realmente tem… é o agora. A vida acontece no presente — e ele carrega esse nome por um motivo: é um presente. Desembrulhe, viva, sinta. #cafécomferri #viralizou #vivaohoje #mindfullness #felicidade criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.3M
+- button "Assistir em tela cheia":
+  - 'link "Eu tenho tudo! | Douglas Viegas Sabedoria, conhecimento, e espiritualidade; ninguém tira de você! Siga 👉 @mentorestoicista #motivação #mentalidade #conhecimento #espiritualidade #reflexao #ninja #podcasts criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.2M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7561541604813688120
+    - 'img "Eu tenho tudo! | Douglas Viegas Sabedoria, conhecimento, e espiritualidade; ninguém tira de você! Siga 👉 @mentorestoicista #motivação #mentalidade #conhecimento #espiritualidade #reflexao #ninja #podcasts criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.2M
+- button "Assistir em tela cheia":
+  - 'link "Nem sempre é o mundo que precisa mudar… às vezes, é só o seu olhar. O problema pode não estar fora, mas dentro. Mude a lente, mude a vida. . . . Siga @mentorestoicista . . . 🎙️@gutogalamba 🎬@pauloipv . . . #mentalidade #autoconhecimento #mudançadevida #crescimentopessoal #mindset #motivação #proposito #foco #sucesso #reflexaododia #mentepositiva criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 929.2K"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7497264611582840119
+    - 'img "Nem sempre é o mundo que precisa mudar… às vezes, é só o seu olhar. O problema pode não estar fora, mas dentro. Mude a lente, mude a vida. . . . Siga @mentorestoicista . . . 🎙️@gutogalamba 🎬@pauloipv . . . #mentalidade #autoconhecimento #mudançadevida #crescimentopessoal #mindset #motivação #proposito #foco #sucesso #reflexaododia #mentepositiva criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 929.2K
+- button "Assistir em tela cheia":
+  - link:
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7590165963690036501
+    - strong: 883.8K
+- button "Assistir em tela cheia":
+  - 'link "O seu trabalho é a melhor resposta pra qualquer coisa | Marcos Mion • Quer ganhar de 3k a 10k por mês editando videos como esse? Descubra como, clicando agora no link da Bio! . . . Siga @mentorestoicista . . . 🎙️@marcosmion 🎬 ⁨@podpah . . . #proposito #motivacional #foco #podcasts #sucesso #reflexão #mentepositiva #honestidade #etica #carater #integridade #podpahcortes criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1.4M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7498568517579590967
+    - 'img "O seu trabalho é a melhor resposta pra qualquer coisa | Marcos Mion • Quer ganhar de 3k a 10k por mês editando videos como esse? Descubra como, clicando agora no link da Bio! . . . Siga @mentorestoicista . . . 🎙️@marcosmion 🎬 ⁨@podpah . . . #proposito #motivacional #foco #podcasts #sucesso #reflexão #mentepositiva #honestidade #etica #carater #integridade #podpahcortes criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "@oicarodecarvalho | Sua mãe já te disse isso alguma vez? #icarodecarvalho #mae #filha #cuidado #maternidade criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 922.8K"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7522192180438437125
+    - 'img "@oicarodecarvalho | Sua mãe já te disse isso alguma vez? #icarodecarvalho #mae #filha #cuidado #maternidade criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 922.8K
+- button "Assistir em tela cheia":
+  - 'link "Ninguém tem o poder de te colocar pra baixo... | Kamila Simioni #kamilasimioni #podcasts #estoicismo #inteligenciaemocional #motivação #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 1M"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7584198804392529153
+    - 'img "Ninguém tem o poder de te colocar pra baixo... | Kamila Simioni #kamilasimioni #podcasts #estoicismo #inteligenciaemocional #motivação #reflexao criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 1M
+- button "Assistir em tela cheia":
+  - 'link "A pressa é inimiga de Deus... | Douglas Viegas - Quer descobrir como ganhar de 3k a 10k por mês editando videos como esse? Saiba mais, clicando agora no link da Bio! . . . Siga @mentorestoicista . . . 🎙️@douglasviegas 🎬 ⁨@joel_jota . . . #Deus #ninja #podcasts #motivacao #mentalidade #estoicismo criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista 815.6K"':
+    - /url: https://www.tiktok.com/@mentorestoicista/video/7509504157406006584
+    - 'img "A pressa é inimiga de Deus... | Douglas Viegas - Quer descobrir como ganhar de 3k a 10k por mês editando videos como esse? Saiba mais, clicando agora no link da Bio! . . . Siga @mentorestoicista . . . 🎙️@douglasviegas 🎬 ⁨@joel_jota . . . #Deus #ninja #podcasts #motivacao #mentalidade #estoicismo criado por Mentor Estoicista com a música som original - Mentor Estoicista de Mentor Estoicista"'
+    - strong: 815.6K

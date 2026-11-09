@@ -1,0 +1,1 @@
+Adicione músicas de fundo autorizadas. O pacote não distribui a biblioteca musical nem exige uma faixa fixa.

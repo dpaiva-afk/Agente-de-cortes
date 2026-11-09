@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,280
+trazendo isso para a nossa
+
+2
+00:00:01,280 --> 00:00:02,940
+vida real do Brasil
+
+3
+00:00:03,380 --> 00:00:05,160
+a mesma coisa acontece para
+
+4
+00:00:05,160 --> 00:00:05,660
+as empresas
+
+5
+00:00:05,740 --> 00:00:08,460
+elas estão adotando os
+
+6
+00:00:08,460 --> 00:00:09,200
+modelos
+
+7
+00:00:09,380 --> 00:00:11,140
+agentes automatizando tarefas
+
+8
+00:00:11,360 --> 00:00:13,840
+porém muitas delas eu vejo
+
+9
+00:00:13,840 --> 00:00:14,780
+os times de segurança
+
+10
+00:00:14,780 --> 00:00:15,760
+correndo atrás
+
+11
+00:00:15,760 --> 00:00:17,340
+é isso que é o
+
+12
+00:00:17,340 --> 00:00:17,760
+fato
+
+13
+00:00:18,260 --> 00:00:18,400
+então
+
+14
+00:00:18,620 --> 00:00:21,580
+a empresa botou porque se
+
+15
+00:00:21,580 --> 00:00:23,280
+não botar o banco do
+
+16
+00:00:23,280 --> 00:00:24,620
+lado está usando e tu
+
+17
+00:00:24,620 --> 00:00:25,800
+vai perder cliente para ele
+
+18
+00:00:25,800 --> 00:00:27,120
+em uma velocidade jamais
+
+19
+00:00:27,120 --> 00:00:27,620
+vista
+
+20
+00:00:27,720 --> 00:00:29,380
+então todos estão fazendo e
+
+21
+00:00:29,380 --> 00:00:30,540
+agora correndo atrás
+
+22
+00:00:30,820 --> 00:00:31,620
+a gente vê no dia
+
+23
+00:00:31,620 --> 00:00:33,500
+a dia para botar esses
+
+24
+00:00:33,500 --> 00:00:34,680
+guardrails de segurança
+
+25
+00:00:34,920 --> 00:00:37,160
+essas camadas de proteção e
+
+26
+00:00:37,160 --> 00:00:39,320
+tem que ser em runtime
+
+27
+00:00:39,700 --> 00:00:41,160
+porque como o Antônio falou
+
+28
+00:00:41,260 --> 00:00:41,480
+cara
+
+29
+00:00:42,160 --> 00:00:43,960
+do tempo de identificar uma
+
+30
+00:00:43,960 --> 00:00:45,300
+vulnerabilidade ao exploit
+
+31
+00:00:45,300 --> 00:00:46,260
+agora é minutos
+
+32
+00:00:46,700 --> 00:00:47,080
+então
+
+33
+00:00:47,160 --> 00:00:48,100
+se tu não está protegendo
+
+34
+00:00:48,100 --> 00:00:49,280
+da cama a borda
+
+35
+00:00:50,740 --> 00:00:51,420
+tu vai ser vítima
+
+36
+00:00:51,580 --> 00:00:51,840
+é fato

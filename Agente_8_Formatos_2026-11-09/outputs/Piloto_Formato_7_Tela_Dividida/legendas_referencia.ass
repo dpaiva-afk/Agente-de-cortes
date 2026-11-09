@@ -1,0 +1,108 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Helvetica Compressed,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,70,70,0,1
+Style: Handle,Helvetica,39,&H65FFFFFF,&H65FFFFFF,&H50202020,&H90000000,-1,0,0,0,100,100,0,0,1,2,1,5,60,60,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.62,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}ao longo do tempo a
+Dialogue: 1,0:00:00.02,0:00:01.62,Default,,0,0,0,,{\pos(540,960)}ao longo do tempo a
+Dialogue: 0,0:00:01.62,0:00:02.60,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}capacidade que a gente teve
+Dialogue: 1,0:00:01.62,0:00:02.60,Default,,0,0,0,,{\pos(540,960)}capacidade que a gente teve
+Dialogue: 0,0:00:02.60,0:00:03.74,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}de trazer gente boa que
+Dialogue: 1,0:00:02.60,0:00:03.74,Default,,0,0,0,,{\pos(540,960)}de trazer gente boa que
+Dialogue: 0,0:00:03.74,0:00:04.78,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}foi lá e implementou as
+Dialogue: 1,0:00:03.74,0:00:04.78,Default,,0,0,0,,{\pos(540,960)}foi lá e implementou as
+Dialogue: 0,0:00:04.78,0:00:06.46,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}coisas muito melhor do que
+Dialogue: 1,0:00:04.78,0:00:06.46,Default,,0,0,0,,{\pos(540,960)}coisas muito melhor do que
+Dialogue: 0,0:00:06.46,0:00:07.50,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}eu do que Alfredo do
+Dialogue: 1,0:00:06.46,0:00:07.50,Default,,0,0,0,,{\pos(540,960)}eu do que Alfredo do
+Dialogue: 0,0:00:07.50,0:00:07.91,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}que Tallis
+Dialogue: 1,0:00:07.50,0:00:07.91,Default,,0,0,0,,{\pos(540,960)}que Tallis
+Dialogue: 0,0:00:08.26,0:00:12.28,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}conseguiram tangibilizar e trazer
+Dialogue: 1,0:00:08.26,0:00:12.28,Default,,0,0,0,,{\pos(540,960)}conseguiram tangibilizar e trazer
+Dialogue: 0,0:00:12.28,0:00:13.54,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}para a ponta aquilo que
+Dialogue: 1,0:00:12.28,0:00:13.54,Default,,0,0,0,,{\pos(540,960)}para a ponta aquilo que
+Dialogue: 0,0:00:13.54,0:00:14.56,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}a gente acredita aquilo que
+Dialogue: 1,0:00:13.54,0:00:14.56,Default,,0,0,0,,{\pos(540,960)}a gente acredita aquilo que
+Dialogue: 0,0:00:14.56,0:00:15.96,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}a gente pensa e como
+Dialogue: 1,0:00:14.56,0:00:15.96,Default,,0,0,0,,{\pos(540,960)}a gente pensa e como
+Dialogue: 0,0:00:15.96,0:00:16.66,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}a gente pensa
+Dialogue: 1,0:00:15.96,0:00:16.66,Default,,0,0,0,,{\pos(540,960)}a gente pensa
+Dialogue: 0,0:00:16.66,0:00:18.83,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}para mim isso foi talvez
+Dialogue: 1,0:00:16.66,0:00:18.83,Default,,0,0,0,,{\pos(540,960)}para mim isso foi talvez
+Dialogue: 0,0:00:19.84,0:00:21.40,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}100 por cento do sucesso que
+Dialogue: 1,0:00:19.84,0:00:21.40,Default,,0,0,0,,{\pos(540,960)}100 por cento do sucesso que
+Dialogue: 0,0:00:21.40,0:00:22.68,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}a gente teve de saber
+Dialogue: 1,0:00:21.40,0:00:22.68,Default,,0,0,0,,{\pos(540,960)}a gente teve de saber
+Dialogue: 0,0:00:22.68,0:00:23.30,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}o momento que a gente
+Dialogue: 1,0:00:22.68,0:00:23.30,Default,,0,0,0,,{\pos(540,960)}o momento que a gente
+Dialogue: 0,0:00:23.30,0:00:23.71,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}estava
+Dialogue: 1,0:00:23.30,0:00:23.71,Default,,0,0,0,,{\pos(540,960)}estava
+Dialogue: 0,0:00:24.24,0:00:25.10,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}saber as pessoas que a
+Dialogue: 1,0:00:24.24,0:00:25.10,Default,,0,0,0,,{\pos(540,960)}saber as pessoas que a
+Dialogue: 0,0:00:25.10,0:00:27.94,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}gente precisava e conseguir ir
+Dialogue: 1,0:00:25.10,0:00:27.94,Default,,0,0,0,,{\pos(540,960)}gente precisava e conseguir ir
+Dialogue: 0,0:00:27.94,0:00:29.36,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}ao longo do tempo mudando
+Dialogue: 1,0:00:27.94,0:00:29.36,Default,,0,0,0,,{\pos(540,960)}ao longo do tempo mudando
+Dialogue: 0,0:00:29.36,0:00:31.04,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}as pessoas para o nível
+Dialogue: 1,0:00:29.36,0:00:31.04,Default,,0,0,0,,{\pos(540,960)}as pessoas para o nível
+Dialogue: 0,0:00:31.04,0:00:31.80,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}diferente de jogo que a
+Dialogue: 1,0:00:31.04,0:00:31.80,Default,,0,0,0,,{\pos(540,960)}diferente de jogo que a
+Dialogue: 0,0:00:31.80,0:00:32.59,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}gente estava jogando
+Dialogue: 1,0:00:31.80,0:00:32.59,Default,,0,0,0,,{\pos(540,960)}gente estava jogando
+Dialogue: 0,0:00:32.62,0:00:33.18,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}porque no fim do dia
+Dialogue: 1,0:00:32.62,0:00:33.18,Default,,0,0,0,,{\pos(540,960)}porque no fim do dia
+Dialogue: 0,0:00:33.18,0:00:34.90,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}é isso a ideia a
+Dialogue: 1,0:00:33.18,0:00:34.90,Default,,0,0,0,,{\pos(540,960)}é isso a ideia a
+Dialogue: 0,0:00:34.90,0:00:35.39,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}visão
+Dialogue: 1,0:00:34.90,0:00:35.39,Default,,0,0,0,,{\pos(540,960)}visão
+Dialogue: 0,0:00:35.72,0:00:37.28,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}a gente tem sempre teve
+Dialogue: 1,0:00:35.72,0:00:37.28,Default,,0,0,0,,{\pos(540,960)}a gente tem sempre teve
+Dialogue: 0,0:00:37.28,0:00:39.20,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}e vai afunilando ela ao
+Dialogue: 1,0:00:37.28,0:00:39.20,Default,,0,0,0,,{\pos(540,960)}e vai afunilando ela ao
+Dialogue: 0,0:00:39.20,0:00:40.12,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}longo do tempo muda um
+Dialogue: 1,0:00:39.20,0:00:40.12,Default,,0,0,0,,{\pos(540,960)}longo do tempo muda um
+Dialogue: 0,0:00:40.12,0:00:40.86,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}pouquinho para a direita um
+Dialogue: 1,0:00:40.12,0:00:40.86,Default,,0,0,0,,{\pos(540,960)}pouquinho para a direita um
+Dialogue: 0,0:00:40.86,0:00:41.64,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}pouquinho para a esquerda
+Dialogue: 1,0:00:40.86,0:00:41.64,Default,,0,0,0,,{\pos(540,960)}pouquinho para a esquerda
+Dialogue: 0,0:00:41.64,0:00:42.55,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}agora
+Dialogue: 1,0:00:41.64,0:00:42.55,Default,,0,0,0,,{\pos(540,960)}agora
+Dialogue: 0,0:00:42.90,0:00:44.96,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}conforme a gente vai mudando
+Dialogue: 1,0:00:42.90,0:00:44.96,Default,,0,0,0,,{\pos(540,960)}conforme a gente vai mudando
+Dialogue: 0,0:00:44.96,0:00:46.42,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}de patamar o mais importante
+Dialogue: 1,0:00:44.96,0:00:46.42,Default,,0,0,0,,{\pos(540,960)}de patamar o mais importante
+Dialogue: 0,0:00:46.42,0:00:47.02,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}no fim do dia é
+Dialogue: 1,0:00:46.42,0:00:47.02,Default,,0,0,0,,{\pos(540,960)}no fim do dia é
+Dialogue: 0,0:00:47.02,0:00:47.97,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}o time para executar
+Dialogue: 1,0:00:47.02,0:00:47.97,Default,,0,0,0,,{\pos(540,960)}o time para executar
+Dialogue: 0,0:00:48.38,0:00:49.22,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}então assim quando você pensa
+Dialogue: 1,0:00:48.38,0:00:49.22,Default,,0,0,0,,{\pos(540,960)}então assim quando você pensa
+Dialogue: 0,0:00:49.22,0:00:50.46,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}em Tallis Alfredo Nardon a
+Dialogue: 1,0:00:49.22,0:00:50.46,Default,,0,0,0,,{\pos(540,960)}em Tallis Alfredo Nardon a
+Dialogue: 0,0:00:50.46,0:00:53.00,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}gente só é a vitrine
+Dialogue: 1,0:00:50.46,0:00:53.00,Default,,0,0,0,,{\pos(540,960)}gente só é a vitrine
+Dialogue: 0,0:00:53.00,0:00:55.76,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}de uma cozinha cara que
+Dialogue: 1,0:00:53.00,0:00:55.76,Default,,0,0,0,,{\pos(540,960)}de uma cozinha cara que
+Dialogue: 0,0:00:55.76,0:00:57.82,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}tem 400 pessoas ali fazendo
+Dialogue: 1,0:00:55.76,0:00:57.82,Default,,0,0,0,,{\pos(540,960)}tem 400 pessoas ali fazendo
+Dialogue: 0,0:00:57.82,0:01:01.02,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}tudo acontecer para que seja
+Dialogue: 1,0:00:57.82,0:01:01.02,Default,,0,0,0,,{\pos(540,960)}tudo acontecer para que seja
+Dialogue: 0,0:01:01.02,0:01:01.92,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}bem executado e que a
+Dialogue: 1,0:01:01.02,0:01:01.92,Default,,0,0,0,,{\pos(540,960)}bem executado e que a
+Dialogue: 0,0:01:01.92,0:01:02.98,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}gente consiga continuar crescendo
+Dialogue: 1,0:01:01.92,0:01:02.98,Default,,0,0,0,,{\pos(540,960)}gente consiga continuar crescendo
+Dialogue: 0,0:01:02.98,0:01:03.78,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}mas acho que a cultura
+Dialogue: 1,0:01:02.98,0:01:03.78,Default,,0,0,0,,{\pos(540,960)}mas acho que a cultura
+Dialogue: 0,0:01:03.78,0:01:06.90,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}que ele criou de matematicalizar
+Dialogue: 1,0:01:03.78,0:01:06.90,Default,,0,0,0,,{\pos(540,960)}que ele criou de matematicalizar
+Dialogue: 0,0:01:06.90,0:01:09.48,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}o marketing é importante até
+Dialogue: 1,0:01:06.90,0:01:09.48,Default,,0,0,0,,{\pos(540,960)}o marketing é importante até
+Dialogue: 0,0:01:09.48,0:01:09.91,Default,,0,0,0,,{\pos(544,966)\c&H000000&\alpha&H00&\bord0\shad0\blur1.5}hoje
+Dialogue: 1,0:01:09.48,0:01:09.91,Default,,0,0,0,,{\pos(540,960)}hoje
+Dialogue: 2,0:00:00.00,0:01:10.44,Handle,,0,0,0,,{\pos(540,1032)}@cafecomferri.cast

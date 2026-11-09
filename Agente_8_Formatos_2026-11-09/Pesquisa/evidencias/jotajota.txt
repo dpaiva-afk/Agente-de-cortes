@@ -1,0 +1,482 @@
+- region "Notifications alt+T"
+- link "Ir ao feed do TikTok Para você":
+  - /url: /
+  - strong: TikTok
+- button "Recolher barra lateral":
+- searchbox "Pesquisar":
+  - generic: Pesquisar
+- link "Para você":
+  - /url: /
+  - listitem "Para você":
+    - generic: Para você
+- link "Explorar":
+  - /url: /explore
+  - listitem "Explorar":
+    - generic: Explorar
+- link "Seguindo":
+  - /url: /following
+  - listitem "Seguindo":
+    - img "Avatar for juliaacnw_"
+    - generic: Seguindo
+- link "Amigos":
+  - /url: /friends
+  - listitem "Amigos":
+    - generic: Amigos
+- link "Novelas":
+  - /url: /shortdrama
+  - listitem "Novelas":
+    - generic: Novelas
+- link "LIVE":
+  - /url: /live
+  - listitem "LIVE":
+    - generic: LIVE
+- link "Mensagens":
+  - /url: /messages
+  - listitem "Mensagens":
+    - superscript:
+      - paragraph: "3"
+    - generic: Mensagens
+- listitem "Atividade":
+  - generic: Atividade
+- link "Carregar":
+  - /url: /tiktokstudio/upload?from=webapp&tab=video
+  - listitem "Carregar":
+    - generic: Carregar
+- link "Perfil":
+  - /url: /@david.paivaaa
+  - listitem "Perfil":
+    - generic: Perfil
+- listitem "Mais":
+  - generic: Mais
+- paragraph: Contas que você segue
+- list:
+  - link "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+    - /url: /@brusantanna.ai
+    - button "Avatar for brusantanna.ai Bruna - Estrategista de IA brusantanna.ai":
+      - img "Avatar for brusantanna.ai"
+      - link "Bruna - Estrategista de IA brusantanna.ai":
+        - /url: /@brusantanna.ai
+        - paragraph:
+          - paragraph: Bruna - Estrategista de IA
+        - paragraph: brusantanna.ai
+  - link "Avatar for laimelos Lais Melo laimelos":
+    - /url: /@laimelos
+    - button "Avatar for laimelos Lais Melo laimelos":
+      - img "Avatar for laimelos"
+      - link "Lais Melo laimelos":
+        - /url: /@laimelos
+        - paragraph:
+          - paragraph: Lais Melo
+        - paragraph: laimelos
+  - link "Avatar for leo_barletta Leonardo leo_barletta":
+    - /url: /@leo_barletta
+    - button "Avatar for leo_barletta Leonardo leo_barletta":
+      - img "Avatar for leo_barletta"
+      - link "Leonardo leo_barletta":
+        - /url: /@leo_barletta
+        - paragraph:
+          - paragraph: Leonardo
+        - paragraph: leo_barletta
+  - link "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+    - /url: /@tuliolichtenstein_
+    - button "Avatar for tuliolichtenstein_ tuliolichtenstein_ tuliolichtenstein_":
+      - img "Avatar for tuliolichtenstein_"
+      - link "tuliolichtenstein_ tuliolichtenstein_":
+        - /url: /@tuliolichtenstein_
+        - paragraph:
+          - paragraph: tuliolichtenstein_
+        - paragraph: tuliolichtenstein_
+  - link "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+    - /url: /@mv.promooes3
+    - button "Avatar for mv.promooes3 MV Promoçoes mv.promooes3":
+      - img "Avatar for mv.promooes3"
+      - link "MV Promoçoes mv.promooes3":
+        - /url: /@mv.promooes3
+        - paragraph:
+          - paragraph: MV Promoçoes
+        - paragraph: mv.promooes3
+- button "Ver todos":
+  - generic: Ver todos
+- heading "Empresa" [level=4]
+- heading "Programa" [level=4]
+- heading "Termos e Políticas" [level=4]
+- generic: © 2026 TikTok
+- button "Obter Moedas":
+  - generic: Obter Moedas
+- button "Obter app":
+  - generic: Obter app
+- heading "jotajotapodcast" [level=1]
+- heading "jotajotapodcast" [level=2]
+- heading "1 Seguindo 154.5K Seguidores 1.2M Curtidas" [level=3]:
+  - strong: "1"
+  - generic: Seguindo
+  - strong: 154.5K
+  - generic: Seguidores
+  - strong: 1.2M
+  - generic: Curtidas
+- button "Seguir jotajotapodcast":
+  - generic: Seguir
+- link "Mensagem":
+  - /url: /business-suite/messages?from=homepage&lang=pt-BR&u=7062836343487906863
+  - button "Mensagem":
+    - generic: Mensagem
+- button "Suggested accounts":
+- button "Compartilhar":
+- button "Ações":
+- heading "🏊🏽‍♂️ Host @joel_jota 🏆 TOP1 Podcast Negócios Inscreva-se no canal 👇🏾" [level=2]
+- button "Ações"
+- paragraph: Contas sugeridas
+- button "View All":
+  - paragraph: Ver todos
+- link "Avatar for joel_jota":
+  - /url: /@joel_jota
+  - img "Avatar for joel_jota"
+- link "Joel Jota":
+  - /url: /@joel_jota
+  - paragraph: Joel Jota
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Joel Jota":
+  - generic: Seguir
+- link "Avatar for alphapsych.cco":
+  - /url: /@alphapsych.cco
+  - img "Avatar for alphapsych.cco"
+- link "𝗔𝗟𝗣𝗛𝗔 ⟁ 𝗣𝗦𝗬𝗖𝗛":
+  - /url: /@alphapsych.cco
+  - paragraph: 𝗔𝗟𝗣𝗛𝗔 ⟁ 𝗣𝗦𝗬𝗖𝗛
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir 𝗔𝗟𝗣𝗛𝗔 ⟁ 𝗣𝗦𝗬𝗖𝗛":
+  - generic: Seguir
+- link "Avatar for oeupresente":
+  - /url: /@oeupresente
+  - img "Avatar for oeupresente"
+- link "Eu Presente Instituto Evoluti":
+  - /url: /@oeupresente
+  - paragraph: Eu Presente Instituto Evoluti
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Eu Presente Instituto Evoluti":
+  - generic: Seguir
+- link "Avatar for lauradubugras":
+  - /url: /@lauradubugras
+  - img "Avatar for lauradubugras"
+- link "Laura Dubugras":
+  - /url: /@lauradubugras
+  - paragraph: Laura Dubugras
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Laura Dubugras":
+  - generic: Seguir
+- link "Avatar for arthurluiscardoso":
+  - /url: /@arthurluiscardoso
+  - img "Avatar for arthurluiscardoso"
+- link "Arthur Luís Cardoso":
+  - /url: /@arthurluiscardoso
+  - paragraph: Arthur Luís Cardoso
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Arthur Luís Cardoso":
+  - generic: Seguir
+- link "Avatar for carla_medeirosb":
+  - /url: /@carla_medeirosb
+  - img "Avatar for carla_medeirosb"
+- link "Carla Medeiros":
+  - /url: /@carla_medeirosb
+  - paragraph: Carla Medeiros
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Carla Medeiros":
+  - generic: Seguir
+- link "Avatar for modoricoso":
+  - /url: /@modoricoso
+  - img "Avatar for modoricoso"
+- link "modoricoso":
+  - /url: /@modoricoso
+  - paragraph: modoricoso
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir modoricoso":
+  - generic: Seguir
+- link "Avatar for victoralves.cbm":
+  - /url: /@victoralves.cbm
+  - img "Avatar for victoralves.cbm"
+- link "Victor Alves":
+  - /url: /@victoralves.cbm
+  - paragraph: Victor Alves
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Victor Alves":
+  - generic: Seguir
+- link "Avatar for rodrigovicenteoficial":
+  - /url: /@rodrigovicenteoficial
+  - img "Avatar for rodrigovicenteoficial"
+- link "Rodrigo Vicente":
+  - /url: /@rodrigovicenteoficial
+  - paragraph: Rodrigo Vicente
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Rodrigo Vicente":
+  - generic: Seguir
+- link "Avatar for nannyfaggiano":
+  - /url: /@nannyfaggiano
+  - img "Avatar for nannyfaggiano"
+- link "Nanny Faggiano":
+  - /url: /@nannyfaggiano
+  - paragraph: Nanny Faggiano
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Nanny Faggiano":
+  - generic: Seguir
+- link "Avatar for eduardomolina.oficial":
+  - /url: /@eduardomolina.oficial
+  - img "Avatar for eduardomolina.oficial"
+- link "Eduardo Molina ENV":
+  - /url: /@eduardomolina.oficial
+  - paragraph: Eduardo Molina ENV
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Eduardo Molina ENV":
+  - generic: Seguir
+- link "Avatar for andreavermont":
+  - /url: /@andreavermont
+  - img "Avatar for andreavermont"
+- link "Andréa Vermont":
+  - /url: /@andreavermont
+  - paragraph: Andréa Vermont
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Andréa Vermont":
+  - generic: Seguir
+- link "Avatar for cortesdaandreavermont0":
+  - /url: /@cortesdaandreavermont0
+  - img "Avatar for cortesdaandreavermont0"
+- link "AndreaVermont":
+  - /url: /@cortesdaandreavermont0
+  - paragraph: AndreaVermont
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir AndreaVermont":
+  - generic: Seguir
+- link "Avatar for pablomarcal1":
+  - /url: /@pablomarcal1
+  - img "Avatar for pablomarcal1"
+- link "Pablo Marçal":
+  - /url: /@pablomarcal1
+  - paragraph: Pablo Marçal
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Pablo Marçal":
+  - generic: Seguir
+- link "Avatar for andreavermontdisse":
+  - /url: /@andreavermontdisse
+  - img "Avatar for andreavermontdisse"
+- link "Andrea Vermont Disse":
+  - /url: /@andreavermontdisse
+  - paragraph: Andrea Vermont Disse
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Andrea Vermont Disse":
+  - generic: Seguir
+- link "Avatar for diegomenin":
+  - /url: /@diegomenin
+  - img "Avatar for diegomenin"
+- link "Diego Menin":
+  - /url: /@diegomenin
+  - paragraph: Diego Menin
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Diego Menin":
+  - generic: Seguir
+- link "Avatar for geracaodevalor":
+  - /url: /@geracaodevalor
+  - img "Avatar for geracaodevalor"
+- link "Flávio Augusto":
+  - /url: /@geracaodevalor
+  - paragraph: Flávio Augusto
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Flávio Augusto":
+  - generic: Seguir
+- link "Avatar for deiveleonardooficial":
+  - /url: /@deiveleonardooficial
+  - img "Avatar for deiveleonardooficial"
+- link "Deive Leonardo":
+  - /url: /@deiveleonardooficial
+  - paragraph: Deive Leonardo
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Deive Leonardo":
+  - generic: Seguir
+- link "Avatar for carol.iasmim":
+  - /url: /@carol.iasmim
+  - img "Avatar for carol.iasmim"
+- link "Carol Iasmim":
+  - /url: /@carol.iasmim
+  - paragraph: Carol Iasmim
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Carol Iasmim":
+  - generic: Seguir
+- link "Avatar for andreavermontreflexoes":
+  - /url: /@andreavermontreflexoes
+  - img "Avatar for andreavermontreflexoes"
+- link "Andrea Vermont Reflexões":
+  - /url: /@andreavermontreflexoes
+  - paragraph: Andrea Vermont Reflexões
+- paragraph: Pessoas que talvez você conheça
+- button "Seguir Andrea Vermont Reflexões":
+  - generic: Seguir
+- tab "Vídeos" [selected]:
+  - generic: Vídeos
+- tab "Republicações":
+  - generic: Republicações
+- tab "Curtido":
+  - generic: Curtido
+- button "Mais recentes":
+  - generic: Mais recentes
+- button "Popular" [active]:
+  - generic: Popular
+- button "Mais antigos":
+  - generic: Mais antigos
+- button "Assistir em tela cheia":
+  - 'link "No episódio com @Andréa Vermont, falamos sobre algo poderoso: as bênçãos alcançam quem está em movimento. Porque quem continua trabalhando, avançando e fazendo o que precisa ser feito cria espaço para que coisas extraordinárias aconteçam. Episódio completo disponível no Spotify e YouTube. criado por jotajotapodcast com a música som original de jotajotapodcast 1.4M"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7614962256492662037
+    - 'img "No episódio com @Andréa Vermont, falamos sobre algo poderoso: as bênçãos alcançam quem está em movimento. Porque quem continua trabalhando, avançando e fazendo o que precisa ser feito cria espaço para que coisas extraordinárias aconteçam. Episódio completo disponível no Spotify e YouTube. criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 1.4M
+- button "Assistir em tela cheia":
+  - 'link "‘’Opte por ser feliz em vez de ter razão e deixe um legado, pois isso é o que realmente importa.’’ 💭 Mensagem final do @lasarodocarmojr no episódio #135 Ele possui mais de 30 anos de experiência como executivo e empresário. Episódio com diversos insights de alguém que entende MUITO sobre sucesso profissional 🔥🔥 Disponível no YouTube e Spotify. Acesse o link na bio 🔔 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast 1.8M"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7286121559637658886
+    - 'img "‘’Opte por ser feliz em vez de ter razão e deixe um legado, pois isso é o que realmente importa.’’ 💭 Mensagem final do @lasarodocarmojr no episódio #135 Ele possui mais de 30 anos de experiência como executivo e empresário. Episódio com diversos insights de alguém que entende MUITO sobre sucesso profissional 🔥🔥 Disponível no YouTube e Spotify. Acesse o link na bio 🔔 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast"'
+    - strong: 1.8M
+- button "Assistir em tela cheia":
+  - 'link "Hoje tem muita gente falando bonito. Pouca gente fazendo. Informação sem prática é só barulho. Conhecimento de verdade nasce quando você aplica. Esse papo com a @Ana Beatriz Barbosa foi um tapa de lucidez. Menos discurso. Mais ação. 🎙️ Assista ao episódio completo no Spotify e YouTube. #saudemental #psicologia #podcast #jotajotapodcast criado por jotajotapodcast com a música som original de jotajotapodcast 780.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7597195294425615634
+    - 'img "Hoje tem muita gente falando bonito. Pouca gente fazendo. Informação sem prática é só barulho. Conhecimento de verdade nasce quando você aplica. Esse papo com a @Ana Beatriz Barbosa foi um tapa de lucidez. Menos discurso. Mais ação. 🎙️ Assista ao episódio completo no Spotify e YouTube. #saudemental #psicologia #podcast #jotajotapodcast criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 780.3K
+- button "Assistir em tela cheia":
+  - 'link "No episódio com @Andréa Vermont, falamos sobre não desistir de si mesmo. Ela conta a história de quando, ainda criança, respondeu a uma pergunta simples: “Quando eu crescer, quero ser grande.” Uma conversa sobre fé, preparação e por que quem não desiste chega mais longe. Episódio completo disponível no Spotify e YouTube. criado por jotajotapodcast com a música som original de jotajotapodcast 569.6K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7613428035433450772
+    - 'img "No episódio com @Andréa Vermont, falamos sobre não desistir de si mesmo. Ela conta a história de quando, ainda criança, respondeu a uma pergunta simples: “Quando eu crescer, quero ser grande.” Uma conversa sobre fé, preparação e por que quem não desiste chega mais longe. Episódio completo disponível no Spotify e YouTube. criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 569.6K
+- button "Assistir em tela cheia":
+  - 'link "No episódio com @Andréa Vermont, falamos sobre uma metáfora poderosa sobre criar filhos. Ela compara a vida de pais e filhos a uma viagem de carro: no começo você dirige, depois seu filho vai para o banco do passageiro… até que um dia ele assume o volante da própria vida. E no final, o melhor cenário possível é quando seus filhos te procuram por amor, não por necessidade. Episódio completo disponível no Spotify e YouTube. criado por jotajotapodcast com a música som original de jotajotapodcast 980.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7616000710420827413
+    - 'img "No episódio com @Andréa Vermont, falamos sobre uma metáfora poderosa sobre criar filhos. Ela compara a vida de pais e filhos a uma viagem de carro: no começo você dirige, depois seu filho vai para o banco do passageiro… até que um dia ele assume o volante da própria vida. E no final, o melhor cenário possível é quando seus filhos te procuram por amor, não por necessidade. Episódio completo disponível no Spotify e YouTube. criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 980.3K
+- button "Assistir em tela cheia":
+  - link "Você já sentiu que está vivendo abaixo do seu potencial? Talvez seja porque você esqueceu de onde veio… Você tem o DNA de Deus plantado em você. Manda esse vídeo pra quem precisa lembrar disso hoje! 💙 criado por jotajotapodcast com a música som original de jotajotapodcast 273.3K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7490957417337949445
+    - img "Você já sentiu que está vivendo abaixo do seu potencial? Talvez seja porque você esqueceu de onde veio… Você tem o DNA de Deus plantado em você. Manda esse vídeo pra quem precisa lembrar disso hoje! 💙 criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 273.3K
+- button "Assistir em tela cheia":
+  - 'link "Qual escolha você sabe que precisa fazer hoje? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast 424.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7453848919768861958
+    - 'img "Qual escolha você sabe que precisa fazer hoje? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 424.3K
+- button "Assistir em tela cheia":
+  - 'link "Está valendo a pena? Trecho do episódio com @ronandiegobr #117 🔥 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast 288.1K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7242792819121851653
+    - 'img "Está valendo a pena? Trecho do episódio com @ronandiegobr #117 🔥 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast"'
+    - strong: 288.1K
+- button "Assistir em tela cheia":
+  - 'link "Burnout não começa apenas no excesso de trabalho. Nesse conversa, Andrea Vermont e Ana Beatriz mostram um ponto que muitas vezes fica de fora quando se fala de saúde mental: o sentido que a pessoa encontra no que faz. Pressão, estresse e carga de trabalho importam. Mas trabalhar sem enxergar propósito também pode deteriorar essa relação com o trabalho. criado por jotajotapodcast com a música som original de jotajotapodcast 192.2K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7702106111507172614
+    - 'img "Burnout não começa apenas no excesso de trabalho. Nesse conversa, Andrea Vermont e Ana Beatriz mostram um ponto que muitas vezes fica de fora quando se fala de saúde mental: o sentido que a pessoa encontra no que faz. Pressão, estresse e carga de trabalho importam. Mas trabalhar sem enxergar propósito também pode deteriorar essa relação com o trabalho. criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 192.2K
+- button "Assistir em tela cheia":
+  - 'link "Não encare as dores como sofrimento, encare como treinamento. Trecho do episódio 100 com @tiagobrunet. Está incrível 🔥 #dor #deus #fé #fypシ #podcast #tiagobrunet criado por jotajotapodcast com a música som original de jotajotapodcast 350.6K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7198271291407764741
+    - 'img "Não encare as dores como sofrimento, encare como treinamento. Trecho do episódio 100 com @tiagobrunet. Está incrível 🔥 #dor #deus #fé #fypシ #podcast #tiagobrunet criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 350.6K
+- button "Assistir em tela cheia":
+  - link "“É óbvio, mas não é intuitivo.” @Everton Pieri explica por que vender caro é mais fácil que vender barato. E a lógica é simples. A gente não compra por preço. Por que na hora de vender achamos que preço determina a compra? Episódio completo no YouTube e Spotify. criado por jotajotapodcast com a música som original de jotajotapodcast 349.5K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7594596483391917330
+    - img "“É óbvio, mas não é intuitivo.” @Everton Pieri explica por que vender caro é mais fácil que vender barato. E a lógica é simples. A gente não compra por preço. Por que na hora de vender achamos que preço determina a compra? Episódio completo no YouTube e Spotify. criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 349.5K
+- button "Assistir em tela cheia":
+  - 'link "Você consegue identificar pessoas que têm essas características? Como lida com elas? 👀 @fabisawaya episódio #201 criado por jotajotapodcast com a música som original de jotajotapodcast 569.5K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7444204867805089080
+    - 'img "Você consegue identificar pessoas que têm essas características? Como lida com elas? 👀 @fabisawaya episódio #201 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 569.5K
+- button "Assistir em tela cheia":
+  - link "O poder do mar! 🌊 Amanhã às 12h, no Jota Jota Podcast, uma conversa ESPECIAL com a Marinha do Brasil sobre como o mar impacta nossas vidas e o futuro do Brasil. Está pronto para navegar com a gente? ⛴ criado por jotajotapodcast com a música som original de jotajotapodcast 304.6K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7446550869849427205
+    - img "O poder do mar! 🌊 Amanhã às 12h, no Jota Jota Podcast, uma conversa ESPECIAL com a Marinha do Brasil sobre como o mar impacta nossas vidas e o futuro do Brasil. Está pronto para navegar com a gente? ⛴ criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 304.6K
+- button "Assistir em tela cheia":
+  - 'link "O que você faria diferente se soubesse que hoje é sua última chance? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast 290.7K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7451746043936378118
+    - 'img "O que você faria diferente se soubesse que hoje é sua última chance? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 290.7K
+- button "Assistir em tela cheia":
+  - 'link "Quem ai viveu pra ver esse momento? @denilsonshow tocando @belo AO VIVO 👏🏾👏🏾 Que papo incrível. O episódio #138 completo está disponível no YouTube e Spotify. criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast 306.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7295117346300022021
+    - 'img "Quem ai viveu pra ver esse momento? @denilsonshow tocando @belo AO VIVO 👏🏾👏🏾 Que papo incrível. O episódio #138 completo está disponível no YouTube e Spotify. criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast"'
+    - strong: 306.3K
+- button "Assistir em tela cheia":
+  - 'link "A autoconfiança não nasce com a gente. Ela é emprestada. Antes de acreditar em si mesmo, sempre existe alguém que diz: “vai, eu tô aqui do seu lado, não vou te deixar cair.” Toda autoconfiança começa como um ato de amor criado por jotajotapodcast com a música som original de jotajotapodcast 214.8K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7551141858311818502
+    - 'img "A autoconfiança não nasce com a gente. Ela é emprestada. Antes de acreditar em si mesmo, sempre existe alguém que diz: “vai, eu tô aqui do seu lado, não vou te deixar cair.” Toda autoconfiança começa como um ato de amor criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 214.8K
+- button "Assistir em tela cheia":
+  - 'link "No Cafezinho da Cheirin Bão, a pergunta foi direta: se você pudesse pedir um conselho, para quem seria? Durante o café com a @Ana Beatriz Barbosa, a resposta levou a conversa para um lugar profundo, sobre consciência, escolhas e aquilo que só o tempo revela. O que foi dito ali faz qualquer um repensar as próprias decisões. Episódio completo disponível no YouTube e Spotify. criado por jotajotapodcast com a música som original de jotajotapodcast 179.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7595245814503443719
+    - 'img "No Cafezinho da Cheirin Bão, a pergunta foi direta: se você pudesse pedir um conselho, para quem seria? Durante o café com a @Ana Beatriz Barbosa, a resposta levou a conversa para um lugar profundo, sobre consciência, escolhas e aquilo que só o tempo revela. O que foi dito ali faz qualquer um repensar as próprias decisões. Episódio completo disponível no YouTube e Spotify. criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 179.3K
+- button "Assistir em tela cheia":
+  - link "Como estão as manifestações dos seus pensamentos?🔥 criado por jotajotapodcast com a música som original de jotajotapodcast 141K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7431218915717565702
+    - img "Como estão as manifestações dos seus pensamentos?🔥 criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 141K
+- button "Assistir em tela cheia":
+  - 'link "Qual é a maior lição que o perdão já te ensinou? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast 237.9K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7451993496589798661
+    - 'img "Qual é a maior lição que o perdão já te ensinou? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 237.9K
+- button "Assistir em tela cheia":
+  - 'link "Qual foi um pequeno hábito que você mudou, mas que transformou sua vida também? @douglasviegas episódio #212 criado por jotajotapodcast com a música som original de jotajotapodcast 178.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7474629695699520823
+    - 'img "Qual foi um pequeno hábito que você mudou, mas que transformou sua vida também? @douglasviegas episódio #212 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 178.3K
+- button "Assistir em tela cheia":
+  - 'link "Qual a meta que você tem adiado? @fabisawaya episódio #201 criado por jotajotapodcast com a música som original de jotajotapodcast 190.4K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7446056097699384581
+    - 'img "Qual a meta que você tem adiado? @fabisawaya episódio #201 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 190.4K
+- button "Assistir em tela cheia":
+  - 'link "Como você aproveitaria o presente se soubesse que ele não volta? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast 147.2K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7451630097628466437
+    - 'img "Como você aproveitaria o presente se soubesse que ele não volta? @andrefernandes.ofc episódio #204 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 147.2K
+- button "Assistir em tela cheia":
+  - 'link "Mesmo MINDSET é diferente de pensar igual 💭 🤝 Mensagem do @lasarodocarmojr no episódio #135 Disponível no YouTube e Spotify. Acesse o link na bio 🔔 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast 156.4K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7289040740158688517
+    - 'img "Mesmo MINDSET é diferente de pensar igual 💭 🤝 Mensagem do @lasarodocarmojr no episódio #135 Disponível no YouTube e Spotify. Acesse o link na bio 🔔 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast"'
+    - strong: 156.4K
+- button "Assistir em tela cheia":
+  - 'link "O @João Brognoli, nosso convidado da semana, deixou uma das frases mais fortes desse episódio. Ele anotou no dia 21 de janeiro com um propósito: compartilhar exatamente essa frase aqui no podcast. E assim aconteceu. “O amanhã não aceita os erros de hoje.” criado por jotajotapodcast com a música som original de jotajotapodcast 99.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7536224043473587462
+    - 'img "O @João Brognoli, nosso convidado da semana, deixou uma das frases mais fortes desse episódio. Ele anotou no dia 21 de janeiro com um propósito: compartilhar exatamente essa frase aqui no podcast. E assim aconteceu. “O amanhã não aceita os erros de hoje.” criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 99.3K
+- button "Assistir em tela cheia":
+  - 'link "Líder é aquele que agrega para o time. #paulomuzy #lideranca #podcast #fyp criado por jotajotapodcast com a música som original de jotajotapodcast 258.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7218275857872309509
+    - 'img "Líder é aquele que agrega para o time. #paulomuzy #lideranca #podcast #fyp criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 258.3K
+- button "Assistir em tela cheia":
+  - 'link "Nada supera o poder do básico bem feito diariamente. 💼 Qual é o seu básico que não pode faltar? @fabisawaya episódio #201 criado por jotajotapodcast com a música som original de jotajotapodcast 128.8K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7444324336015609144
+    - 'img "Nada supera o poder do básico bem feito diariamente. 💼 Qual é o seu básico que não pode faltar? @fabisawaya episódio #201 criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 128.8K
+- button "Assistir em tela cheia":
+  - link "“O ser humano adoece quando vive em excesso.” A @Ana Beatriz Barbosa faz um alerta que quase ninguém quer ouvir. O problema não é ter mais. É não estar preparado para isso. O cérebro reage. O corpo sente. E o preço aparece depois. Episódio completo disponível no YouTube e Spotify. criado por jotajotapodcast com a música som original de jotajotapodcast 103.1K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7594979799341255954
+    - img "“O ser humano adoece quando vive em excesso.” A @Ana Beatriz Barbosa faz um alerta que quase ninguém quer ouvir. O problema não é ter mais. É não estar preparado para isso. O cérebro reage. O corpo sente. E o preço aparece depois. Episódio completo disponível no YouTube e Spotify. criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 103.1K
+- button "Assistir em tela cheia":
+  - link "Esse episódio com @mumuzinho trouxe uma reflexão. As coisas você usa. As pessoas você ama. Quando você entende isso, tudo muda, inclusive a forma como você lida com o dinheiro. Comente 280 e assista ao episódio completo. 👇🏾 criado por jotajotapodcast com a música som original de jotajotapodcast 89K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7649414875025919253
+    - img "Esse episódio com @mumuzinho trouxe uma reflexão. As coisas você usa. As pessoas você ama. Quando você entende isso, tudo muda, inclusive a forma como você lida com o dinheiro. Comente 280 e assista ao episódio completo. 👇🏾 criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 89K
+- button "Assistir em tela cheia":
+  - 'link "Crença para viver, proposito para sair da cama e causa para lutar 🔥 Episódio #135 com @lasarodocarmojr Assistiu? Comenta o seu principal insight aqui 👇🏻👇🏻 Episódio completo no YouTube e Spotify. 👏🏾 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast 123.9K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7287973887818665222
+    - 'img "Crença para viver, proposito para sair da cama e causa para lutar 🔥 Episódio #135 com @lasarodocarmojr Assistiu? Comenta o seu principal insight aqui 👇🏻👇🏻 Episódio completo no YouTube e Spotify. 👏🏾 criado por jotajotapodcast com a música som original - jotajotapodcast de jotajotapodcast"'
+    - strong: 123.9K
+- button "Assistir em tela cheia":
+  - 'link "O @Deive Leonardo, nosso convidado da semana, deixou a mensagem mais forte desse episódio: “Se você escolher Jesus primeiro, se você correr a corrida da fé, se você buscar Ele acima de qualquer coisa, você vai experimentar o que a Bíblia chama de boa, perfeita e agradável vontade de Deus.” criado por jotajotapodcast com a música som original de jotajotapodcast 66.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7537812296144293125
+    - 'img "O @Deive Leonardo, nosso convidado da semana, deixou a mensagem mais forte desse episódio: “Se você escolher Jesus primeiro, se você correr a corrida da fé, se você buscar Ele acima de qualquer coisa, você vai experimentar o que a Bíblia chama de boa, perfeita e agradável vontade de Deus.” criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 66.3K
+- button "Assistir em tela cheia":
+  - link "Você é o fundador. O seu lugar é no front. Essa é a diferença entre empreender e só parecer ocupado. Manda esse post pra quem precisa parar de romantizar “sair do operacional”. 👀 criado por jotajotapodcast com a música som original de jotajotapodcast 137.9K":
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7493927093990952247
+    - img "Você é o fundador. O seu lugar é no front. Essa é a diferença entre empreender e só parecer ocupado. Manda esse post pra quem precisa parar de romantizar “sair do operacional”. 👀 criado por jotajotapodcast com a música som original de jotajotapodcast"
+    - strong: 137.9K
+- button "Assistir em tela cheia":
+  - 'link "O @assis_gestao também tocou seu coração com essa mensagem? O que te move?🙏🏾 #mensagem #propósito criado por jotajotapodcast com a música som original de jotajotapodcast 66.3K"':
+    - /url: https://www.tiktok.com/@jotajotapodcast/video/7392620093760474374
+    - 'img "O @assis_gestao também tocou seu coração com essa mensagem? O que te move?🙏🏾 #mensagem #propósito criado por jotajotapodcast com a música som original de jotajotapodcast"'
+    - strong: 66.3K

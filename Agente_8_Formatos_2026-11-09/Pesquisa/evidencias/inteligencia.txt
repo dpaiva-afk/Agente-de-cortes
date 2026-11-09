@@ -1,0 +1,306 @@
+- link "Instagram":
+  - /url: /
+  - img "Instagram"
+- link "Página inicial":
+  - /url: /
+  - img "Página inicial"
+- link "Reels":
+  - /url: /reels/
+  - img "Reels"
+- link "Mensagens Mensagem direta — Link para 1 nova notificação":
+  - /url: /direct/inbox/
+  - img "Mensagens"
+  - generic "Mensagem direta — Link para 1 nova notificação":
+    - generic: "1"
+- link "Pesquisa":
+  - /url: /explore/
+  - img "Pesquisa"
+- link "Notificações":
+  - /url: "#"
+  - img "Notificações"
+- link "Novo post":
+  - /url: "#"
+  - img "Novo post"
+- link "Foto do perfil de davidpaivamkt":
+  - /url: /davidpaivamkt/
+  - link "Foto do perfil de davidpaivamkt":
+    - img "Foto do perfil de davidpaivamkt"
+- link "Configurações":
+  - /url: "#"
+  - img "Configurações"
+- link "Também da Meta":
+  - /url: "#"
+  - img "Também da Meta"
+- main:
+  - button "Foto do perfil de inteligencialtda":
+    - link "Foto do perfil de inteligencialtda":
+      - img "Foto do perfil de inteligencialtda"
+  - link "inteligencialtda":
+    - /url: "#"
+    - heading "inteligencialtda" [level=2]:
+      - generic: inteligencialtda
+  - button "Opções":
+    - img "Opções"
+  - generic: Inteligência Ltda.
+  - generic: "4.189"
+  - text: posts
+  - link "1,1 mi seguidores":
+    - /url: "#"
+    - generic "1.198.893": 1,1 mi
+    - text: seguidores
+  - link "1 seguindo":
+    - /url: "#"
+    - generic: "1"
+    - text: seguindo
+  - 'button "Um papo solto e sem amarras sobre os mais diversos assuntos. Anfitrião: @vilela Caixa Postal: 81969 CEP: 05619970"':
+    - text: Um papo solto e sem amarras sobre os mais diversos assuntos.
+    - text: "Anfitrião:"
+    - link "@vilela":
+      - /url: /vilela/
+    - text: "Caixa Postal: 81969"
+    - text: "CEP: 05619970"
+  - heading [level=1]
+  - button "Ícone de link bit.ly/InteligenciaLtda e mais 1":
+    - img "Ícone de link"
+    - generic: bit.ly/InteligenciaLtda e mais 1
+  - link "Threads inteligencialtda":
+    - /url: https://www.threads.com/@inteligencialtda?xmt=AQG0Hhgo2nVTJJE7MjXgTeJ60bRUGfGD3GhuYth9B4SppaM
+    - img "Threads"
+    - generic: inteligencialtda
+  - link "Seguido(a) por zbrunomoreira, lucasgabriel.design e outras 4 pessoas":
+    - /url: /inteligencialtda/followers/mutualOnly
+    - button:
+      - link
+    - button:
+      - link
+    - button:
+      - link
+    - generic: Seguido(a) por zbrunomoreira, lucasgabriel.design e outras 4 pessoas
+  - button "Seguir":
+    - generic: Seguir
+  - button "Enviar mensagem"
+  - button "Contas semelhantes":
+    - img "Contas semelhantes"
+  - menu:
+    - list:
+      - link "Ver destaque de AGENDA":
+        - /url: /stories/highlights/18107710730168745/
+        - button "Foto do story no destaque de inteligencialtda AGENDA":
+          - button "Foto do story no destaque de inteligencialtda":
+            - img "Foto do story no destaque de inteligencialtda"
+          - generic: AGENDA
+      - link "Ver destaque de YOUTUBE":
+        - /url: /stories/highlights/17952991814404446/
+        - button "Foto do story no destaque de inteligencialtda YOUTUBE":
+          - button "Foto do story no destaque de inteligencialtda":
+            - img "Foto do story no destaque de inteligencialtda"
+          - generic: YOUTUBE
+      - link "Ver destaque de SPOTIFY":
+        - /url: /stories/highlights/18002019334706957/
+        - button "Foto do story no destaque de inteligencialtda SPOTIFY":
+          - button "Foto do story no destaque de inteligencialtda":
+            - img "Foto do story no destaque de inteligencialtda"
+          - generic: SPOTIFY
+      - link "Ver destaque de TWITTER":
+        - /url: /stories/highlights/17987512867976660/
+        - button "Foto do story no destaque de inteligencialtda TWITTER":
+          - button "Foto do story no destaque de inteligencialtda":
+            - img "Foto do story no destaque de inteligencialtda"
+          - generic: TWITTER
+  - tablist:
+    - link "Posts":
+      - /url: /inteligencialtda/
+      - img "Posts"
+    - link "Reels":
+      - /url: /inteligencialtda/reels/
+      - img "Reels"
+    - link "Reposts":
+      - /url: /inteligencialtda/reposts/
+      - img "Reposts"
+    - link "Marcados":
+      - /url: /inteligencialtda/tagged/
+      - img "Marcados"
+  - tabpanel
+  - link "Ver ícone de contagem 20,7 mil":
+    - /url: /inteligencialtda/reel/DffWaC9BAzF/
+    - img "Ver ícone de contagem"
+    - generic: 20,7 mil
+  - link "Ver ícone de contagem 26,9 mil":
+    - /url: /inteligencialtda/reel/DffKTbex7Xf/
+    - img "Ver ícone de contagem"
+    - generic: 26,9 mil
+  - link "Ver ícone de contagem 64,7 mil":
+    - /url: /inteligencialtda/reel/Dfa-IGthtjQ/
+    - img "Ver ícone de contagem"
+    - generic: 64,7 mil
+  - link "Ver ícone de contagem 15,7 mil":
+    - /url: /inteligencialtda/reel/DfcxnTJBIBt/
+    - img "Ver ícone de contagem"
+    - generic: 15,7 mil
+  - link "Ver ícone de contagem 73,3 mil":
+    - /url: /inteligencialtda/reel/DfcIaCMB4Z5/
+    - img "Ver ícone de contagem"
+    - generic: 73,3 mil
+  - link "Ver ícone de contagem 227 mil":
+    - /url: /inteligencialtda/reel/DfaoVEThYFH/
+    - img "Ver ícone de contagem"
+    - generic: 227 mil
+  - link "Ver ícone de contagem 50 mil":
+    - /url: /inteligencialtda/reel/DfaM2rgBApp/
+    - img "Ver ícone de contagem"
+    - generic: 50 mil
+  - link "Ver ícone de contagem 162 mil":
+    - /url: /inteligencialtda/reel/DfZjoEkhwLj/
+    - img "Ver ícone de contagem"
+    - generic: 162 mil
+  - link "Ver ícone de contagem 105 mil":
+    - /url: /inteligencialtda/reel/DfYRNUbhjtX/
+    - img "Ver ícone de contagem"
+    - generic: 105 mil
+  - link "Ver ícone de contagem 35,2 mil":
+    - /url: /inteligencialtda/reel/DfYG7shhqcM/
+    - img "Ver ícone de contagem"
+    - generic: 35,2 mil
+  - link "Ver ícone de contagem 97,9 mil":
+    - /url: /inteligencialtda/reel/DfXoBMwBT8t/
+    - img "Ver ícone de contagem"
+    - generic: 97,9 mil
+  - link "Ver ícone de contagem 93,1 mil":
+    - /url: /inteligencialtda/reel/DfXaWqwBCuR/
+    - img "Ver ícone de contagem"
+    - generic: 93,1 mil
+  - link "Ver ícone de contagem 286 mil":
+    - /url: /inteligencialtda/reel/DfVsfHZB6kv/
+    - img "Ver ícone de contagem"
+    - generic: 286 mil
+  - link "Ver ícone de contagem 45,1 mil":
+    - /url: /inteligencialtda/reel/DfVerj2hse6/
+    - img "Ver ícone de contagem"
+    - generic: 45,1 mil
+  - link "Ver ícone de contagem 71,8 mil":
+    - /url: /inteligencialtda/reel/DfVDSdfB8PO/
+    - img "Ver ícone de contagem"
+    - generic: 71,8 mil
+  - link "Ver ícone de contagem 9,7 mi":
+    - /url: /inteligencialtda/reel/DfVBHB1y1DF/
+    - img "Ver ícone de contagem"
+    - generic: 9,7 mi
+  - link "Ver ícone de contagem 381 mil":
+    - /url: /inteligencialtda/reel/DfU1gzhhoRa/
+    - img "Ver ícone de contagem"
+    - generic: 381 mil
+  - link "Ver ícone de contagem 75,6 mil":
+    - /url: /inteligencialtda/reel/DfUwWWdxNQv/
+    - img "Ver ícone de contagem"
+    - generic: 75,6 mil
+- contentinfo:
+  - link "Meta":
+    - /url: https://about.meta.com/
+    - generic: Meta
+  - link "Sobre":
+    - /url: https://about.instagram.com/
+    - generic: Sobre
+  - link "Blog":
+    - /url: https://about.instagram.com/blog/
+    - generic: Blog
+  - link "Carreiras":
+    - /url: https://about.instagram.com/about-us/careers
+    - generic: Carreiras
+  - link "Ajuda":
+    - /url: https://help.instagram.com/
+    - generic: Ajuda
+  - link "API":
+    - /url: https://developers.facebook.com/docs/instagram
+    - generic: API
+  - link "Privacidade":
+    - /url: /legal/privacy/
+    - generic: Privacidade
+  - link "Termos":
+    - /url: /legal/terms/
+    - generic: Termos
+  - link "Localizações":
+    - /url: /explore/locations/
+    - generic: Localizações
+  - link "Popular":
+    - /url: /popular/
+    - generic: Popular
+  - link "Instagram Lite":
+    - /url: /web/lite/
+    - generic: Instagram Lite
+  - link "Meta AI":
+    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+    - generic: Meta AI
+  - link "Muse":
+    - /url: https://muse.ai/
+    - generic: Muse
+  - link "Threads":
+    - /url: https://www.threads.com/
+    - generic: Threads
+  - link "Upload de contatos e não usuários":
+    - /url: https://www.facebook.com/help/instagram/261704639352628
+    - generic: Upload de contatos e não usuários
+  - generic: Português (Brasil)
+  - img "Ícone de seta para baixo"
+  - combobox "Trocar idioma de exibição":
+    - option "Afrikaans"
+    - option "العربية"
+    - option "Čeština"
+    - option "Dansk"
+    - option "Deutsch"
+    - option "Ελληνικά"
+    - option "English"
+    - option "English (UK)"
+    - option "Español (España)"
+    - option "Español"
+    - option "فارسی"
+    - option "Suomi"
+    - option "Français"
+    - option "עברית"
+    - option "Bahasa Indonesia"
+    - option "Italiano"
+    - option "日本語"
+    - option "한국어"
+    - option "Bahasa Melayu"
+    - option "Norsk"
+    - option "Nederlands"
+    - option "Polski"
+    - option "Português (Brasil)" [selected]
+    - option "Português (Portugal)"
+    - option "Русский"
+    - option "Svenska"
+    - option "ภาษาไทย"
+    - option "Filipino"
+    - option "Türkçe"
+    - option "中文(简体)"
+    - option "中文(台灣)"
+    - option "বাংলা"
+    - option "ગુજરાતી"
+    - option "हिन्दी"
+    - option "Hrvatski"
+    - option "Magyar"
+    - option "ಕನ್ನಡ"
+    - option "മലയാളം"
+    - option "मराठी"
+    - option "नेपाली"
+    - option "ਪੰਜਾਬੀ"
+    - option "සිංහල"
+    - option "Slovenčina"
+    - option "தமிழ்"
+    - option "తెలుగు"
+    - option "اردو"
+    - option "Tiếng Việt"
+    - option "中文(香港)"
+    - option "Български"
+    - option "Français (Canada)"
+    - option "Română"
+    - option "Српски"
+    - option "Українська"
+  - generic: © 2026 Instagram from Meta
+- button "Mensagens - 1 nova notificação":
+  - generic "Mensagens - 1 nova notificação":
+    - img "Mensagens"
+    - generic "Mensagem direta — Link para 1 nova notificação":
+      - generic: "1"
+    - generic: Mensagens
+    - button "Avatar do usuário Supernova Studio | Conteúdo com IA":
+      - img "Avatar do usuário"

@@ -1,0 +1,12 @@
+FORMATO 6 — LONGEVIDADE
+Formato aprovado pelo usuário — 28/10/2026 · legenda tamanho15
+
+Vídeo 1080x1920 a 60 fps, H.264 CRF17, AAC256k/48kHz.
+Fonte solicitada: Montserrat tamanho15. Como o tamanho15 depende da escala do editor de origem, este piloto calibra visualmente a referência em ASS75 na tela1080x1920, Montserrat Bold. Essa conversão é uma aproximação visual para validação, não equivalência universal.
+Legenda branca centralizada x540 y960, sombra preta x+3 y+4 blur3 sem contorno, como Chora no Banho. Minúsculas exceto nomes/siglas, apenas interrogação quando pergunta.
+Logo original branca Longevidade no alto à direita, 345x104 em x665 y60. Sem assinatura @ do Café com Ferri.
+Trecho já usado da Andréa apenas para testar identidade, sem alegação de ineditismo. Fonte Bruto Andréa Vermont 2.mp4,3007.58–3093.62s. Enquadramento preservado do trecho revisado; abertura e conclusão conservadas. Música Idea10 baixa com ducking.
+Capa: fotografia protagonista, degradê inferior azul-marinho/preto, título serifado branco com destaque azul itálico e filete luminoso inferior, seguindo referência recebida. Gerada pela ferramenta integrada de imagens.
+Prompt aplicado: preservar fotografia e identidade de Andréa; usar segunda imagem somente como referência de composição; título exato Não foi a fama / que me mudou, primeira linha branca serifada e segunda azul itálica; degradê inferior e filete azul; sem logos ou texto adicional.
+
+

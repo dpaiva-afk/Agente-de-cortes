@@ -1,0 +1,19 @@
+{
+  "formato": null,
+  "fonte": "",
+  "segmentos": [
+    {
+      "entrada_segundos": null,
+      "saida_segundos": null,
+      "falante": "",
+      "camera": "",
+      "crop": null
+    }
+  ],
+  "musica": {
+    "arquivo": "",
+    "inicio_segundos": 0,
+    "ganho_db": null
+  },
+  "observacao": "Preencher após conferir o bruto; nenhum tempo de exemplo é válido"
+}

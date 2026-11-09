@@ -1,0 +1,247 @@
+1
+00:00:00,060 --> 00:00:01,680
+quando você vibe coda ali
+
+2
+00:00:01,680 --> 00:00:02,340
+uma plataforma
+
+3
+00:00:02,520 --> 00:00:02,920
+um site
+
+4
+00:00:03,160 --> 00:00:04,180
+aquele site é muito
+
+5
+00:00:04,180 --> 00:00:04,760
+vulnerável
+
+6
+00:00:04,900 --> 00:00:05,480
+ou estou errado?
+
+7
+00:00:05,640 --> 00:00:06,480
+quando eu faço um vibe
+
+8
+00:00:06,480 --> 00:00:06,920
+coding
+
+9
+00:00:07,260 --> 00:00:08,720
+isso também acontece
+
+10
+00:00:08,980 --> 00:00:10,740
+ela não cria tudo do
+
+11
+00:00:10,740 --> 00:00:11,160
+zero
+
+12
+00:00:11,480 --> 00:00:13,600
+ela vai olhar na internet
+
+13
+00:00:13,600 --> 00:00:15,040
+conteúdos
+
+14
+00:00:15,240 --> 00:00:16,200
+repositórios
+
+15
+00:00:16,500 --> 00:00:17,880
+bibliotecas que existem
+
+16
+00:00:18,220 --> 00:00:19,460
+que estão disponíveis para
+
+17
+00:00:19,460 --> 00:00:21,720
+que ela faça esse consumo
+
+18
+00:00:21,720 --> 00:00:22,840
+a ponto de criar a
+
+19
+00:00:22,840 --> 00:00:23,700
+sua aplicação ali no final
+
+20
+00:00:23,700 --> 00:00:24,060
+do dia
+
+21
+00:00:24,060 --> 00:00:25,300
+essa aplicação
+
+22
+00:00:25,300 --> 00:00:27,720
+ela codifica muito pouco
+
+23
+00:00:27,760 --> 00:00:29,600
+porque ela usa muitos pedaços
+
+24
+00:00:29,600 --> 00:00:31,120
+de aplicação de terceiros
+
+25
+00:00:31,680 --> 00:00:33,360
+que são essas libs
+
+26
+00:00:33,620 --> 00:00:34,880
+quando eu trago uma libs
+
+27
+00:00:34,880 --> 00:00:35,600
+de mercado
+
+28
+00:00:36,120 --> 00:00:36,680
+será que ela não está
+
+29
+00:00:36,680 --> 00:00:37,300
+infectada?
+
+30
+00:00:37,640 --> 00:00:39,400
+será que essa minha ação
+
+31
+00:00:39,400 --> 00:00:41,600
+não está executando operações
+
+32
+00:00:41,600 --> 00:00:42,380
+indevidas?
+
+33
+00:00:42,540 --> 00:00:44,080
+a gente tem visto muito
+
+34
+00:00:44,080 --> 00:00:45,600
+vibe coding que faz a
+
+35
+00:00:45,600 --> 00:00:47,260
+publicação desse código que
+
+36
+00:00:47,260 --> 00:00:48,920
+você pediu para você num
+
+37
+00:00:48,920 --> 00:00:49,280
+Git
+
+38
+00:00:49,520 --> 00:00:50,920
+num repositório público
+
+39
+00:00:51,580 --> 00:00:52,200
+ah
+
+40
+00:00:52,220 --> 00:00:53,440
+mas eu quis ser proativo
+
+41
+00:00:53,440 --> 00:00:54,080
+como IA
+
+42
+00:00:54,460 --> 00:00:56,040
+ele está expondo talvez ali
+
+43
+00:00:56,040 --> 00:00:57,180
+um segredo de negócio
+
+44
+00:00:57,680 --> 00:00:59,140
+uma ideia interessante que
+
+45
+00:00:59,140 --> 00:01:00,520
+você trouxe para uma operação
+
+46
+00:01:00,720 --> 00:01:02,620
+então esse cuidado e essa
+
+47
+00:01:02,620 --> 00:01:05,380
+visão de que a IA está
+
+48
+00:01:05,380 --> 00:01:07,420
+presente em N aspectos na
+
+49
+00:01:07,420 --> 00:01:08,740
+codificação do vibe coding
+
+50
+00:01:08,820 --> 00:01:09,860
+na codificação de
+
+51
+00:01:09,860 --> 00:01:11,800
+aplicação cada vez mais
+
+52
+00:01:11,800 --> 00:01:14,560
+apoiada por IAs agênticas
+
+53
+00:01:14,560 --> 00:01:15,600
+que é aquelas que executam
+
+54
+00:01:15,600 --> 00:01:17,300
+boa parte do processo por
+
+55
+00:01:17,300 --> 00:01:18,760
+elas mesmas então eu
+
+56
+00:01:18,760 --> 00:01:21,120
+preciso entender como que
+
+57
+00:01:21,120 --> 00:01:22,420
+cada uma delas pode se
+
+58
+00:01:22,420 --> 00:01:23,520
+autocarregar de
+
+59
+00:01:23,520 --> 00:01:25,480
+informações maliciosas de
+
+60
+00:01:25,480 --> 00:01:27,500
+chamadas maliciosas ou de
+
+61
+00:01:27,500 --> 00:01:29,420
+bases de conhecimento de
+
+62
+00:01:29,420 --> 00:01:30,900
+alguma maneira intoxicadas
